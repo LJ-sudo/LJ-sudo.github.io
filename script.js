@@ -55,7 +55,7 @@ const i18n = {
     science_stat_articles: "Məqalə və Tezis",
     science_stat_countries: "Xarici və Yerli Ölkə",
     science_stat_indexed: "Xarici & Respublika",
-    science_tab_all: "Bütün Nəşrlər (25)",
+    science_tab_all: "Bütün Nəşrlər (26)",
     dept_neqliyyat: "Nəqliyyat və rabitə",
     science_tab_textbooks: "📚 Dərslik və Dərs Vəsaitləri (8)",
     science_tb_kicker: "🏛️ RƏSMİ QEYDİYYAT REYESTRİ · 2025/2026 – 2026/2027",
@@ -69,7 +69,7 @@ const i18n = {
     science_tb_stat2: "Tədris-Metodik Vəsait",
     science_tb_stat3: "Rəhbərlik & Müəllimlər",
     science_tb_stat4: "Tədris İlləri Nəşri",
-    science_tab_foreign: "Xarici Jurnallar (17)",
+    science_tab_foreign: "Xarici Jurnallar (18)",
     science_tab_local: "Yerli Jurnallar (7)",
     science_tab_copernicus: "Copernicus & ERIH (2)",
     dept_humanitar: "Humanitar elmlər",
@@ -1387,7 +1387,7 @@ const i18n = {
     science_stat_articles: "Articles & Theses",
     science_stat_countries: "Target Countries",
     science_stat_indexed: "International & National",
-    science_tab_all: "All Publications (25)",
+    science_tab_all: "All Publications (26)",
     dept_neqliyyat: "Transport & Communications",
     science_tab_textbooks: "📚 Textbooks & Study Guides (8)",
     science_tb_kicker: "🏛️ OFFICIAL REGISTRY · 2025/2026 – 2026/2027",
@@ -1401,7 +1401,7 @@ const i18n = {
     science_tb_stat2: "Curricular Guides",
     science_tb_stat3: "Leadership & Faculty",
     science_tb_stat4: "Academic Years",
-    science_tab_foreign: "International Journals (17)",
+    science_tab_foreign: "International Journals (18)",
     science_tab_local: "Domestic Journals (7)",
     science_tab_copernicus: "Copernicus & ERIH (2)",
     dept_humanitar: "Humanities",
@@ -2707,7 +2707,7 @@ const i18n = {
     science_stat_articles: "Статей и тезисов",
     science_stat_countries: "Стран публикации",
     science_stat_indexed: "Международные и Респ.",
-    science_tab_all: "Все публикации (25)",
+    science_tab_all: "Все публикации (26)",
     dept_neqliyyat: "Транспорт и связь",
     science_tab_textbooks: "📚 Учебники и Учебные Пособия (8)",
     science_tb_kicker: "🏛️ ОФИЦИАЛЬНЫЙ РЕЕСТР · 2025/2026 – 2026/2027",
@@ -2721,7 +2721,7 @@ const i18n = {
     science_tb_stat2: "Учебно-методические",
     science_tb_stat3: "Руководство и преподаватели",
     science_tb_stat4: "Учебные годы издания",
-    science_tab_foreign: "Зарубежные журналы (17)",
+    science_tab_foreign: "Зарубежные журналы (18)",
     science_tab_local: "Отечественные журналы (7)",
     science_tab_copernicus: "Copernicus и ERIH (2)",
     dept_humanitar: "Гуманитарные науки",
@@ -10608,8 +10608,11 @@ function initLibraryModule() {
     const author = book[`author_${currentLang}`] || book.author_az;
     const catLabel = getCategoryDisplayName(book.category);
     const cleanUrl = (book.url || "#").normalize("NFC");
-    const isPdf = /\.pdf$/i.test(cleanUrl);
-    const encodedUrl = encodeURI(cleanUrl);
+    const isPdf = /\.pdf($|#)/i.test(cleanUrl);
+    const [baseUrl, hashPart] = cleanUrl.split("#");
+    const encodedBase = encodeURI(baseUrl);
+    const encodedUrl = hashPart ? `${encodedBase}#${hashPart}` : encodedBase;
+    const iframeSrc = hashPart ? `${encodedBase}#${hashPart}&toolbar=0&navpanes=0` : `${encodedBase}#toolbar=0&navpanes=0`;
 
     const roomTitle =
       currentLang === "en"
@@ -10655,7 +10658,7 @@ function initLibraryModule() {
     if (readerViewport) {
       if (isPdf) {
         readerViewport.innerHTML = `
-          <iframe class="book-reader-iframe" src="${encodedUrl}#toolbar=0&navpanes=0" title="${title}"></iframe>
+          <iframe class="book-reader-iframe" src="${iframeSrc}" title="${title}"></iframe>
           <div class="book-reader-floating-action" style="position:absolute; bottom:16px; right:16px; z-index:15;">
             <a href="${encodedUrl}" target="_blank" rel="noopener" class="btn btn-primary" style="box-shadow: 0 4px 18px rgba(0,0,0,0.45); font-size:12px; padding:7px 16px; gap:7px; border-radius:999px; background:linear-gradient(135deg, #0a2240, #133a6b); border:1px solid rgba(207,169,94,0.6); color:#fff; display:inline-flex; align-items:center;">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
@@ -23261,6 +23264,56 @@ function initSceneTransition() {
       "scopus": false,
       "copernicus": false,
       "erih": false
+    },
+    {
+      "id": 14,
+      "no": "14",
+      "author_az": "M. Tağıyeva",
+      "author_en": "M. Tagiyeva",
+      "author_ru": "М. Тагиева",
+      "role_az": "Tarix müəllimi / Humanitar elmlər",
+      "role_en": "History Teacher / Humanities",
+      "role_ru": "Преподаватель истории / Гуманитарные науки",
+      "department": "Humanitar elmlər",
+      "department_az": "Humanitar elmlər",
+      "department_en": "Humanities",
+      "department_ru": "Гуманитарные науки",
+      "dept_slug": "humanitar",
+      "works": [
+        {
+          "title": "Azərbaycanın dövlət müstəqilliyinin bərpası: tarixi-siyasi proseslər, milli azadlıq hərəkatı və dövlətçiliyin dirçəlişi (1988–1992)",
+          "title_az": "Azərbaycanın dövlət müstəqilliyinin bərpası: tarixi-siyasi proseslər, milli azadlıq hərəkatı və dövlətçiliyin dirçəlişi (1988–1992)",
+          "title_en": "The Restoration of Azerbaijan's State Independence: Historical and Political Processes, the National Liberation Movement and the Revival of Statehood (1988–1992)",
+          "title_ru": "Восстановление государственной независимости Азербайджана: историко-политические процессы, национально-освободительное движение и возрождение государственности (1988–1992)",
+          "journal": "Sciences of Europe · № 201 (2026)",
+          "journal_az": "Sciences of Europe · № 201 (2026)",
+          "journal_en": "Sciences of Europe · No 201 (2026)",
+          "journal_ru": "Sciences of Europe · № 201 (2026)",
+          "country": "Çexiya",
+          "country_az": "Çexiya",
+          "country_en": "Czech Republic",
+          "country_ru": "Чехия",
+          "country_code": "CZ",
+          "doi": "https://doi.org/10.5281/zenodo.24692853",
+          "doi_num": "10.5281/zenodo.24692853",
+          "issue": "201",
+          "pages": "52-57",
+          "issn": "3162-2364",
+          "pdf": "Sciences of Europe No 201 (2026).pdf",
+          "pdf_page": 52
+        }
+      ],
+      "year": "2026",
+      "scope": "Xarici",
+      "scope_az": "Xarici",
+      "scope_en": "International",
+      "scope_ru": "Международный",
+      "scope_type": "xarici",
+      "orcid": null,
+      "orcid_id": null,
+      "scopus": false,
+      "copernicus": false,
+      "erih": false
     }
   ];
 
@@ -23369,6 +23422,17 @@ function initSceneTransition() {
             <span style="background: #0284c7; color: #fff; padding: 1px 4px; border-radius: 3px; font-size: 0.62rem; font-weight: 800;">DOI</span>
             <span>${escapeHTML(w.doi_num || w.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//i, ''))} ↗</span>
           </a>` : '';
+        const pdfUrl = w.pdf ? (w.pdf_page ? `${w.pdf}#page=${w.pdf_page}` : w.pdf) : '';
+        const pdfReadLbl = typeof currentLang !== 'undefined' && currentLang === 'en'
+          ? (w.pages ? `pp. ${w.pages} · Read PDF` : 'Read PDF')
+          : typeof currentLang !== 'undefined' && currentLang === 'ru'
+            ? (w.pages ? `стр. ${w.pages} · Читать PDF` : 'Читать PDF')
+            : (w.pages ? `Səh. ${w.pages} · Oxu` : 'PDF Oxu');
+        const pdfPart = w.pdf ? `
+          <button type="button" data-pdf-url="${escapeHTML(pdfUrl)}" data-pdf-title="${escapeHTML(wTitle)}" data-pdf-author="${escapeHTML(authorName)}" data-pdf-journal="${escapeHTML(wJournal)}" onclick="event.stopPropagation(); window.openDocumentReader(this.dataset.pdfUrl, this.dataset.pdfTitle, this.dataset.pdfAuthor, this.dataset.pdfJournal);" class="science-work-journal-tag" style="cursor: pointer; text-decoration: none; font-weight: 700; color: #b91c1c; background: rgba(220, 38, 38, 0.08); border: 1px solid rgba(220, 38, 38, 0.25);" title="${escapeHTML(w.pdf)}">
+            <span style="background: #dc2626; color: #fff; padding: 1px 5px; border-radius: 3px; font-size: 0.62rem; font-weight: 800;">PDF</span>
+            <span>${escapeHTML(pdfReadLbl)} 📖</span>
+          </button>` : '';
         return `
           <div class="science-card-work-block">
             <h4 class="science-article-title"><span class="science-work-num">${idx + 1}.</span>${escapeHTML(wTitle)}</h4>
@@ -23378,6 +23442,7 @@ function initSceneTransition() {
                 <span><strong>${escapeHTML(wJournal)}</strong> (${escapeHTML(wCountry)})</span>
               </div>
               ${doiPart}
+              ${pdfPart}
             </div>
           </div>
         `;
@@ -23455,12 +23520,16 @@ function initSceneTransition() {
         ? `<ol class="science-table-list">${item.works.map(w => `<li><strong>${escapeHTML(getLocalizedText(w, 'title'))}</strong></li>`).join('')}</ol>`
         : `<strong>${escapeHTML(getLocalizedText(item.works[0], 'title'))}</strong>`;
 
+      const renderTableWorkExtra = (w) => {
+        const doiPart = w.doi ? `<br><a href="${w.doi.startsWith('http') ? w.doi : 'https://doi.org/' + w.doi}" target="_blank" rel="noopener noreferrer" style="color: #0284c7; font-weight: 600; font-size: 0.75rem;">DOI: ${escapeHTML(w.doi_num || w.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//i, ''))} ↗</a>` : '';
+        const pdfUrl = w.pdf ? (w.pdf_page ? `${w.pdf}#page=${w.pdf_page}` : w.pdf) : '';
+        const pdfPart = w.pdf ? `<br><button type="button" data-pdf-url="${escapeHTML(pdfUrl)}" data-pdf-title="${escapeHTML(getLocalizedText(w, 'title'))}" data-pdf-author="${escapeHTML(authorName)}" data-pdf-journal="${escapeHTML(getLocalizedText(w, 'journal'))}" onclick="event.stopPropagation(); window.openDocumentReader(this.dataset.pdfUrl, this.dataset.pdfTitle, this.dataset.pdfAuthor, this.dataset.pdfJournal);" style="background: rgba(220, 38, 38, 0.1); color: #dc2626; border: 1px solid rgba(220, 38, 38, 0.25); border-radius: 4px; padding: 1px 6px; font-weight: 700; font-size: 0.72rem; cursor: pointer; margin-top: 3px;">PDF (${w.pages ? 'Səh. ' + escapeHTML(w.pages) : 'Oxu'}) 📖</button>` : '';
+        return `${doiPart}${pdfPart}`;
+      };
+
       const journalsList = item.works.length > 1
-        ? `<ol class="science-table-list">${item.works.map(w => {
-          const doiPart = w.doi ? `<br><a href="${w.doi.startsWith('http') ? w.doi : 'https://doi.org/' + w.doi}" target="_blank" rel="noopener noreferrer" style="color: #0284c7; font-weight: 600; font-size: 0.75rem;">DOI: ${escapeHTML(w.doi_num || w.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//i, ''))} ↗</a>` : '';
-          return `<li>${escapeHTML(getLocalizedText(w, 'journal'))} (${escapeHTML(getLocalizedText(w, 'country'))})${doiPart}</li>`;
-        }).join('')}</ol>`
-        : `${escapeHTML(getLocalizedText(item.works[0], 'journal'))} (${escapeHTML(getLocalizedText(item.works[0], 'country'))})${item.works[0].doi ? `<br><a href="${item.works[0].doi.startsWith('http') ? item.works[0].doi : 'https://doi.org/' + item.works[0].doi}" target="_blank" rel="noopener noreferrer" style="color: #0284c7; font-weight: 600; font-size: 0.75rem;">DOI: ${escapeHTML(item.works[0].doi_num || item.works[0].doi.replace(/^https?:\/\/(dx\.)?doi\.org\//i, ''))} ↗</a>` : ''}`;
+        ? `<ol class="science-table-list">${item.works.map(w => `<li>${escapeHTML(getLocalizedText(w, 'journal'))} (${escapeHTML(getLocalizedText(w, 'country'))})${renderTableWorkExtra(w)}</li>`).join('')}</ol>`
+        : `${escapeHTML(getLocalizedText(item.works[0], 'journal'))} (${escapeHTML(getLocalizedText(item.works[0], 'country'))})${renderTableWorkExtra(item.works[0])}`;
 
       const orcidCell = item.orcid
         ? `<a href="${item.orcid}" target="_blank" rel="noopener noreferrer" class="science-table-orcid-link" title="ORCID: ${item.orcid_id}">
