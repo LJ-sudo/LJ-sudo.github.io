@@ -9523,7 +9523,7 @@ function initStructureModule() {
             const deptCount = list.filter((item) => (item[`dept_${currentLang}`] || item.dept_az || "") === deptTitle).length;
             deptHeaderHtml = `
               <tr class="major-dept-group-row">
-                <td colspan="${mode === "eyani" ? 6 : 5}">
+                <td colspan="5">
                   <div class="major-dept-group-inner">
                     <span class="major-dept-group-icon" aria-hidden="true">🏛️</span>
                     <span class="major-dept-group-title">${deptTitle}</span>
@@ -9543,13 +9543,6 @@ function initStructureModule() {
               : (currentLang === "en" ? "Part-time" : currentLang === "ru" ? "Заочно" : "Qiyabi");
           const subDegree =
             currentLang === "en" ? "Sub-bachelor" : currentLang === "ru" ? "Суббакалавр" : "Subbakalavr";
-          const tuitionHtml = mode === "eyani" && m.tuition
-            ? `<td class="td-tuition" data-label="${gT("th_tuition") || "Təhsil Haqqı (2026/2027)"}">
-                <span class="major-tuition-badge ${m.tuition >= 1300 ? "tier-gold" : "tier-navy"}">
-                  ${m.tuition} AZN <small>/ 2026–2027</small>
-                </span>
-              </td>`
-            : "";
 
           return `${deptHeaderHtml}
             <tr class="major-row" data-code="${m.code}">
@@ -9575,7 +9568,6 @@ function initStructureModule() {
                   <span class="degree-mode mode-${mode}">${modeLabel}</span>
                 </div>
               </td>
-              ${tuitionHtml}
             </tr>`;
         })
         .join("");
@@ -9611,7 +9603,6 @@ function initStructureModule() {
                   <th class="th-name">${gT("th_major") || "İxtisasın Tam Adı"}</th>
                   <th class="th-field">${gT("th_field") || "Tədris Sahəsi"}</th>
                   <th class="th-degree">${gT("th_degree") || "Təhsil Pilləsi"}</th>
-                  <th class="th-tuition">${gT("th_tuition") || "Təhsil Haqqı (2026/2027)"}</th>
                 </tr>
               </thead>
               <tbody>
