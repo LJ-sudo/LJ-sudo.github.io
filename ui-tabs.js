@@ -37,6 +37,9 @@
     academics: { tab: "science" },
     achievements: { tab: "students" },
     media: { tab: "news" },
+    director: { tab: "about", anchor: "director-address" },
+    direktor: { tab: "about", anchor: "director-address" },
+    tuition: { tab: "majors", anchor: "tuition-fees-section" },
   };
 
   // Map every section ID or sub-anchor in index.html to its exact canonical tab
@@ -45,6 +48,7 @@
     "portal-directory": "about",
     "executive-hub": "about",
     about: "about",
+    "director-address": "about",
     "about-mvv-anchor": "about",
     "labor-market-conference": "about",
     "campus-navigator": "about",
@@ -74,6 +78,7 @@
     majors: "majors",
     "majors-section": "majors",
     "tree-majors-block": "majors",
+    "tuition-fees-section": "majors",
     "education-process-section": "majors",
     roadmap: "majors",
 
@@ -355,7 +360,7 @@
 
       const isTopLevel = !focusAnchor || topLevelTargets.includes(focusAnchor);
 
-      if (isTopLevel || scrollToTop || prevTab !== nextTab) {
+      if (isTopLevel || (scrollToTop && !focusAnchor)) {
         window.scrollTo({ top: 0, behavior: "smooth" });
         return;
       }
@@ -430,9 +435,12 @@
       e.preventDefault();
       e.stopPropagation();
       const targetTab = tabTrigger.getAttribute("data-workspace-tab");
-      const focusAnchor = tabTrigger.getAttribute("data-focus-anchor") || null;
+      const rawHref = tabTrigger.getAttribute("href") || "";
+      const hrefHash = rawHref.includes("#") ? rawHref.split("#")[1] : null;
+      const focusAnchor = tabTrigger.getAttribute("data-focus-anchor") || hrefHash || null;
+      document.querySelectorAll(".nav-tab-dropdown-menu.is-open, .nav-tab-dropdown-wrapper.is-open").forEach((el) => el.classList.remove("is-open"));
       closeMobileDrawerIfOpen();
-      setActiveTab(targetTab, { scrollToTop: true, updateUrl: true, pushHistory: true, focusAnchor });
+      setActiveTab(targetTab, { scrollToTop: !focusAnchor, updateUrl: true, pushHistory: true, focusAnchor });
       return;
     }
 
