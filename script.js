@@ -1386,6 +1386,162 @@ const i18n = {
     modal_next_aria: "Növbəti",
     btn_reader_open: "Aç / Yüklə",
     news_font_inc_title: "Şrifti böyüt",
+    mob_group_4_6: "Elm · Kitabxana · Video Dərslər",
+    mob_group_7_9: "Beynəlxalq · Tələbə Həyatı · Sertifikatlar",
+    aud_scenarios_pill: "İstifadəçi Ssenariləri",
+    sub_about_history: "🏛️ Tariximiz və Missiyamız",
+    sub_about_strategy: "🎯 İnkişaf Strategiyası & Vizyon",
+    sub_about_campus: "🗺️ Kampus (5 Mərtəbə)",
+    sub_about_qarabag: "🇦🇿 Qarabağ Zəfəri & Anım",
+    sub_about_graduates: "🎓 Məzunlarımız",
+    dir_pill_about: "🏛️ Haqqımızda",
+    dir_pill_structure: "👥 Rəhbərlik və struktur",
+    labor_chip_conf: "Konfrans Tərəfdaşlığı →",
+    labor_jump_conf: "💼 Tərəfdaşlıq konfransı materialları və fotoqalereyanı aç (Tab) →",
+    labor_conf_top_pill: "💼 Dövlət Məşğulluq Agentliyi · Rəsmi Tərəfdaşlıq",
+    labor_conf_thumb2_t: "2. Tələbələr və Stend",
+    labor_conf_thumb2_s: "Kollec Stendi Qarşısında",
+    labor_conf_pdf_desc: "Tariximiz, ixtisaslar və istehsalat təcrübəsi rəsmi konfrans stendinin orijinal rəqəmsal nəşri",
+    labor_conf_pdf_open: "Oxu Zalında Aç",
+    labor_pill1_t: "Əsas Hədəf və Missiya",
+    labor_pill1_d: "Təhsil sistemi ilə əmək bazarı arasında körpülərin qurulması və real sektor tələblərinə uyğun ixtisaslaşma.",
+    labor_pill2_t: "Sənaye və HR Əməkdaşlığı",
+    labor_pill2_d: "Dövlət və özəl sektor nümayəndələri, ali və orta ixtisas təhsil müəssisələri və kadr agentliklərinin vahid platforması.",
+    labor_pill3_t: "Məzun Məşğulluğu və Təcrübə",
+    labor_pill3_d: "Tələbələrin istehsalat təcrübəsinin zənginləşdirilməsi, praktik kompetensiyalar və dayanıqlı karyera imkanları.",
+    labor_art_p1: "Dövlət Məşğulluq Agentliyinin təşkilatçılığı ilə keçirilən <strong>“Təhsil – Təlim – Məşğulluq – Sənaye: Tərəfdaşlıq Konfransı”</strong> dövlət və özəl sektorun nümayəndələrini, ali və orta ixtisas təhsili müəssisələrini, kadr agentliklərini, eləcə də insan resurslarının idarə edilməsi (HR) üzrə mütəxəssisləri bir araya gətirib.",
+    labor_art_p2: "Konfransın əsas məqsədi təhsil sistemi ilə əmək bazarı arasında əlaqələrin gücləndirilməsi, müasir əmək bazarının tələblərinə uyğun kadr hazırlığının təşviqi və təhsil müəssisələri ilə sənaye sektoru arasında səmərəli əməkdaşlıq imkanlarının genişləndirilməsi olub.",
+    labor_col1_t: "Aktual Məsələlər və Kadr Hazırlığı",
+    labor_col1_p1: "Tədbir çərçivəsində əmək bazarında mövcud və gələcək tələbat, peşə və ixtisaslar üzrə kadr hazırlığının təkmilləşdirilməsi, məzunların məşğulluq imkanlarının artırılması, tədris prosesinin real sektorun ehtiyaclarına uyğunlaşdırılması kimi aktual məsələlər müzakirə olunub.",
+    labor_col1_p2: "Xüsusilə, təhsil müəssisələri ilə işəgötürənlər arasında birbaşa əməkdaşlığın qurulmasının, tələbələrin nəzəri biliklərlə yanaşı, praktik bacarıqlara yiyələnməsinin və istehsalat təcrübəsinin daha səmərəli təşkilinin əhəmiyyəti diqqətə çatdırılıb.",
+    labor_col2_t: "Kompetensiyalar və Dialoq",
+    labor_col2_p1: "Konfransda, həmçinin işəgötürənlərin kadr seçimində üstünlük verdikləri kompetensiyalar, müasir peşə bacarıqları, rəqəmsal biliklər, əmək bazarının dəyişən tələblərinə uyğunlaşma və insan kapitalının inkişafı məsələləri ətrafında fikir mübadiləsi aparılıb.",
+    labor_col2_p2: "Belə platformalar təhsil müəssisələri, dövlət qurumları və özəl sektor arasında dialoqun inkişafına, qarşılıqlı təcrübə mübadiləsinə və gələcək əməkdaşlıq perspektivlərinin müəyyənləşdirilməsinə mühüm töhfə verir.",
+    labor_quote_tag: "Əsas Yekun Mesaj",
+    labor_quote_text: "Konfransın əsas mesajı ondan ibarətdir ki, müasir təhsil yalnız bilik verməklə kifayətlənməməli, eyni zamanda əmək bazarının tələblərinə cavab verən, peşəkar, rəqabətqabiliyyətli və praktiki bacarıqlara malik mütəxəssislərin hazırlanmasını təmin etməlidir.",
+    qarabag_official_chronicle: "Rəsmi Xronika",
+    qarabag_photos_heading: "Zəfər Səfərindən Xatirə Fotoları",
+    qarabag_photos_zoom_hint: "Böyütmək üçün toxunun 🔍",
+    qarabag_photo1_t: "Ağdam & Xankəndi",
+    qarabag_photo1_d: "Kollektivin Zəfər yürüşü və həmrəyliyi",
+    qarabag_photo2_t: "Şuşa · Cıdır Düzü",
+    qarabag_photo2_d: "Şuşanın tarixi zirvəsində xatirə fotosu",
+    qarabag_photo3_t: "Qarabağ Universiteti · Xankəndi",
+    qarabag_photo3_d: "Kollektivin Qarabağ Universitetinə tarixi ziyarəti",
+    qarabag_photo4_t: "Yuxarı Gövhər Ağa Məscidi · Şuşa",
+    qarabag_photo4_d: "Tarixi-mədəni irsimizə ehtiram və xatirə fotosu",
+    adm_status_valid: "Rəsmi Təsdiq Statusu: Qüvvədədir",
+    adm_approved_by: "Təsdiq edən: <strong>DİM & BDRNK Qəbul Komissiyası</strong>",
+    adm_approval_date: "Təsdiq Tarixi: <strong class=\"text-slate-800 dark:text-slate-200\">15 Sentyabr 2026</strong>",
+    adm_resp_struct_lbl: "Məsul struktur:",
+    adm_resp_struct_val: "Tədris hissəsi & Qəbul komissiyası",
+    adm_calc_method_lbl: "Hesablama metodu:",
+    adm_calc_method_val: "(Faktiki 775 / Plan 793) × 100% = 97.73% ≈ 98.0%",
+    adm_official_report_btn: "Rəsmi Hesabat Sənədi",
+    adm_archive_badge: "📁 RƏSMİ SƏNƏD ARXİVİ",
+    adm_archive_status: "Arxiv statusu: <strong>Qorunur / İstinad üçün</strong>",
+    adm_arch_c1_t: "2025/2026 Keçid Balları Arxivi",
+    adm_arch_c1_d: "9 və 11 illik təhsil bazası üzrə 14 ixtisasın minimal və maksimal dövlət sifarişi/ödənişli keçid balları.",
+    adm_arch_c1_a: "İxtisas ballarını müqayisə et →",
+    adm_arch_c2_t: "Tələb Olunan Sənədlər Arxivi",
+    adm_arch_c2_d: "Abituriyentlərin qeydiyyatı və portal.edu.az vasitəsilə müraciət üzrə əvvəlki dövrün qaydaları.",
+    adm_arch_c2_a: "Sənədlər siyahısına bax →",
+    adm_arch_c3_t: "Kollecin İnkişaf Hesabatları",
+    adm_arch_c3_d: "Kollecin qəbul dinamikası və son illər üzrə 98%-dən yuxarı dolma faizinin rəsmi təhlili.",
+    adm_arch_c3_a: "Audit Hesabatı (PDF) →",
+    major_name_040406: "Mühasibat uçotu",
+    major_name_040554: "Poçt rabitəsi",
+    major_name_040556: "Radio, televiziya vasitə və qurğuları",
+    major_name_040405: "Marketinq (sahələr üzrə)",
+    major_name_040544: "Mobil şəbəkə sistemləri və operatorluğu",
+    major_name_040565: "Telekommunikasiya şəbəkələri və xətləri",
+    major_name_040508: "Çoxkanallı telekommunikasiya sistemlərinin istismarı",
+    major_name_040572: "Vaqon və refrijerator sistemləri",
+    major_name_040552: "Nəqliyyatın logistikası",
+    major_name_040550: "Nəqliyyat vasitələrinin texniki istismarı",
+    major_name_040518: "Ətraf mühitin mühafizəsi və bərpası",
+    major_name_040529: "Kompüter sistemləri və kompleksləri",
+    major_name_040533: "Kompüter şəbəkəsi avadanlıqlarının təmiri və servisi",
+    major_name_040532: "Kompüter şəbəkələri və şəbəkə inzibatçılığı",
+    edu_hub1_tag: "🚆 İstehsalat Təcrübəsi",
+    edu_hub1_t: "“Azərbaycan Dəmir Yolları” QSC Təcrübə Portalı",
+    edu_hub1_d: "Nəqliyyat və rabitə ixtisasları üzrə tələbələrimizin ADY depolarında və mexaniki sınaq sexlərində praktiki hazırlığı.",
+    edu_hub1_a: "Təcrübə Portalına Keç ↗",
+    edu_hub2_tag: "📚 Metodiki Təminat",
+    edu_hub2_t: "Elektron Kitabxana və 40 Mühazirə Bazası",
+    edu_hub2_d: "Bütün tədris proqramları üzrə 80 dərs vəsaiti, 40 FBK mühazirəsi və daxili rəqəmsal oxu zalı.",
+    edu_hub2_a: "Elektron Kitabxanaya Keç →",
+    edu_hub3_tag: "🎬 Rəqəmsal Təhsil",
+    edu_hub3_t: "Video Dərslər və Açıq Dərs Studiyası",
+    edu_hub3_d: "Fənn birləşmələri üzrə 19 rəsmi video mühazirə, açıq dərs nümunələri və interaktiv təlim materialları.",
+    edu_hub3_a: "Video Dərslərə Keç →",
+    science_tb_val1: "4 Dərslik",
+    science_tb_val2: "4 Dərs Vəsaiti",
+    science_tb_val3: "11 Müəllif",
+    science_tb_entity: "🏛️ BDRNK Publik hüquqi şəxs",
+    sci_conf_cta: "💼 Sənaye Tərəfdaşlığı Konfransı →",
+    sci_open_cta: "🎬 Video Dərslər Studiyasına Keç →",
+    lib_stat_24_lec: "24 Rəsmi Mühazirə",
+    lib_stat_59_guides: "59 Dərs Vəsaiti",
+    lib_fund_room: "📍 II Mərtəbə, Otaq 206",
+    lib_kpi_lec_lbl: "Mühazirə Vəsaiti",
+    lib_kpi_books_lbl: "Dərs Vəsaiti & Kitab",
+    lib_kpi_pdf_lbl: "Daxili Oxu Zalı",
+    lib_kpi_dig_lbl: "Rəqəmsal Oxu Zalı",
+    lib_badge_40_lec: "40 Mühazirə",
+    lib_badge_80_books: "80 Kitab",
+    lib_switch_science_reg: "Elm və Nəşrlər Reyestri",
+    lib_badge_8_approved: "8 Qrifli Nəşr",
+    lib_fbk_all: "Bütün İstiqamətlər",
+    lib_fbk_4: "Elektronika, Rabitə və Metrologiya",
+    lib_fbk_5: "Nəqliyyat və Materialşünaslıq",
+    lib_fbk_6: "Azərb. Dili və Ədəbiyyat",
+    lib_fbk_7: "Tarix, Hüquq, İqtisadiyyat, Biznes və Coğrafiya",
+    lib_fbk_9: "Ekologiya və Təhlükəsizlik",
+    lib_lec_search_ph: "Mühazirə adı, mövzu və ya fənn axtar...",
+    filter_it_prog: "İT və Proqramlaşdırma",
+    filter_humanitar_subj: "Tarix və Humanitar Fənlər",
+    filter_elektronika: "Elektronika və MPS",
+    filter_metrologiya: "Metrologiya və Ölçmələr",
+    intl_stat1_val: "3 Ölkə",
+    intl_stat1_lbl: "🇦🇿 · 🇰🇿 · 🇺🇿 Regional Tərəfdaşlıq",
+    intl_stat2_val: "21 Bənd",
+    intl_stat2_lbl: "2026–2028 Tədbirlər Planı",
+    intl_stat3_val: "18+ Nəşr",
+    intl_stat3_lbl: "Xarici İndeksli Jurnallar",
+    intl_stat4_val: "10 Sertifikat",
+    intl_p1_t: "ALT Aktau adına M. Tınışpayev Nəqliyyat Kolleci",
+    intl_p1_loc: "Qazaxıstan Respublikası · Aktau",
+    intl_p1_d: "Peşə və orta ixtisas təhsili sahəsində birgə tədris proqramları, tələbə-müəllim mobilliyi və dəmiryol-nəqliyyat laboratoriyaları üzrə təcrübə mübadiləsi.",
+    intl_p2_t: "Daşkənd Nəqliyyat Texnikumu",
+    intl_p2_loc: "Özbəkistan Respublikası · Daşkənd",
+    intl_p2_d: "16 noyabr 2026 onlayn görüşü və rəsmi əməkdaşlıq sazişi əsasında nəqliyyat, rabitə, logistika və süni intellektin tədrisdə tətbiqi üzrə birgə layihələr.",
+    intl_p3_t: "Qlobal Akkreditasiya və Layihə Şəbəkəsi",
+    intl_p3_d: "İsveçrə, Böyük Britaniya, ABŞ, Yaponiya, Finlandiya, Polşa, Türkiyə və Ukrayna platformaları ilə müəllim akkreditasiyası, elmi nəşrlər və robototexnika təmsilçiliyi.",
+    intl_m1_tag: "SƏNƏD 01 · Məlumat Cədvəli",
+    intl_m1_t: "Əməkdaşlıq Memorandumları üzrə Rəsmi Reyestr",
+    intl_m1_d: "Qazaxıstan və Özbəkistan təhsil müəssisələri ilə bağlanmış ikitərəfli və üçtərəfli memorandumların tam məlumat cədvəli.",
+    intl_m1_a: "Sənədə Bax ↗",
+    intl_m2_tag: "SƏNƏD 02 · 2026–2028 Yol Xəritəsi",
+    intl_m2_t: "Üçtərəfli Tədbirlər Planı (21 Bənd)",
+    intl_m2_d: "BDRNK, ALT Aktau və Daşkənd Nəqliyyat Texnikumu arasında tədris, İT, mobillik və elmi konfranslar üzrə 21 bəndlik icra planı.",
+    intl_m2_a: "Planı İzlə ↗",
+    intl_m3_tag: "SƏNƏD 03 · 🇺🇿 Daşkənd",
+    intl_m3_t: "Daşkənd Nəqliyyat Texnikumu Memorandumu",
+    intl_m3_d: "Nəqliyyat və kommunikasiya ixtisaslarında rəqəmsal texnologiyaların inteqrasiyası və birgə akademik mübadilə sazişi.",
+    intl_m3_a: "Memorandumu Oxu ↗",
+    intl_conf_journals_cta: "📄 Xarici Elmi Jurnallar →",
+    stu_cert_kicker: "TƏLƏBƏ SERTİFİKATLARI, DİPLOMLAR VƏ FƏXRİ FƏRMANLAR",
+    stu_cert_title: "Tələbələrimizin Rəsmi Sertifikat və Diplom Kolleksiyası",
+    stu_cert_desc: "Kollecimizin fəal və istedadlı tələbələrinin beynəlxalq və respublika müsabiqələrində, idman çempionatlarında, İKT proqramlarında və mədəni tədbirlərdə qazandığı rəsmi sənədlər.",
+    stu_cert_all_cta: "🏛️ Kollec Rəsmi Diplom və Təltiflərinə Keç (24 Sənəd) →",
+    stu_cert_filter_all: "Bütün Tələbələr",
+    stu_proj_ady_cta: "🚆 Təcrübədə Olan Tələbələrimiz (ADY Portal) ↗",
+    stu_comp_all_cta: "🏆 Bütün 73 Rəsmi Diplom və Təltifə Bax →",
+    t_cert_meta1: "🏛️ <strong>Təsdiq:</strong> BDRNK Metodik Şurası",
+    t_cert_meta2: "📑 <strong>Format:</strong> Rəsmi Vahid Sənəd (PDF)",
+    t_cert_meta3: "🌍 <strong>Status:</strong> Beynəlxalq İndeksləşmə",
+    t_cert_modal_title: "Sertifikat Məlumatı",
   },
   en: {
     hero_qarabag_cta: "Karabakh Victory",
@@ -2757,6 +2913,162 @@ const i18n = {
     modal_next_aria: "Next",
     btn_reader_open: "Open / Download",
     news_font_inc_title: "Increase Font Size",
+    mob_group_4_6: "Science · Library · Video Lessons",
+    mob_group_7_9: "International · Student Life · Certificates",
+    aud_scenarios_pill: "User Scenarios",
+    sub_about_history: "🏛️ History & Mission",
+    sub_about_strategy: "🎯 Strategy & Vision",
+    sub_about_campus: "🗺️ Campus (5 Floors)",
+    sub_about_qarabag: "🇦🇿 Karabakh Victory & Memorial",
+    sub_about_graduates: "🎓 Our Graduates",
+    dir_pill_about: "🏛️ About Us",
+    dir_pill_structure: "👥 Leadership & Structure",
+    labor_chip_conf: "Partnership Conference →",
+    labor_jump_conf: "💼 Open Partnership Conference Materials & Photo Gallery →",
+    labor_conf_top_pill: "💼 State Employment Agency · Official Partnership",
+    labor_conf_thumb2_t: "2. Students & Display",
+    labor_conf_thumb2_s: "In Front of College Stand",
+    labor_conf_pdf_desc: "Original digital publication of the official conference stand featuring history, majors, and industrial internships",
+    labor_conf_pdf_open: "Open in Reader",
+    labor_pill1_t: "Core Goal & Mission",
+    labor_pill1_d: "Building bridges between education and the labor market and specializing in accordance with real industry demands.",
+    labor_pill2_t: "Industry & HR Cooperation",
+    labor_pill2_d: "A unified platform bringing together public and private sector representatives, higher and vocational institutions, and HR agencies.",
+    labor_pill3_t: "Graduate Employment & Practice",
+    labor_pill3_d: "Enriching students' industrial internships, practical competencies, and sustainable career pathways.",
+    labor_art_p1: "Organized by the State Employment Agency, the <strong>“Education – Training – Employment – Industry: Partnership Conference”</strong> brought together representatives of public and private sectors, higher and secondary specialized institutions, recruitment agencies, and HR specialists.",
+    labor_art_p2: "The main objective of the conference was to strengthen links between the education system and the labor market, promote training aligned with modern labor demands, and expand effective cooperation between educational institutions and industry.",
+    labor_col1_t: "Current Issues & Workforce Training",
+    labor_col1_p1: "Discussions covered current and future labor market demand, improving specialist training across professions, increasing graduate employment opportunities, and aligning curricula with real sector needs.",
+    labor_col1_p2: "In particular, the importance of establishing direct cooperation between educational institutions and employers, equipping students with practical skills alongside theory, and organizing industrial internships effectively was emphasized.",
+    labor_col2_t: "Competencies & Dialogue",
+    labor_col2_p1: "Participants also exchanged views on employer selection competencies, modern vocational skills, digital literacy, adapting to evolving labor demands, and human capital development.",
+    labor_col2_p2: "Such platforms significantly contribute to developing dialogue among educational institutions, public bodies, and the private sector, fostering mutual experience exchange and defining future cooperation prospects.",
+    labor_quote_tag: "Key Closing Message",
+    labor_quote_text: "The main message of the conference is that modern education must not stop at transferring knowledge, but must also ensure the training of competitive professionals equipped with practical skills matching labor market needs.",
+    qarabag_official_chronicle: "Official Chronicle",
+    qarabag_photos_heading: "Commemorative Photos from the Victory Tour",
+    qarabag_photos_zoom_hint: "Tap to zoom 🔍",
+    qarabag_photo1_t: "Aghdam & Khankendi",
+    qarabag_photo1_d: "Victory tour and collective solidarity",
+    qarabag_photo2_t: "Shusha · Jydyr Duzu",
+    qarabag_photo2_d: "Commemorative photo on the historic peak of Shusha",
+    qarabag_photo3_t: "Karabakh University · Khankendi",
+    qarabag_photo3_d: "Historic visit of the college collective to Karabakh University",
+    qarabag_photo4_t: "Upper Govhar Agha Mosque · Shusha",
+    qarabag_photo4_d: "Tribute to our historical and cultural heritage",
+    adm_status_valid: "Official Approval Status: Active",
+    adm_approved_by: "Approved by: <strong>SEC & BDRNK Admissions Committee</strong>",
+    adm_approval_date: "Approval Date: <strong class=\"text-slate-800 dark:text-slate-200\">15 September 2026</strong>",
+    adm_resp_struct_lbl: "Responsible body:",
+    adm_resp_struct_val: "Academic Office & Admissions Committee",
+    adm_calc_method_lbl: "Calculation method:",
+    adm_calc_method_val: "(Actual 775 / Plan 793) × 100% = 97.73% ≈ 98.0%",
+    adm_official_report_btn: "Official Report Document",
+    adm_archive_badge: "📁 OFFICIAL DOCUMENT ARCHIVE",
+    adm_archive_status: "Archive status: <strong>Preserved / For Reference</strong>",
+    adm_arch_c1_t: "2025/2026 Passing Scores Archive",
+    adm_arch_c1_d: "Minimum and maximum state-funded and fee-paying passing scores across 14 majors on 9- and 11-year bases.",
+    adm_arch_c1_a: "Compare major scores →",
+    adm_arch_c2_t: "Required Documents Archive",
+    adm_arch_c2_d: "Previous period guidelines for applicant registration and portal.edu.az submissions.",
+    adm_arch_c2_a: "View document checklist →",
+    adm_arch_c3_t: "College Development Reports",
+    adm_arch_c3_d: "Official analysis of college admissions dynamics and over 98% enrollment fill rate in recent years.",
+    adm_arch_c3_a: "Audit Report (PDF) →",
+    major_name_040406: "Accounting",
+    major_name_040554: "Postal Communication",
+    major_name_040556: "Radio, TV Tools and Equipment",
+    major_name_040405: "Marketing (by sectors)",
+    major_name_040544: "Mobile Network Systems and Operation",
+    major_name_040565: "Telecommunication Networks and Lines",
+    major_name_040508: "Operation of Multi-channel Telecom Systems",
+    major_name_040572: "Wagon and Refrigerator Systems",
+    major_name_040552: "Transport Logistics",
+    major_name_040550: "Technical Operation of Vehicles",
+    major_name_040518: "Environmental Protection and Restoration",
+    major_name_040529: "Computer Systems and Complexes",
+    major_name_040533: "Repair and Service of Computer Network Equipment",
+    major_name_040532: "Computer Networks and Network Administration",
+    edu_hub1_tag: "🚆 Industrial Internship",
+    edu_hub1_t: "“Azerbaijan Railways” CJSC Internship Portal",
+    edu_hub1_d: "Practical training of our transport and communications students in ADY depots and mechanical testing workshops.",
+    edu_hub1_a: "Open Internship Portal ↗",
+    edu_hub2_tag: "📚 Methodical Provision",
+    edu_hub2_t: "Digital Library & 40-Lecture Database",
+    edu_hub2_d: "80 textbooks, 40 FBK lecture packs, and an internal digital reading room across all academic programs.",
+    edu_hub2_a: "Open Digital Library →",
+    edu_hub3_tag: "🎬 Digital Education",
+    edu_hub3_t: "Video Lessons & Open Class Studio",
+    edu_hub3_d: "19 official video lectures, open lesson demonstrations, and interactive learning materials across subject commissions.",
+    edu_hub3_a: "Go to Video Lessons →",
+    science_tb_val1: "4 Textbooks",
+    science_tb_val2: "4 Study Guides",
+    science_tb_val3: "11 Authors",
+    science_tb_entity: "🏛️ BDRNK Public Legal Entity",
+    sci_conf_cta: "💼 Industry Partnership Conference →",
+    sci_open_cta: "🎬 Go to Video Lessons Studio →",
+    lib_stat_24_lec: "24 Official Lectures",
+    lib_stat_59_guides: "59 Study Guides",
+    lib_fund_room: "📍 2nd Floor, Room 206",
+    lib_kpi_lec_lbl: "Lecture Manuals",
+    lib_kpi_books_lbl: "Textbooks & Books",
+    lib_kpi_pdf_lbl: "Reading Room",
+    lib_kpi_dig_lbl: "Digital Archive",
+    lib_badge_40_lec: "40 Lectures",
+    lib_badge_80_books: "80 Books",
+    lib_switch_science_reg: "Science & Publications Registry",
+    lib_badge_8_approved: "8 Approved Editions",
+    lib_fbk_all: "All Disciplines",
+    lib_fbk_4: "Electronics, Telecom & Metrology",
+    lib_fbk_5: "Transport & Materials Science",
+    lib_fbk_6: "Azerbaijani Language & Literature",
+    lib_fbk_7: "History, Law, Economics, Business & Geography",
+    lib_fbk_9: "Ecology & Safety",
+    lib_lec_search_ph: "Search lecture title, topic or subject...",
+    filter_it_prog: "IT & Programming",
+    filter_humanitar_subj: "History & Humanities",
+    filter_elektronika: "Electronics & MPS",
+    filter_metrologiya: "Metrology & Measurements",
+    intl_stat1_val: "3 Countries",
+    intl_stat1_lbl: "🇦🇿 · 🇰🇿 · 🇺🇿 Regional Partnership",
+    intl_stat2_val: "21 Clauses",
+    intl_stat2_lbl: "2026–2028 Action Plan",
+    intl_stat3_val: "18+ Publications",
+    intl_stat3_lbl: "Foreign Indexed Journals",
+    intl_stat4_val: "10 Certificates",
+    intl_p1_t: "M. Tynyshbayev Aktau Transport College (ALT)",
+    intl_p1_loc: "Republic of Kazakhstan · Aktau",
+    intl_p1_d: "Joint educational programs in vocational and secondary specialized education, student-faculty mobility, and railway laboratory exchange.",
+    intl_p2_t: "Tashkent Transport Technical School",
+    intl_p2_loc: "Republic of Uzbekistan · Tashkent",
+    intl_p2_d: "Joint projects in transport, communications, logistics, and AI integration in education based on the Nov 16, 2026 agreement.",
+    intl_p3_t: "Global Accreditation & Project Network",
+    intl_p3_d: "Faculty accreditation, scientific publishing, and robotics representation across Switzerland, UK, USA, Japan, Finland, Poland, Türkiye, and Ukraine.",
+    intl_m1_tag: "DOC 01 · Registry Table",
+    intl_m1_t: "Official Registry of Cooperation Memorandums",
+    intl_m1_d: "Complete data registry of bilateral and trilateral memorandums signed with Kazakhstani and Uzbekistani institutions.",
+    intl_m1_a: "View Document ↗",
+    intl_m2_tag: "DOC 02 · 2026–2028 Roadmap",
+    intl_m2_t: "Trilateral Action Plan (21 Clauses)",
+    intl_m2_d: "21-point implementation roadmap between BDRNK, ALT Aktau, and Tashkent Transport Technical School on education, IT, mobility, and conferences.",
+    intl_m2_a: "Follow Plan ↗",
+    intl_m3_tag: "DOC 03 · 🇺🇿 Tashkent",
+    intl_m3_t: "Tashkent Transport Technical School Memorandum",
+    intl_m3_d: "Agreement on integrating digital technologies and joint academic exchange in transport and communications majors.",
+    intl_m3_a: "Read Memorandum ↗",
+    intl_conf_journals_cta: "📄 Foreign Scientific Journals →",
+    stu_cert_kicker: "STUDENT CERTIFICATES, DIPLOMAS & HONORARY DECREES",
+    stu_cert_title: "Official Student Certificate and Diploma Collection",
+    stu_cert_desc: "Official documents earned by active and talented students in international and national competitions, sports championships, IT programs, and cultural events.",
+    stu_cert_all_cta: "🏛️ Go to Official College Diplomas & Awards (24 Docs) →",
+    stu_cert_filter_all: "All Students",
+    stu_proj_ady_cta: "🚆 Students on Internship (ADY Portal) ↗",
+    stu_comp_all_cta: "🏆 View All 73 Official Diplomas & Awards →",
+    t_cert_meta1: "🏛️ <strong>Approved by:</strong> BDRNK Methodical Council",
+    t_cert_meta2: "📑 <strong>Format:</strong> Official Unified Document (PDF)",
+    t_cert_meta3: "🌍 <strong>Status:</strong> International Indexing",
+    t_cert_modal_title: "Certificate Details",
   },
   ru: {
     hero_qarabag_cta: "Карабахская Победа",
@@ -4127,6 +4439,162 @@ const i18n = {
     modal_next_aria: "Следующий",
     btn_reader_open: "Открыть / Скачать",
     news_font_inc_title: "Увеличить шрифт",
+    mob_group_4_6: "Наука · Библиотека · Видеоуроки",
+    mob_group_7_9: "Междунар. связи · Студенты · Сертификаты",
+    aud_scenarios_pill: "Сценарии",
+    sub_about_history: "🏛️ История и миссия",
+    sub_about_strategy: "🎯 Стратегия развития и видение",
+    sub_about_campus: "🗺️ Кампус (5 этажей)",
+    sub_about_qarabag: "🇦🇿 Карабахская Победа и память",
+    sub_about_graduates: "🎓 Наши выпускники",
+    dir_pill_about: "🏛️ О нас",
+    dir_pill_structure: "👥 Руководство и структура",
+    labor_chip_conf: "Конференция партнёрства →",
+    labor_jump_conf: "💼 Открыть материалы и фотогалерею конференции (Вкладка) →",
+    labor_conf_top_pill: "💼 Государственное агентство занятости · Официальное партнёрство",
+    labor_conf_thumb2_t: "2. Студенты и стенд",
+    labor_conf_thumb2_s: "Перед стендом колледжа",
+    labor_conf_pdf_desc: "Оригинальное цифровое издание официального стенда конференции об истории, специальностях и практике",
+    labor_conf_pdf_open: "Открыть в читальном зале",
+    labor_pill1_t: "Главная цель и миссия",
+    labor_pill1_d: "Наведение мостов между системой образования и рынком труда и специализация под запросы реального сектора.",
+    labor_pill2_t: "Сотрудничество с индустрией и HR",
+    labor_pill2_d: "Единая платформа представителей государственного и частного секторов, вузов, колледжей и кадровых агентств.",
+    labor_pill3_t: "Трудоустройство и практика",
+    labor_pill3_d: "Обогащение производственной практики студентов, практические компетенции и устойчивые карьерные возможности.",
+    labor_art_p1: "Организованная Государственным агентством занятости <strong>«Конференция партнёрства: Образование – Обучение – Занятость – Индустрия»</strong> объединила представителей государственного и частного секторов, высших и средних специальных учебных заведений, кадровых агентств и HR-специалистов.",
+    labor_art_p2: "Основной целью конференции стало укрепление связей между системой образования и рынком труда, содействие подготовке кадров в соответствии с современными требованиями и расширение эффективного сотрудничества учебных заведений с промышленностью.",
+    labor_col1_t: "Актуальные вопросы и подготовка кадров",
+    labor_col1_p1: "В рамках мероприятия обсуждались текущие и будущие потребности рынка труда, совершенствование подготовки по профессиям и специальностям, повышение шансов трудоустройства выпускников и адаптация учебного процесса к нуждам реального сектора.",
+    labor_col1_p2: "Особо подчёркивалась важность прямого сотрудничества учебных заведений с работодателями, освоения студентами практических навыков наряду с теорией и более эффективной организации производственной практики.",
+    labor_col2_t: "Компетенции и диалог",
+    labor_col2_p1: "Участники конференции также обменялись мнениями о компетенциях, которым работодатели отдают предпочтение при подборе персонала, современных профессиональных и цифровых навыках, адаптации к изменениям рынка труда и развитии человеческого капитала.",
+    labor_col2_p2: "Подобные платформы вносят весомый вклад в развитие диалога между образовательными учреждениями, государственными органами и бизнесом, взаимный обмен опытом и определение перспектив дальнейшего сотрудничества.",
+    labor_quote_tag: "Ключевой итог",
+    labor_quote_text: "Главный посыл конференции заключается в том, что современное образование не должно ограничиваться передачей знаний — оно обязано обеспечивать подготовку конкурентоспособных специалистов с практическими навыками, отвечающими запросам рынка труда.",
+    qarabag_official_chronicle: "Официальная хроника",
+    qarabag_photos_heading: "Памятные фото из поездки Победы",
+    qarabag_photos_zoom_hint: "Нажмите для увеличения 🔍",
+    qarabag_photo1_t: "Агдам и Ханкенди",
+    qarabag_photo1_d: "Поездка Победы и единство коллектива",
+    qarabag_photo2_t: "Шуша · Джидыр Дюзю",
+    qarabag_photo2_d: "Памятное фото на исторической вершине Шуши",
+    qarabag_photo3_t: "Карабахский университет · Ханкенди",
+    qarabag_photo3_d: "Исторический визит коллектива в Карабахский университет",
+    qarabag_photo4_t: "Мечеть Юхары Гёвхар-ага · Шуша",
+    qarabag_photo4_d: "Дань уважения историко-культурному наследию",
+    adm_status_valid: "Официальный статус: Действует",
+    adm_approved_by: "Утверждено: <strong>ГЭЦ и Приёмная комиссия БГКСТ</strong>",
+    adm_approval_date: "Дата утверждения: <strong class=\"text-slate-800 dark:text-slate-200\">15 сентября 2026</strong>",
+    adm_resp_struct_lbl: "Ответственная структура:",
+    adm_resp_struct_val: "Учебная часть и Приёмная комиссия",
+    adm_calc_method_lbl: "Метод расчёта:",
+    adm_calc_method_val: "(Фактически 775 / План 793) × 100% = 97.73% ≈ 98.0%",
+    adm_official_report_btn: "Официальный отчёт",
+    adm_archive_badge: "📁 АРХИВ ОФИЦИАЛЬНЫХ ДОКУМЕНТОВ",
+    adm_archive_status: "Статус архива: <strong>Хранится / Для справки</strong>",
+    adm_arch_c1_t: "Архив проходных баллов 2025/2026",
+    adm_arch_c1_d: "Минимальные и максимальные бюджетные/платные проходные баллы по 14 специальностям на базе 9 и 11 классов.",
+    adm_arch_c1_a: "Сравнить баллы →",
+    adm_arch_c2_t: "Архив необходимых документов",
+    adm_arch_c2_d: "Правила предыдущего периода по регистрации абитуриентов и подаче заявлений через portal.edu.az.",
+    adm_arch_c2_a: "Список документов →",
+    adm_arch_c3_t: "Отчёты о развитии колледжа",
+    adm_arch_c3_d: "Официальный анализ динамики приёма и более чем 98%-го заполнения мест за последние годы.",
+    adm_arch_c3_a: "Аудиторский отчёт (PDF) →",
+    major_name_040406: "Бухгалтерский учет",
+    major_name_040554: "Почтовая связь",
+    major_name_040556: "Радио, ТВ средства и оборудование",
+    major_name_040405: "Маркетинг (по отраслям)",
+    major_name_040544: "Системы мобильной связи и операторство",
+    major_name_040565: "Телекоммуникационные сети и линии",
+    major_name_040508: "Эксплуатация многоканальных телеком систем",
+    major_name_040572: "Вагонные и рефрижераторные системы",
+    major_name_040552: "Транспортная логистика",
+    major_name_040550: "Техническая эксплуатация транспорта",
+    major_name_040518: "Охрана и восстановление окружающей среды",
+    major_name_040529: "Компьютерные системы и комплексы",
+    major_name_040533: "Ремонт и сервис компьютерного сетевого оборудования",
+    major_name_040532: "Компьютерные сети и сетевое администрирование",
+    edu_hub1_tag: "🚆 Производственная практика",
+    edu_hub1_t: "Портал практики ЗАО «Азербайджанские железные дороги»",
+    edu_hub1_d: "Практическая подготовка студентов транспортных и связных специальностей в депо и цехах АЖД.",
+    edu_hub1_a: "Перейти на портал практики ↗",
+    edu_hub2_tag: "📚 Методическое обеспечение",
+    edu_hub2_t: "Электронная библиотека и база из 40 лекций",
+    edu_hub2_d: "80 учебных пособий, 40 лекционных материалов ПЦК и встроенный цифровой читальный зал.",
+    edu_hub2_a: "В электронную библиотеку →",
+    edu_hub3_tag: "🎬 Цифровое образование",
+    edu_hub3_t: "Студия видеоуроков и открытых уроков",
+    edu_hub3_d: "19 официальных видеолекций по предметам, открытые уроки и интерактивные учебные материалы.",
+    edu_hub3_a: "Перейти к видеоурокам →",
+    science_tb_val1: "4 учебника",
+    science_tb_val2: "4 пособия",
+    science_tb_val3: "11 авторов",
+    science_tb_entity: "🏛️ БГКСТ ЮЛПП",
+    sci_conf_cta: "💼 Конференция индустриального партнёрства →",
+    sci_open_cta: "🎬 В студию видеоуроков →",
+    lib_stat_24_lec: "24 официальные лекции",
+    lib_stat_59_guides: "59 учебных пособий",
+    lib_fund_room: "📍 II этаж, кабинет 206",
+    lib_kpi_lec_lbl: "Лекционные материалы",
+    lib_kpi_books_lbl: "Пособия и учебники",
+    lib_kpi_pdf_lbl: "Читальный зал",
+    lib_kpi_dig_lbl: "Цифровой архив",
+    lib_badge_40_lec: "40 лекций",
+    lib_badge_80_books: "80 книг",
+    lib_switch_science_reg: "Реестр науки и изданий",
+    lib_badge_8_approved: "8 изданий с грифом",
+    lib_fbk_all: "Все направления",
+    lib_fbk_4: "Электроника, связь и метрология",
+    lib_fbk_5: "Транспорт и материаловедение",
+    lib_fbk_6: "Азерб. язык и литература",
+    lib_fbk_7: "История, право, экономика и география",
+    lib_fbk_9: "Экология и безопасность",
+    lib_lec_search_ph: "Поиск лекции, темы или предмета...",
+    filter_it_prog: "ИТ и программирование",
+    filter_humanitar_subj: "История и гуманитарные науки",
+    filter_elektronika: "Электроника и МПС",
+    filter_metrologiya: "Метрология и измерения",
+    intl_stat1_val: "3 страны",
+    intl_stat1_lbl: "🇦🇿 · 🇰🇿 · 🇺🇿 Региональное партнёрство",
+    intl_stat2_val: "21 пункт",
+    intl_stat2_lbl: "План мероприятий 2026–2028",
+    intl_stat3_val: "18+ публикаций",
+    intl_stat3_lbl: "Зарубежные индексные журналы",
+    intl_stat4_val: "10 сертификатов",
+    intl_p1_t: "Актауский транспортный колледж им. М. Тынышпаева (ALT)",
+    intl_p1_loc: "Республика Казахстан · Актау",
+    intl_p1_d: "Совместные учебные программы в сфере профессионального образования, академическая мобильность и обмен опытом в железнодорожных лабораториях.",
+    intl_p2_t: "Ташкентский транспортный техникум",
+    intl_p2_loc: "Республика Узбекистан · Ташкент",
+    intl_p2_d: "Совместные проекты по транспорту, связи, логистике и применению ИИ в обучении на основе соглашения от 16 ноября 2026 года.",
+    intl_p3_t: "Глобальная сеть аккредитации и проектов",
+    intl_p3_d: "Аккредитация преподавателей, научные публикации и робототехника с партнёрами из Швейцарии, Великобритании, США, Японии, Финляндии, Польши, Турции и Украины.",
+    intl_m1_tag: "ДОК 01 · Реестр",
+    intl_m1_t: "Официальный реестр меморандумов о сотрудничестве",
+    intl_m1_d: "Полный реестр двусторонних и трёхсторонних меморандумов, подписанных с учебными заведениями Казахстана и Узбекистана.",
+    intl_m1_a: "Смотреть документ ↗",
+    intl_m2_tag: "ДОК 02 · Дорожная карта 2026–2028",
+    intl_m2_t: "Трёхсторонний план мероприятий (21 пункт)",
+    intl_m2_d: "План реализации из 21 пункта между БДРНК, ALT Актау и Ташкентским транспортным техникумом по обучению, ИТ, мобильности и конференциям.",
+    intl_m2_a: "Смотреть план ↗",
+    intl_m3_tag: "ДОК 03 · 🇺🇿 Ташкент",
+    intl_m3_t: "Меморандум с Ташкентским транспортным техникумом",
+    intl_m3_d: "Соглашение об интеграции цифровых технологий и совместном академическом обмене в транспортных и связных специальностях.",
+    intl_m3_a: "Читать меморандум ↗",
+    intl_conf_journals_cta: "📄 Зарубежные научные журналы →",
+    stu_cert_kicker: "СТУДЕНЧЕСКИЕ СЕРТИФИКАТЫ, ДИПЛОМЫ И ПОЧЁТНЫЕ ГРАМОТЫ",
+    stu_cert_title: "Официальная коллекция сертификатов и дипломов студентов",
+    stu_cert_desc: "Официальные документы, завоёванные активными и талантливыми студентами колледжа на международных и республиканских конкурсах, чемпионатах, ИТ-программах и культурных мероприятиях.",
+    stu_cert_all_cta: "🏛️ К официальным дипломам и наградам колледжа (24 док.) →",
+    stu_cert_filter_all: "Все студенты",
+    stu_proj_ady_cta: "🚆 Студенты на практике (Портал АЖД) ↗",
+    stu_comp_all_cta: "🏆 Смотреть все 73 официальных диплома →",
+    t_cert_meta1: "🏛️ <strong>Утверждено:</strong> Методический совет БГКСТ",
+    t_cert_meta2: "📑 <strong>Формат:</strong> Официальный единый документ (PDF)",
+    t_cert_meta3: "🌍 <strong>Статус:</strong> Международная индексация",
+    t_cert_modal_title: "Информация о сертификате",
   },
 };
 
@@ -10864,7 +11332,8 @@ function initLibraryModule() {
 
     const booksMetaPill = document.getElementById("lib-books-meta-pill");
     if (booksMetaPill) {
-      booksMetaPill.textContent = `${data.length} kitab`;
+      const bookWord = currentLang === "en" ? "books" : currentLang === "ru" ? "книг" : "kitab";
+      booksMetaPill.textContent = `${data.length} ${bookWord}`;
     }
 
     if (data.length === 0) {
@@ -11871,16 +12340,20 @@ function initLibraryModule() {
     });
 
     if (libLecResultsCount) {
-      libLecResultsCount.textContent = `${filtered.length} mühazirə tapıldı`;
+      const foundWord = currentLang === "en" ? "lectures found" : currentLang === "ru" ? "лекций найдено" : "mühazirə tapıldı";
+      libLecResultsCount.textContent = `${filtered.length} ${foundWord}`;
     }
 
     if (filtered.length === 0) {
+      const noLecTitle = currentLang === "en" ? "No lectures found matching your search" : currentLang === "ru" ? "По вашему запросу лекции не найдены" : "Axtarışa uyğun mühazirə tapılmadı";
+      const noLecDesc = currentLang === "en" ? "Try changing the subject direction, format, or search query." : currentLang === "ru" ? "Попробуйте изменить направление, формат или поисковый запрос." : "Fənn istiqaməti, format və ya axtarış sözünü dəyişdirərək yenidən cəhd edin.";
+      const resetLbl = currentLang === "en" ? "Show All Lectures" : currentLang === "ru" ? "Показать все лекции" : "Bütün Mühazirələri Göstər";
       libLecturesGrid.innerHTML = `
         <div class="lib-lec-empty">
           <div class="lib-lec-empty-icon">🔍</div>
-          <h4>Axtarışa uyğun mühazirə tapılmadı</h4>
-          <p>Fənn istiqaməti, format və ya axtarış sözünü dəyişdirərək yenidən cəhd edin.</p>
-          <button type="button" class="lib-lec-reset-btn" id="lib-lec-empty-reset">Bütün Mühazirələri Göstər (21)</button>
+          <h4>${noLecTitle}</h4>
+          <p>${noLecDesc}</p>
+          <button type="button" class="lib-lec-reset-btn" id="lib-lec-empty-reset">${resetLbl} (${fbkLecturesArchive.length})</button>
         </div>
       `;
       document.getElementById("lib-lec-empty-reset")?.addEventListener("click", () => {
@@ -11900,7 +12373,9 @@ function initLibraryModule() {
       .map((lec) => {
         const isPdf = lec.format === "pdf";
         const formatBadgeClass = isPdf ? "fmt-pdf" : "fmt-docx";
-        const formatLabel = isPdf ? "📕 PDF · Oxu Zalı" : "📘 DOCX · Word";
+        const roomWord = currentLang === "en" ? "Reading Room" : currentLang === "ru" ? "Читальный зал" : "Oxu Zalı";
+        const formatLabel = isPdf ? `📕 PDF · ${roomWord}` : "📘 DOCX · Word";
+        const openRoomBtnText = currentLang === "en" ? "Open in Reading Room" : currentLang === "ru" ? "Открыть в читальном зале" : "Oxu Zalında Aç";
         const safeUrl = encodeURI(lec.url);
 
         return `
@@ -11935,7 +12410,7 @@ function initLibraryModule() {
             <div class="lib-lec-actions">
               <button type="button" class="lib-lec-btn-read" data-open-lec="${lec.id}" style="width:100%; justify-content:center;">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                <span>Oxu Zalında Aç</span>
+                <span>${openRoomBtnText}</span>
               </button>
             </div>
           </article>
@@ -12046,11 +12521,19 @@ function initLibraryModule() {
 
   // Update textbooks badge count dynamically if present
   const booksSwitchBadge = document.querySelector('#lib-master-switcher [data-view="books"] .lib-switch-badge');
-  if (booksSwitchBadge && typeof libraryData !== "undefined") {
-    booksSwitchBadge.textContent = `${libraryData.length} Kitab`;
+  function syncBooksSwitchBadge() {
+    if (booksSwitchBadge && typeof libraryData !== "undefined") {
+      const bookWord = currentLang === "en" ? "Books" : currentLang === "ru" ? "книг" : "Kitab";
+      booksSwitchBadge.textContent = `${libraryData.length} ${bookWord}`;
+    }
   }
+  syncBooksSwitchBadge();
 
   renderLibraryLectures();
+  document.addEventListener("languageChanged", () => {
+    syncBooksSwitchBadge();
+    renderLibraryLectures();
+  });
   setMasterView("books");
 }
 
@@ -27546,11 +28029,15 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
       const confCard = document.createElement("article");
       confCard.className = "portal-hub-card";
       confCard.style.cursor = "pointer";
+      const cTag = lang === "en" ? "💼 Partnership Conference" : lang === "ru" ? "💼 Конференция партнёрства" : "💼 Tərəfdaşlıq Konfransı";
+      const cTitle = lang === "en" ? "“Education – Training – Employment – Industry: Partnership Conference”" : lang === "ru" ? "«Образование – Обучение – Занятость – Индустрия: Конференция партнёрства»" : "“Təhsil – Təlim – Məşğulluq – Sənaye: Tərəfdaşlıq Konfransı”";
+      const cDesc = lang === "en" ? "Official conference on labor market alignment and workforce training with the State Employment Agency." : lang === "ru" ? "Официальная конференция по соответствию рынку труда и подготовке кадров с Государственным агентством занятости." : "Dövlət Məşğulluq Agentliyi ilə əmək bazarına uyğunluq və kadr hazırlığı üzrə rəsmi konfrans.";
+      const cBtn = lang === "en" ? "View Conference →" : lang === "ru" ? "Смотреть конференцию →" : "Konfransa Bax →";
       confCard.innerHTML = `
-        <span class="portal-hub-tag">💼 Tərəfdaşlıq Konfransı</span>
-        <h4 class="portal-hub-title">“Təhsil – Təlim – Məşğulluq – Sənaye: Tərəfdaşlıq Konfransı”</h4>
-        <p class="portal-hub-desc">Dövlət Məşğulluq Agentliyi ilə əmək bazarına uyğunluq və kadr hazırlığı üzrə rəsmi konfrans.</p>
-        <button type="button" class="portal-hub-link">Konfransa Bax →</button>
+        <span class="portal-hub-tag">${cTag}</span>
+        <h4 class="portal-hub-title">${cTitle}</h4>
+        <p class="portal-hub-desc">${cDesc}</p>
+        <button type="button" class="portal-hub-link">${cBtn}</button>
       `;
       confCard.addEventListener("click", () => {
         const tabBtn = document.getElementById("tab-btn-conference");
@@ -27572,13 +28059,19 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
     const sciOpenGrid = document.getElementById("science-open-lessons-grid");
     if (sciOpenGrid) {
       if (typeof openLessonsData !== "undefined" && openLessonsData.length) {
+        const openBadgePrefix = lang === "en" ? "OPEN LESSON" : lang === "ru" ? "ОТКРЫТЫЙ УРОК" : "AÇIQ DƏRS";
+        const openWatchBtn = lang === "en" ? "Watch Video & Read Notes →" : lang === "ru" ? "Смотреть видео и заметку →" : "Videoya və Pedaqoji Yazıya Bax →";
         sciOpenGrid.innerHTML = openLessonsData.map((lesson) => {
+          const subj = lesson["subject_" + lang] || lesson.subject_az || "";
+          const teach = lesson["teacher_" + lang] || lesson.teacher_az || "";
+          const lTitle = lesson["title_" + lang] || lesson.title_az || "";
+          const lDesc = lesson["desc_" + lang] || lesson.desc_az || "";
           return `
             <article class="portal-hub-card cursor-pointer" data-open-lesson-jump="${lesson.id}">
-              <span class="portal-hub-tag">${lesson.subject_icon} AÇIQ DƏRS · ${lesson.subject_az}</span>
-              <h4 class="portal-hub-title">${lesson.teacher_az}: ${lesson.title_az}</h4>
-              <p class="portal-hub-desc">${lesson.desc_az}</p>
-              <button type="button" class="portal-hub-link">Videoya və Pedaqoji Yazıya Bax →</button>
+              <span class="portal-hub-tag">${lesson.subject_icon} ${openBadgePrefix} · ${safeEsc(subj)}</span>
+              <h4 class="portal-hub-title">${safeEsc(teach)}: ${safeEsc(lTitle)}</h4>
+              <p class="portal-hub-desc">${safeEsc(lDesc)}</p>
+              <button type="button" class="portal-hub-link">${openWatchBtn}</button>
             </article>
           `;
         }).join("");
@@ -27625,11 +28118,13 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
         const card = document.createElement("article");
         card.className = "portal-hub-card";
         card.style.cursor = "pointer";
+        const projTag = lang === "en" ? "🇺🇸 FIRST Robotics & NASA Project" : lang === "ru" ? "🇺🇸 Проект FIRST Robotics и NASA" : "🇺🇸 FIRST Robotics & NASA Layihəsi";
+        const projBtn = lang === "en" ? "Open Project File →" : lang === "ru" ? "Открыть досье проекта →" : "Layihə Dosyesini Aç →";
         card.innerHTML = `
-          <span class="portal-hub-tag">🇺🇸 FIRST Robotics & NASA Layihəsi</span>
+          <span class="portal-hub-tag">${projTag}</span>
           <h4 class="portal-hub-title">${safeEsc(senan["fullName_" + lang] || senan.fullName_az)}</h4>
           <p class="portal-hub-desc">${safeEsc((senan["quote_" + lang] || senan.quote_az || "").slice(0, 165))}...</p>
-          <button type="button" class="portal-hub-link">Layihə Dosyesini Aç →</button>
+          <button type="button" class="portal-hub-link">${projBtn}</button>
         `;
         card.addEventListener("click", () => {
           if (typeof window.openHonorModal === "function") {
@@ -27646,6 +28141,7 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
       const compNews = matchNews(/olimpiada|müsabiqə|spartakiada|voleybol yarışı|çempionat/i, 5);
       renderNewsCardsInto(stuCompGrid, compNews, "Müsabiqə / Olimpiada");
       if (hStudents.length) {
+        const winnerBtn = lang === "en" ? "View Winner File →" : lang === "ru" ? "Смотреть досье победителя →" : "Qalib Dosyesinə Bax →";
         hStudents.forEach((st) => {
           const card = document.createElement("article");
           card.className = "portal-hub-card";
@@ -27654,7 +28150,7 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
             <span class="portal-hub-tag">🥇 ${safeEsc(st["titleBadge_" + lang] || st.titleBadge_az || "Fəxri Tələbə")}</span>
             <h4 class="portal-hub-title">${safeEsc(st["fullName_" + lang] || st.fullName_az)}</h4>
             <p class="portal-hub-desc">${safeEsc(st["statusText_" + lang] || st.statusText_az)} — ${safeEsc(st["role_" + lang] || st.role_az)}</p>
-            <button type="button" class="portal-hub-link">Qalib Dosyesinə Bax →</button>
+            <button type="button" class="portal-hub-link">${winnerBtn}</button>
           `;
           card.addEventListener("click", () => {
             if (typeof window.openHonorModal === "function") {
