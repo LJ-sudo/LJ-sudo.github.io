@@ -410,6 +410,16 @@
                     <!-- Hover Dropdown Menu -->
                     <div class="nav-tab-dropdown-menu" id="nav-about-dropdown-menu">
                         <div class="nav-tab-dropdown-panel">
+                            <a href="?tab=about#director-address" data-workspace-tab="about" onclick="setTimeout(function(){ var el = document.getElementById('director-address'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); }, 120);" class="nav-tab-dropdown-item featured">
+                                <span class="text-base" aria-hidden="true">✉️</span>
+                                <div>
+                                    <div class="font-semibold text-xs text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
+                                        <span data-i18n="nav_director_address">Direktorun müraciəti</span>
+                                        <span class="text-[9px] px-1.5 py-0.2 rounded-full bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-200 font-bold uppercase" data-i18n="dd_badge_official">Rəsmi</span>
+                                    </div>
+                                    <div class="text-[10px] text-slate-500 dark:text-slate-400" data-i18n="dd_director_desc">Direktor Səbuhi Qurbanovun rəsmi müraciəti</div>
+                                </div>
+                            </a>
                             <a href="?tab=structure" data-workspace-tab="structure" class="nav-tab-dropdown-item featured">
                                 <span class="text-base" aria-hidden="true">👥</span>
                                 <div>
@@ -1141,7 +1151,7 @@
                         </div>
                     </div>
                     <div class="subnav-pills-wrap">
-                        <a href="#about" class="subnav-pill">🏛️ Tariximiz və Missiyamız</a><a href="#about-mvv-anchor" class="subnav-pill">🎯 İnkişaf Strategiyası & Vizyon</a><a href="#campus-navigator" class="subnav-pill">🗺️ Kampus (5 Mərtəbə)</a><a href="#qarabag" class="subnav-pill">🇦🇿 Qarabağ Zəfəri & Anım</a><a href="#graduates" class="subnav-pill">🎓 Məzunlarımız</a>
+                        <a href="#about" class="subnav-pill">🏛️ Tariximiz və Missiyamız</a><a href="#director-address" class="subnav-pill subnav-pill-gold" data-i18n="sub_director_address">✉️ Direktorun Müraciəti</a><a href="#about-mvv-anchor" class="subnav-pill">🎯 İnkişaf Strategiyası & Vizyon</a><a href="#campus-navigator" class="subnav-pill">🗺️ Kampus (5 Mərtəbə)</a><a href="#qarabag" class="subnav-pill">🇦🇿 Qarabağ Zəfəri & Anım</a><a href="#graduates" class="subnav-pill">🎓 Məzunlarımız</a>
                     </div>
                 </div>
             </div>
@@ -1304,6 +1314,141 @@
                                     </span>
                                 </a>
                             </div>
+                        </div>
+                    </div>
+
+                    <!-- 1B. DİREKTORUN RƏSMİ MÜRACİƏTİ (EXECUTIVE ADDRESS SECTION) -->
+                    <div id="director-address" class="director-address-showcase scroll-mt-24 reveal visible">
+                        <div class="da-top-banner">
+                            <div class="da-top-banner-left">
+                                <span class="da-official-pill" data-i18n="da_badge">✉️ RƏSMİ MÜRACİƏT</span>
+                                <h3 class="da-section-heading" data-i18n="da_heading">Direktorun Müraciəti</h3>
+                            </div>
+                            <p class="da-top-ministry" data-i18n="da_ministry_line">
+                                Azərbaycan Respublikası Elm və Təhsil Nazirliyi · Elm və Ali Təhsil üzrə Dövlət Agentliyi · AzTU nəzdində BDRNK PHŞ
+                            </p>
+                        </div>
+
+                        <div class="da-grid">
+                            <!-- Left Column: Sticky Executive Profile Card -->
+                            <aside class="da-profile-col">
+                                <div class="da-profile-card">
+                                    <div class="da-portrait-frame">
+                                        <img src="sebuhi_qurbanov_muraciet.jpeg"
+                                            alt="Səbuhi Qurbanov — Bakı Dövlət Rabitə və Nəqliyyat Kolleci PHŞ direktoru"
+                                            class="da-portrait-img zoomable-img"
+                                            data-zoomable="true"
+                                            data-caption="Səbuhi Qurbanov — Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kolleci PHŞ direktoru"
+                                            data-cat-title="Direktorun Müraciəti"
+                                            loading="lazy" />
+                                        <div class="da-portrait-badge" data-i18n="da_portrait_badge">BDRNK PHŞ</div>
+                                    </div>
+
+                                    <h4 class="da-director-name" data-i18n="about_director_name">Səbuhi Qurbanov</h4>
+                                    <p class="da-director-role" data-i18n="da_director_role">Kollec Direktoru · «Tərəqqi» medallı</p>
+
+                                    <div class="da-contact-list">
+                                        <div class="da-contact-item">
+                                            <span class="da-contact-icon" aria-hidden="true">🏛️</span>
+                                            <span data-i18n="da_college_short">AzTU nəzdində BDRNK PHŞ</span>
+                                        </div>
+                                        <div class="da-contact-item">
+                                            <span class="da-contact-icon" aria-hidden="true">✉️</span>
+                                            <a href="mailto:rabita-kolleci@mail.ru">rabita-kolleci@mail.ru</a>
+                                        </div>
+                                        <div class="da-contact-item">
+                                            <span class="da-contact-icon" aria-hidden="true">📞</span>
+                                            <a href="tel:+994124314228">(012) 431-42-28</a>
+                                        </div>
+                                        <div class="da-contact-item">
+                                            <span class="da-contact-icon" aria-hidden="true">🌐</span>
+                                            <span>www.rabitankolleci.edu.az</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Dark Navy Motto Box -->
+                                    <div class="da-motto-box">
+                                        <p class="da-motto-label" data-i18n="da_motto_label">BİRGƏ MƏQSƏDİMİZ</p>
+                                        <p class="da-motto-text" data-i18n="da_motto_text">
+                                            «Keyfiyyətli təhsil, peşəkar kadr hazırlığı və ölkəmizin gələcəyinə layiqli töhfə verməkdir!»
+                                        </p>
+                                    </div>
+                                </div>
+                            </aside>
+
+                            <!-- Right Column: Editorial Letter Content -->
+                            <article class="da-letter-col">
+                                <div class="da-letter-card">
+                                    <div class="da-letter-header">
+                                        <span class="da-letter-tag" data-i18n="da_official_tag">Rəsmi Müraciət</span>
+                                        <span class="da-letter-org">BDRNK · 2026</span>
+                                    </div>
+
+                                    <h4 class="da-salutation" data-i18n="da_salutation">
+                                        Hörmətli tələbələr, dəyərli müəllimlər, əziz valideynlər və hörmətli ziyarətçilər!
+                                    </h4>
+
+                                    <div class="da-letter-body">
+                                        <p class="da-welcome-lead" data-i18n="da_p1">
+                                            Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin rəsmi internet səhifəsinə xoş gəlmisiniz!
+                                        </p>
+                                        <p data-i18n="da_p2">
+                                            Bakı Dövlət Rabitə və Nəqliyyat Kolleci zəngin tarixi ənənələrə, formalaşmış təhsil təcrübəsinə və peşəkar pedaqoji kollektivə malik olan təhsil müəssisəsidir. Kollecimizin əsas məqsədi müasir dövrün tələblərinə cavab verən, yüksək bilik və bacarıqlara yiyələnmiş, peşəkar, təşəbbüskar və məsuliyyətli mütəxəssislər yetişdirməkdir.
+                                        </p>
+                                        <p data-i18n="da_p3">
+                                            Bu gün sürətlə dəyişən dünyada təhsilin qarşısında yeni çağırışlar və vəzifələr dayanır. Biz də fəaliyyətimizi müasir təhsil standartlarına, innovativ təlim metodlarına, rəqəmsal texnologiyaların tətbiqinə və əmək bazarının tələblərinə uyğun qurmağa xüsusi önəm veririk. Məqsədimiz tələbələrimizin yalnız nəzəri biliklərə deyil, həm də praktik bacarıqlara, müstəqil düşünmə və yaradıcı yanaşma qabiliyyətinə yiyələnməsini təmin etməkdir.
+                                        </p>
+                                        <p data-i18n="da_p4">
+                                            Kollecimizin fəaliyyətində təhsilin keyfiyyətinin yüksəldilməsi, müəllimlərin peşəkarlığının artırılması, tələbəyönümlü təhsil mühitinin formalaşdırılması, eləcə də milli-mənəvi dəyərlərin qorunması və inkişaf etdirilməsi prioritet istiqamətlərdəndir. İnanırıq ki, güclü təhsil ənənələri, müasir yanaşmalar və sağlam əməkdaşlıq mühiti uğurlu gələcəyin əsasını təşkil edir.
+                                        </p>
+
+                                        <div class="da-subaddress-block">
+                                            <h5 class="da-subaddress-title" data-i18n="da_teachers_h">Dəyərli müəllimlər!</h5>
+                                            <p data-i18n="da_teachers_p">
+                                                Sizin peşəkarlığınız, zəhmətiniz, məsuliyyətiniz və gənc nəslin yetişdirilməsinə verdiyiniz töhfə kollecin inkişafının əsas dayağıdır. Təhsilalanların bilik və bacarıqlarının formalaşdırılmasında göstərdiyiniz fədakarlığı yüksək qiymətləndirir, birgə fəaliyyətimizin daha böyük nailiyyətlərə yol açacağına inanıram.
+                                            </p>
+                                        </div>
+
+                                        <div class="da-subaddress-block">
+                                            <h5 class="da-subaddress-title" data-i18n="da_students_h">Əziz tələbələr!</h5>
+                                            <p data-i18n="da_students_p">
+                                                Siz ölkəmizin gələcəyisiniz. Qarşınızda geniş imkanlar və böyük hədəflər dayanır. Bu imkanlardan səmərəli istifadə edin, daim öyrənin, araşdırın, öz üzərinizdə çalışın və qarşınıza qoyduğunuz məqsədlərə doğru inamla irəliləyin. Unutmayın ki, bu gün qazandığınız bilik və bacarıqlar sabahkı uğurlarınızın təməlidir. Bizim əsas vəzifəmiz sizin hərtərəfli inkişafınız üçün sağlam, təhlükəsiz və müasir təhsil mühiti yaratmaqdır.
+                                            </p>
+                                        </div>
+
+                                        <div class="da-subaddress-block">
+                                            <h5 class="da-subaddress-title" data-i18n="da_visitors_h">Hörmətli ziyarətçilər!</h5>
+                                            <p data-i18n="da_visitors_p">
+                                                Sizi kollecin tədris prosesi, elmi-metodiki fəaliyyəti, tələbə həyatı, həyata keçirilən layihələr, tədbirlər və əldə olunan nailiyyətlərlə yaxından tanış olmağa dəvət edirəm. İnanıram ki, açıq ünsiyyət, qarşılıqlı etimad və əməkdaşlıq kollecin inkişafına mühüm töhfə verəcəkdir.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Highlighted Pull Quote -->
+                                    <div class="da-highlight-quote">
+                                        <span class="da-quote-glyph" aria-hidden="true">“</span>
+                                        <p data-i18n="da_closing_quote">
+                                            Birgə məqsədimiz keyfiyyətli təhsil, peşəkar kadr hazırlığı və ölkəmizin gələcəyinə layiqli töhfə verməkdir!
+                                        </p>
+                                    </div>
+
+                                    <!-- Signature Block -->
+                                    <footer class="da-signature-footer">
+                                        <div class="da-sig-emblem" aria-hidden="true">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                                <circle cx="12" cy="7" r="4"></circle>
+                                            </svg>
+                                        </div>
+                                        <div class="da-sig-text">
+                                            <p class="da-sig-regards" data-i18n="da_regards">Hörmətlə,</p>
+                                            <p class="da-sig-name" data-i18n="about_director_name">Səbuhi Qurbanov</p>
+                                            <p class="da-sig-role" data-i18n="da_sig_role">Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin direktoru</p>
+                                            <p class="da-sig-meta" data-i18n="da_sig_meta">Bakı, Azərbaycan · 2026</p>
+                                        </div>
+                                    </footer>
+                                </div>
+                            </article>
                         </div>
                     </div>
 
@@ -3328,7 +3473,7 @@
                         </div>
                     </div>
                     <div class="subnav-pills-wrap">
-                        <a href="#majors-section" class="subnav-pill" data-i18n="sub_maj_list">🎓 14 Rəsmi İxtisas</a><a href="#education-process-section" class="subnav-pill" data-i18n="sub_maj_edu">📚 Tədris Prosesi & Proqramlar</a><a href="#roadmap" class="subnav-pill" data-i18n="sub_maj_roadmap">🧭 Tələbənin Yol Xəritəsi</a><a href="tecrube.html" target="_blank" rel="noopener" class="subnav-pill subnav-pill-gold" data-i18n="sub_maj_intern">🚆 İstehsalat Təcrübəsi ↗</a>
+                        <a href="#majors-section" class="subnav-pill" data-i18n="sub_maj_list">🎓 14 Rəsmi İxtisas</a><a href="#tuition-fees-section" class="subnav-pill subnav-pill-gold" data-i18n="sub_maj_tuition">💳 Təhsil Haqları (2026/2027)</a><a href="#education-process-section" class="subnav-pill" data-i18n="sub_maj_edu">📚 Tədris Prosesi & Proqramlar</a><a href="#roadmap" class="subnav-pill" data-i18n="sub_maj_roadmap">🧭 Tələbənin Yol Xəritəsi</a><a href="tecrube.html" target="_blank" rel="noopener" class="subnav-pill" data-i18n="sub_maj_intern">🚆 İstehsalat Təcrübəsi ↗</a>
                     </div>
                 </div>
             </div>
@@ -3337,6 +3482,187 @@
             <section class="section section-dark" id="majors-section">
                 <div class="section-inner">
                     <div id="majors-tab-mount" class="struct-tree-canvas"></div>
+                </div>
+            </section>
+
+            <!-- ═══════════════ 2026/2027 TƏDRİS İLİ İXTİSASLARIN TƏHSİL HAQLARI ═══════════════ -->
+            <section class="section tuition-fees-showcase relative py-14 lg:py-20 px-4 sm:px-6 lg:px-8 border-b border-slate-900/[0.06] dark:border-white/[0.06] scroll-mt-24" id="tuition-fees-section">
+                <div class="max-w-7xl mx-auto space-y-8">
+                    <!-- Section Header -->
+                    <div class="tuition-header-wrap">
+                        <div class="tuition-header-left">
+                            <span class="tuition-year-pill" data-i18n="tuition_year_badge">💳 2026/2027 TƏDRİS İLİ · RƏSMİ TARİF</span>
+                            <h2 class="tuition-title" data-i18n="tuition_section_title">İxtisasların İllik Təhsil Haqları (2026/2027)</h2>
+                            <p class="tuition-subtitle" data-i18n="tuition_section_desc">
+                                Azərbaycan Texniki Universiteti nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecində 2026/2027-ci tədris ili üzrə əyani təhsil formasında ödənişli əsaslarla təhsil haqqı məbləğləri.
+                            </p>
+                        </div>
+                        <div class="tuition-kpi-strip">
+                            <div class="tuition-kpi-card">
+                                <span class="tuition-kpi-val">2026/2027</span>
+                                <span class="tuition-kpi-lbl" data-i18n="tuition_kpi_year">Tədris İli</span>
+                            </div>
+                            <div class="tuition-kpi-card">
+                                <span class="tuition-kpi-val">14</span>
+                                <span class="tuition-kpi-lbl" data-i18n="tuition_kpi_count">Əyani İxtisas</span>
+                            </div>
+                            <div class="tuition-kpi-card tuition-kpi-gold">
+                                <span class="tuition-kpi-val">1200–1300 ₼</span>
+                                <span class="tuition-kpi-lbl" data-i18n="tuition_kpi_range">İllik Ödəniş</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Official Note Banner -->
+                    <div class="tuition-note-banner">
+                        <div class="tuition-note-icon" aria-hidden="true">ℹ️</div>
+                        <p data-i18n="tuition_note_text">
+                            Göstərilən məbləğlər <strong>2026/2027-ci tədris ili</strong> üçün əyani şöbə üzrə illik təhsil haqqı məbləğlərini əks etdirir. Ödənişlər bank yolu ilə həyata keçirilir. Dövlət sifarişi ilə qəbul olunan tələbələr təhsil haqqından tam azaddır.
+                        </p>
+                    </div>
+
+                    <!-- Aesthetic Tuition Table -->
+                    <div class="tuition-table-card">
+                        <div class="tuition-table-scroll">
+                            <table class="tuition-table" aria-label="2026/2027 İxtisasların təhsil haqları">
+                                <thead>
+                                    <tr>
+                                        <th class="t-center" style="width:68px;" data-i18n="tuition_th_no">Sıra №</th>
+                                        <th class="t-center" style="width:140px;" data-i18n="tuition_th_code">İxtisasın kodu</th>
+                                        <th class="t-left" data-i18n="tuition_th_major">İxtisas</th>
+                                        <th class="t-center" style="width:130px;" data-i18n="tuition_th_year">Tədris ili</th>
+                                        <th class="t-center" style="width:200px;" data-i18n="tuition_th_fee">İllik təhsil haqqı (Əyani)</th>
+                                        <th class="t-center" style="width:160px;" data-i18n="tuition_th_method">Ödəmə qaydası</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tuition-fees-tbody">
+                                    <tr>
+                                        <td class="t-center t-num">1</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040406</span></td>
+                                        <td class="t-major">Mühasibat uçotu</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-high">1300 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">2</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040554</span></td>
+                                        <td class="t-major">Poçt rabitəsi</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-high">1300 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">3</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040556</span></td>
+                                        <td class="t-major">Radio, televiziya vasitə və qurğuları</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">4</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040405</span></td>
+                                        <td class="t-major">Marketinq (sahələr üzrə)</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">5</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040544</span></td>
+                                        <td class="t-major">Mobil şəbəkə sistemləri və operatorluğu</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">6</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040565</span></td>
+                                        <td class="t-major">Telekommunikasiya şəbəkələri və xətləri</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">7</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040508</span></td>
+                                        <td class="t-major">Çoxkanallı telekommunikasiya sistemlərinin istismarı</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">8</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040572</span></td>
+                                        <td class="t-major">Vaqon və refrijerator sistemləri</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">9</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040552</span></td>
+                                        <td class="t-major">Nəqliyyatın logistikası</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-high">1300 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">10</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040550</span></td>
+                                        <td class="t-major">Nəqliyyat vasitələrinin texniki istismarı</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">11</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040518</span></td>
+                                        <td class="t-major">Ətraf mühitin mühafizəsi və bərpası</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">12</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040529</span></td>
+                                        <td class="t-major">Kompüter sistemləri və kompleksləri</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-high">1300 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">13</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040533</span></td>
+                                        <td class="t-major">Kompüter şəbəkəsi avadanlıqlarının təmiri və servisi</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="t-center t-num">14</td>
+                                        <td class="t-center"><span class="tuition-code-badge">040532</span></td>
+                                        <td class="t-major">Kompüter şəbəkələri və şəbəkə inzibatçılığı</td>
+                                        <td class="t-center"><span class="tuition-year-tag">2026/2027</span></td>
+                                        <td class="t-center"><span class="tuition-price-pill price-tier-std">1200 AZN</span></td>
+                                        <td class="t-center t-method" data-i18n="tuition_method_bank">Bank yolu ilə</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Scholarship & Social Benefits Banner -->
+                    <div class="tuition-benefits-banner">
+                        <div class="tuition-benefits-icon" aria-hidden="true">🎓</div>
+                        <div class="tuition-benefits-body">
+                            <h3 data-i18n="tuition_benefits_title">Sosial Güzəştlər və Dövlət Dəstəyi</h3>
+                            <p data-i18n="tuition_benefits_desc">
+                                Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq şəhid ailəsi üzvləri, müharibə veteranları, əlilliyi olan şəxslər, valideyn himayəsindən məhrum olmuş tələbələr və digər sosial həssas qruplardan olan tələbələr üçün təhsil haqqı güzəştləri və dövlət hesabına ödənilmə tətbiq edilir. Ətraflı məlumat üçün kollecin mühasibatlıq və tədris şöbəsinə müraciət edə bilərsiniz.
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </section>
 
