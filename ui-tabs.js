@@ -10,6 +10,7 @@
     "about",
     "admission",
     "structure",
+    "director",
     "majors",
     "science",
     "library",
@@ -37,8 +38,8 @@
     academics: { tab: "science" },
     achievements: { tab: "students" },
     media: { tab: "news" },
-    director: { tab: "about", anchor: "director-address" },
-    direktor: { tab: "about", anchor: "director-address" },
+    direktor: { tab: "director" },
+    "director-address": { tab: "director" },
     tuition: { tab: "majors", anchor: "tuition-fees-section" },
   };
 
@@ -48,7 +49,6 @@
     "portal-directory": "about",
     "executive-hub": "about",
     about: "about",
-    "director-address": "about",
     "about-mvv-anchor": "about",
     "labor-market-conference": "about",
     "campus-navigator": "about",
@@ -71,6 +71,8 @@
     "admission-faq": "admission",
 
     structure: "structure",
+    director: "director",
+    "director-address": "director",
     "struct-tree-view": "structure",
     "struct-cards-view": "structure",
     "honored-staff-highlight": "structure",
@@ -263,7 +265,7 @@
     // Update Workspace Tab Pills (roving tabindex for WAI-ARIA tablist)
     document.querySelectorAll("[data-workspace-tab]").forEach((btn) => {
       const btnTab = btn.getAttribute("data-workspace-tab");
-      const isMatch = btnTab === nextTab || (nextTab === "structure" && btnTab === "about" && btn.classList.contains("workspace-tab-btn"));
+      const isMatch = btnTab === nextTab || ((nextTab === "structure" || nextTab === "director") && btnTab === "about" && btn.classList.contains("workspace-tab-btn"));
       btn.classList.toggle("is-active", isMatch);
       btn.setAttribute("aria-selected", isMatch ? "true" : "false");
       if (btn.classList.contains("workspace-tab-btn")) {
@@ -343,6 +345,8 @@
         "hero",
         "about",
         "structure",
+        "director",
+        "director-address",
         "admission",
         "majors",
         "majors-section",
