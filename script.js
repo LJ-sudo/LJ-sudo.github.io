@@ -204,6 +204,52 @@ const i18n = {
     th_major: "İxtisasın Adı",
     th_field: "Sahə",
     th_degree: "Təhsil Pilləsi",
+    th_tuition: "Təhsil Haqqı (2026/2027)",
+    nav_director_address: "Direktorun müraciəti",
+    dd_badge_official: "Rəsmi",
+    dd_director_desc: "Direktor Səbuhi Qurbanovun rəsmi müraciəti",
+    sub_director_address: "✉️ Direktorun Müraciəti",
+    sub_maj_tuition: "💳 Təhsil Haqları (2026/2027)",
+    da_badge: "✉️ RƏSMİ MÜRACİƏT",
+    da_heading: "Direktorun Müraciəti",
+    da_ministry_line: "Azərbaycan Respublikası Elm və Təhsil Nazirliyi · Elm və Ali Təhsil üzrə Dövlət Agentliyi · AzTU nəzdində BDRNK PHŞ",
+    da_portrait_badge: "BDRNK PHŞ",
+    da_director_role: "Kollec Direktoru · «Tərəqqi» medallı",
+    da_college_short: "AzTU nəzdində BDRNK PHŞ",
+    da_motto_label: "BİRGƏ MƏQSƏDİMİZ",
+    da_motto_text: "«Keyfiyyətli təhsil, peşəkar kadr hazırlığı və ölkəmizin gələcəyinə layiqli töhfə verməkdir!»",
+    da_official_tag: "Rəsmi Müraciət",
+    da_salutation: "Hörmətli tələbələr, dəyərli müəllimlər, əziz valideynlər və hörmətli ziyarətçilər!",
+    da_p1: "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin rəsmi internet səhifəsinə xoş gəlmisiniz!",
+    da_p2: "Bakı Dövlət Rabitə və Nəqliyyat Kolleci zəngin tarixi ənənələrə, formalaşmış təhsil təcrübəsinə və peşəkar pedaqoji kollektivə malik olan təhsil müəssisəsidir. Kollecimizin əsas məqsədi müasir dövrün tələblərinə cavab verən, yüksək bilik və bacarıqlara yiyələnmiş, peşəkar, təşəbbüskar və məsuliyyətli mütəxəssislər yetişdirməkdir.",
+    da_p3: "Bu gün sürətlə dəyişən dünyada təhsilin qarşısında yeni çağırışlar və vəzifələr dayanır. Biz də fəaliyyətimizi müasir təhsil standartlarına, innovativ təlim metodlarına, rəqəmsal texnologiyaların tətbiqinə və əmək bazarının tələblərinə uyğun qurmağa xüsusi önəm veririk. Məqsədimiz tələbələrimizin yalnız nəzəri biliklərə deyil, həm də praktik bacarıqlara, müstəqil düşünmə və yaradıcı yanaşma qabiliyyətinə yiyələnməsini təmin etməkdir.",
+    da_p4: "Kollecimizin fəaliyyətində təhsilin keyfiyyətinin yüksəldilməsi, müəllimlərin peşəkarlığının artırılması, tələbəyönümlü təhsil mühitinin formalaşdırılması, eləcə də milli-mənəvi dəyərlərin qorunması və inkişaf etdirilməsi prioritet istiqamətlərdəndir. İnanırıq ki, güclü təhsil ənənələri, müasir yanaşmalar və sağlam əməkdaşlıq mühiti uğurlu gələcəyin əsasını təşkil edir.",
+    da_teachers_h: "Dəyərli müəllimlər!",
+    da_teachers_p: "Sizin peşəkarlığınız, zəhmətiniz, məsuliyyətiniz və gənc nəslin yetişdirilməsinə verdiyiniz töhfə kollecin inkişafının əsas dayağıdır. Təhsilalanların bilik və bacarıqlarının formalaşdırılmasında göstərdiyiniz fədakarlığı yüksək qiymətləndirir, birgə fəaliyyətimizin daha böyük nailiyyətlərə yol açacağına inanıram.",
+    da_students_h: "Əziz tələbələr!",
+    da_students_p: "Siz ölkəmizin gələcəyisiniz. Qarşınızda geniş imkanlar və böyük hədəflər dayanır. Bu imkanlardan səmərəli istifadə edin, daim öyrənin, araşdırın, öz üzərinizdə çalışın və qarşınıza qoyduğunuz məqsədlərə doğru inamla irəliləyin. Unutmayın ki, bu gün qazandığınız bilik və bacarıqlar sabahkı uğurlarınızın təməlidir. Bizim əsas vəzifəmiz sizin hərtərəfli inkişafınız üçün sağlam, təhlükəsiz və müasir təhsil mühiti yaratmaqdır.",
+    da_visitors_h: "Hörmətli ziyarətçilər!",
+    da_visitors_p: "Sizi kollecin tədris prosesi, elmi-metodiki fəaliyyəti, tələbə həyatı, həyata keçirilən layihələr, tədbirlər və əldə olunan nailiyyətlərlə yaxından tanış olmağa dəvət edirəm. İnanıram ki, açıq ünsiyyət, qarşılıqlı etimad və əməkdaşlıq kollecin inkişafına mühüm töhfə verəcəkdir.",
+    da_closing_quote: "Birgə məqsədimiz keyfiyyətli təhsil, peşəkar kadr hazırlığı və ölkəmizin gələcəyinə layiqli töhfə verməkdir!",
+    da_regards: "Hörmətlə,",
+    da_sig_role: "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin direktoru",
+    da_sig_meta: "Bakı, Azərbaycan · 2026",
+    tuition_year_badge: "💳 2026/2027 TƏDRİS İLİ · RƏSMİ TARİF",
+    tuition_section_title: "İxtisasların İllik Təhsil Haqları (2026/2027)",
+    tuition_section_desc: "Azərbaycan Texniki Universiteti nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecində 2026/2027-ci tədris ili üzrə əyani təhsil formasında ödənişli əsaslarla təhsil haqqı məbləğləri.",
+    tuition_kpi_year: "Tədris İli",
+    tuition_kpi_count: "Əyani İxtisas",
+    tuition_kpi_range: "İllik Ödəniş",
+    tuition_note_text: "Göstərilən məbləğlər 2026/2027-ci tədris ili üçün əyani şöbə üzrə illik təhsil haqqı məbləğlərini əks etdirir. Ödənişlər bank yolu ilə həyata keçirilir. Dövlət sifarişi ilə qəbul olunan tələbələr təhsil haqqından tam azaddır.",
+    tuition_th_no: "Sıra №",
+    tuition_th_code: "İxtisasın kodu",
+    tuition_th_major: "İxtisas",
+    tuition_th_year: "Tədris ili",
+    tuition_th_fee: "İllik təhsil haqqı (Əyani)",
+    tuition_th_method: "Ödəmə qaydası",
+    tuition_method_bank: "Bank yolu ilə",
+    tuition_benefits_title: "Sosial Güzəştlər və Dövlət Dəstəyi",
+    tuition_benefits_desc: "Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq şəhid ailəsi üzvləri, müharibə veteranları, əlilliyi olan şəxslər, valideyn himayəsindən məhrum olmuş tələbələr və digər sosial həssas qruplardan olan tələbələr üçün təhsil haqqı güzəştləri və dövlət hesabına ödənilmə tətbiq edilir. Ətraflı məlumat üçün kollecin mühasibatlıq və tədris şöbəsinə müraciət edə bilərsiniz.",
     library_badge: "Resurslar",
     library_title: "Elektron Kitabxana",
     library_desc: "Müəllimlərimizin dərs vəsaitləri və metodik materialları",
@@ -1536,6 +1582,52 @@ const i18n = {
     th_major: "Specialty Name",
     th_field: "Field",
     th_degree: "Degree / Mode",
+    th_tuition: "Tuition Fee (2026/2027)",
+    nav_director_address: "Director's Address",
+    dd_badge_official: "Official",
+    dd_director_desc: "Official welcome address by Director Sabuhi Gurbanov",
+    sub_director_address: "✉️ Director's Address",
+    sub_maj_tuition: "💳 Tuition Fees (2026/2027)",
+    da_badge: "✉️ OFFICIAL ADDRESS",
+    da_heading: "Director's Address",
+    da_ministry_line: "Ministry of Science and Education of Azerbaijan · State Agency for Science and Higher Education · BDRNK under AzTU",
+    da_portrait_badge: "BDRNK PLE",
+    da_director_role: "College Director · Taraggi Medal Recipient",
+    da_college_short: "BDRNK under AzTU",
+    da_motto_label: "OUR SHARED GOAL",
+    da_motto_text: "“Quality education, professional personnel training, and making a worthy contribution to the future of our country!”",
+    da_official_tag: "Official Address",
+    da_salutation: "Dear students, esteemed faculty, dear parents, and honored visitors!",
+    da_p1: "Welcome to the official website of Baku State College of Communications and Transport under Azerbaijan Technical University!",
+    da_p2: "Baku State College of Communications and Transport is an educational institution with rich historical traditions, established educational experience, and a professional teaching staff. Our primary goal is to train competitive, knowledgeable, proactive, and responsible specialists who meet contemporary standards.",
+    da_p3: "In today's rapidly changing world, education faces new challenges and responsibilities. We attach special importance to aligning our work with modern educational standards, innovative teaching methods, digital technologies, and labor market demands. Our aim is to ensure that students master not only theoretical knowledge, but also practical skills, independent thinking, and creative approaches.",
+    da_p4: "Improving the quality of education, enhancing teacher professionalism, building a student-centered academic environment, and preserving and developing national-moral values are among our top priorities. We believe that strong educational traditions, modern approaches, and healthy cooperation form the foundation of a successful future.",
+    da_teachers_h: "Esteemed teachers!",
+    da_teachers_p: "Your professionalism, dedication, responsibility, and contribution to educating the younger generation are the main pillars of our college's progress. I deeply appreciate your selfless efforts in shaping students' knowledge and skills and believe our joint work will lead to even greater achievements.",
+    da_students_h: "Dear students!",
+    da_students_p: "You are the future of our country. Vast opportunities and ambitious goals lie ahead of you. Make effective use of these opportunities, keep learning, exploring, improving yourselves, and moving confidently toward your goals. Remember that the knowledge and skills you gain today are the foundation of tomorrow's success.",
+    da_visitors_h: "Honored visitors!",
+    da_visitors_p: "I invite you to get closely acquainted with our academic process, scientific and methodological activities, student life, projects, events, and accomplishments. I am confident that open communication, mutual trust, and cooperation will significantly contribute to the college's development.",
+    da_closing_quote: "Our shared goal is quality education, professional workforce training, and making a worthy contribution to the future of our country!",
+    da_regards: "Respectfully,",
+    da_sig_role: "Director of Baku State College of Communications and Transport under Azerbaijan Technical University",
+    da_sig_meta: "Baku, Azerbaijan · 2026",
+    tuition_year_badge: "💳 2026/2027 ACADEMIC YEAR · OFFICIAL TUITION",
+    tuition_section_title: "Annual Tuition Fees by Major (2026/2027)",
+    tuition_section_desc: "Official annual tuition fee schedule for fee-paying full-time programs at Baku State College of Communications and Transport under AzTU for the 2026/2027 academic year.",
+    tuition_kpi_year: "Academic Year",
+    tuition_kpi_count: "Full-Time Majors",
+    tuition_kpi_range: "Annual Fee",
+    tuition_note_text: "The amounts listed reflect annual full-time tuition fees for the 2026/2027 academic year. Payments are processed via bank transfer. Students admitted under state funding are fully exempt from tuition fees.",
+    tuition_th_no: "No.",
+    tuition_th_code: "Major Code",
+    tuition_th_major: "Major Name",
+    tuition_th_year: "Academic Year",
+    tuition_th_fee: "Annual Tuition (Full-Time)",
+    tuition_th_method: "Payment Method",
+    tuition_method_bank: "Via Bank Transfer",
+    tuition_benefits_title: "Social Discounts & State Support",
+    tuition_benefits_desc: "In accordance with the legislation of the Republic of Azerbaijan, tuition exemptions and state funding apply to children of martyrs, war veterans, persons with disabilities, students without parental care, and other socially vulnerable groups.",
     library_badge: "Resources",
     library_title: "Digital Library",
     library_desc: "Textbooks and methodical materials from our teachers.",
@@ -2856,6 +2948,52 @@ const i18n = {
     th_major: "Название специальности",
     th_field: "Сфера",
     th_degree: "Ступень обучения",
+    th_tuition: "Плата за обучение (2026/2027)",
+    nav_director_address: "Обращение директора",
+    dd_badge_official: "Офиц.",
+    dd_director_desc: "Официальное обращение директора Сабухи Гурбанова",
+    sub_director_address: "✉️ Обращение директора",
+    sub_maj_tuition: "💳 Стоимость обучения (2026/2027)",
+    da_badge: "✉️ ОФИЦИАЛЬНОЕ ОБРАЩЕНИЕ",
+    da_heading: "Обращение директора",
+    da_ministry_line: "Министерство науки и образования АР · Государственное агентство по науке и высшему образованию · БДРНК при АзТУ",
+    da_portrait_badge: "БГКСТ ЮЛПП",
+    da_director_role: "Директор колледжа · Награждён медалью «Терегги»",
+    da_college_short: "БГКСТ при АзТУ",
+    da_motto_label: "НАША ОБЩАЯ ЦЕЛЬ",
+    da_motto_text: "«Качественное образование, профессиональная подготовка кадров и достойный вклад в будущее нашей страны!»",
+    da_official_tag: "Официальное обращение",
+    da_salutation: "Уважаемые студенты, дорогие преподаватели, уважаемые родители и гости!",
+    da_p1: "Добро пожаловать на официальный сайт Бакинского государственного колледжа связи и транспорта при Азербайджанском техническом университете!",
+    da_p2: "Бакинский государственный колледж связи и транспорта — учебное заведение с богатыми историческими традициями, устоявшимся образовательным опытом и профессиональным педагогическим коллективом. Наша главная цель — подготовка компетентных, инициативных и ответственных специалистов, отвечающих современным требованиям.",
+    da_p3: "В быстро меняющемся современном мире перед образованием стоят новые вызовы и задачи. Мы уделяем особое внимание построению работы в соответствии с современными образовательными стандартами, инновационными методами обучения, цифровыми технологиями и требованиями рынка труда.",
+    da_p4: "Повышение качества образования, рост профессионализма преподавателей, формирование студентоцентрированной среды, а также сохранение и развитие национально-духовных ценностей являются нашими приоритетными направлениями.",
+    da_teachers_h: "Дорогие преподаватели!",
+    da_teachers_p: "Ваш профессионализм, труд, ответственность и вклад в воспитание молодого поколения — главная опора развития колледжа. Высоко ценю вашу самоотверженность в формировании знаний и навыков студентов и верю, что наша совместная работа откроет путь к еще большим достижениям.",
+    da_students_h: "Дорогие студенты!",
+    da_students_p: "Вы — будущее нашей страны. Перед вами открываются широкие возможности и большие цели. Эффективно используйте эти возможности, постоянно учитесь, исследуйте, работайте над собой и уверенно двигайтесь к намеченным целям.",
+    da_visitors_h: "Уважаемые гости!",
+    da_visitors_p: "Приглашаю вас ближе познакомиться с учебным процессом, научно-методической деятельностью, студенческой жизнью, проектами, мероприятиями и достижениями нашего колледжа. Уверен, что открытое общение, взаимное доверие и сотрудничество внесут весомый вклад в развитие колледжа.",
+    da_closing_quote: "Наша общая цель — качественное образование, профессиональная подготовка кадров и достойный вклад в будущее нашей страны!",
+    da_regards: "С уважением,",
+    da_sig_role: "Директор Бакинского государственного колледжа связи и транспорта при АзТУ",
+    da_sig_meta: "Баку, Азербайджан · 2026",
+    tuition_year_badge: "💳 2026/2027 УЧЕБНЫЙ ГОД · ОФИЦИАЛЬНЫЕ ТАРИФЫ",
+    tuition_section_title: "Годовая стоимость обучения по специальностям (2026/2027)",
+    tuition_section_desc: "Размеры годовой платы за обучение на платной основе по очной форме в Бакинском государственном колледже связи и транспорта при АзТУ на 2026/2027 учебный год.",
+    tuition_kpi_year: "Учебный год",
+    tuition_kpi_count: "Очных специальностей",
+    tuition_kpi_range: "Годовая оплата",
+    tuition_note_text: "Указанные суммы отражают годовую стоимость очного обучения на 2026/2027 учебный год. Оплата производится через банк. Студенты, поступившие на бюджетной основе (госзаказ), освобождаются от оплаты.",
+    tuition_th_no: "№",
+    tuition_th_code: "Код специальности",
+    tuition_th_major: "Специальность",
+    tuition_th_year: "Учебный год",
+    tuition_th_fee: "Годовая оплата (Очно)",
+    tuition_th_method: "Способ оплаты",
+    tuition_method_bank: "Через банк",
+    tuition_benefits_title: "Социальные льготы и государственная поддержка",
+    tuition_benefits_desc: "В соответствии с законодательством Азербайджанской Республики для членов семей шехидов, ветеранов войны, лиц с инвалидностью, студентов, оставшихся без попечения родителей, и других социально уязвимых категорий предусмотрены льготы и оплата обучения за счёт государства.",
     library_badge: "Ресурсы",
     library_title: "Электронная Библиотека",
     library_desc: "Учебные пособия и методические материалы наших преподавателей.",
@@ -4368,6 +4506,7 @@ const staffData = {
         field_az: "İqtisadiyyat",
         field_en: "Economics",
         field_ru: "Экономика",
+        tuition: 1300,
       },
       {
         code: "040554",
@@ -4380,6 +4519,7 @@ const staffData = {
         field_az: "Rabitə",
         field_en: "Communication",
         field_ru: "Связь",
+        tuition: 1300,
       },
       {
         code: "040556",
@@ -4392,6 +4532,7 @@ const staffData = {
         field_az: "Telekommunikasiya",
         field_en: "Telecommunication",
         field_ru: "Телекоммуникации",
+        tuition: 1200,
       },
       {
         code: "040405",
@@ -4404,6 +4545,7 @@ const staffData = {
         field_az: "Biznes",
         field_en: "Business",
         field_ru: "Бизнес",
+        tuition: 1200,
       },
       // 2. Telekommunikasiya şöbəsi
       {
@@ -4417,6 +4559,7 @@ const staffData = {
         field_az: "Ekologiya",
         field_en: "Ecology",
         field_ru: "Экология",
+        tuition: 1200,
       },
       {
         code: "040544",
@@ -4429,6 +4572,7 @@ const staffData = {
         field_az: "Rabitə",
         field_en: "Communication",
         field_ru: "Связь",
+        tuition: 1200,
       },
       {
         code: "040565",
@@ -4441,6 +4585,7 @@ const staffData = {
         field_az: "Telekommunikasiya",
         field_en: "Telecommunication",
         field_ru: "Телекоммуникации",
+        tuition: 1200,
       },
       {
         code: "040508",
@@ -4453,6 +4598,7 @@ const staffData = {
         field_az: "Telekommunikasiya",
         field_en: "Telecommunication",
         field_ru: "Телекоммуникации",
+        tuition: 1200,
       },
       // 3. Nəqliyyat şöbəsi
       {
@@ -4466,6 +4612,7 @@ const staffData = {
         field_az: "Nəqliyyat",
         field_en: "Transport",
         field_ru: "Транспорт",
+        tuition: 1200,
       },
       {
         code: "040552",
@@ -4478,6 +4625,7 @@ const staffData = {
         field_az: "Logistika",
         field_en: "Logistics",
         field_ru: "Логистика",
+        tuition: 1300,
       },
       {
         code: "040550",
@@ -4490,6 +4638,7 @@ const staffData = {
         field_az: "Nəqliyyat",
         field_en: "Transport",
         field_ru: "Транспорт",
+        tuition: 1200,
       },
       // 4. Kompüter texnologiyaları şöbəsi
       {
@@ -4503,9 +4652,10 @@ const staffData = {
         field_az: "İKT",
         field_en: "ICT",
         field_ru: "ИКТ",
+        tuition: 1300,
       },
       {
-        code: "040553",
+        code: "040533",
         dept_az: "Kompüter texnologiyaları şöbəsi",
         dept_en: "Department of Computer Technologies",
         dept_ru: "Отделение компьютерных технологий",
@@ -4515,6 +4665,7 @@ const staffData = {
         field_az: "İKT",
         field_en: "ICT",
         field_ru: "ИКТ",
+        tuition: 1200,
       },
       {
         code: "040532",
@@ -4527,6 +4678,7 @@ const staffData = {
         field_az: "İKT",
         field_en: "ICT",
         field_ru: "ИКТ",
+        tuition: 1200,
       },
     ],
     qiyabi: [
@@ -9371,7 +9523,7 @@ function initStructureModule() {
             const deptCount = list.filter((item) => (item[`dept_${currentLang}`] || item.dept_az || "") === deptTitle).length;
             deptHeaderHtml = `
               <tr class="major-dept-group-row">
-                <td colspan="5">
+                <td colspan="${mode === "eyani" ? 6 : 5}">
                   <div class="major-dept-group-inner">
                     <span class="major-dept-group-icon" aria-hidden="true">🏛️</span>
                     <span class="major-dept-group-title">${deptTitle}</span>
@@ -9391,6 +9543,13 @@ function initStructureModule() {
               : (currentLang === "en" ? "Part-time" : currentLang === "ru" ? "Заочно" : "Qiyabi");
           const subDegree =
             currentLang === "en" ? "Sub-bachelor" : currentLang === "ru" ? "Суббакалавр" : "Subbakalavr";
+          const tuitionHtml = mode === "eyani" && m.tuition
+            ? `<td class="td-tuition" data-label="${gT("th_tuition") || "Təhsil Haqqı (2026/2027)"}">
+                <span class="major-tuition-badge ${m.tuition >= 1300 ? "tier-gold" : "tier-navy"}">
+                  ${m.tuition} AZN <small>/ 2026–2027</small>
+                </span>
+              </td>`
+            : "";
 
           return `${deptHeaderHtml}
             <tr class="major-row" data-code="${m.code}">
@@ -9416,6 +9575,7 @@ function initStructureModule() {
                   <span class="degree-mode mode-${mode}">${modeLabel}</span>
                 </div>
               </td>
+              ${tuitionHtml}
             </tr>`;
         })
         .join("");
@@ -9451,6 +9611,7 @@ function initStructureModule() {
                   <th class="th-name">${gT("th_major") || "İxtisasın Tam Adı"}</th>
                   <th class="th-field">${gT("th_field") || "Tədris Sahəsi"}</th>
                   <th class="th-degree">${gT("th_degree") || "Təhsil Pilləsi"}</th>
+                  <th class="th-tuition">${gT("th_tuition") || "Təhsil Haqqı (2026/2027)"}</th>
                 </tr>
               </thead>
               <tbody>

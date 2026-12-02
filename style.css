@@ -24886,3 +24886,833 @@ body.dark-mode .sun-and-moon>.moon>circle {
   .science-tb-table tbody tr:hover {
     background: rgba(184, 147, 74, 0.04);
   }
+
+  /* ======================================================================
+     DİREKTORUN MÜRACİƏTİ (EXECUTIVE ADDRESS — ADPK AESTHETIC)
+     ====================================================================== */
+  .director-address-showcase {
+    margin-top: 2.5rem;
+    border-radius: 24px;
+    padding: 2rem;
+    background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 20px 50px -24px rgba(10, 34, 64, 0.16);
+  }
+
+  .da-top-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid rgba(200, 164, 93, 0.3);
+  }
+
+  .da-official-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: #c8a45d;
+    color: #0a2240;
+    margin-bottom: 0.5rem;
+  }
+
+  .da-section-heading {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+    font-weight: 900;
+    color: #0a2240;
+    letter-spacing: -0.02em;
+  }
+
+  .da-top-ministry {
+    margin: 0;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #64748b;
+    max-width: 480px;
+    text-align: right;
+  }
+
+  .da-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 340px) 1fr;
+    gap: 2.25rem;
+    align-items: start;
+  }
+
+  .da-profile-card {
+    position: sticky;
+    top: 6rem;
+    background: #f8fafc;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 20px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 10px 30px -15px rgba(10, 34, 64, 0.14);
+  }
+
+  .da-portrait-frame {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #e2e8f0;
+    border-bottom: 4px solid #c8a45d;
+    box-shadow: 0 10px 25px -10px rgba(10, 34, 64, 0.25);
+    margin-bottom: 1.15rem;
+  }
+
+  .da-portrait-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    transition: transform 0.45s ease;
+    cursor: pointer;
+  }
+
+  .da-portrait-frame:hover .da-portrait-img {
+    transform: scale(1.03);
+  }
+
+  .da-portrait-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    background: rgba(10, 34, 64, 0.88);
+    color: #f3d98b;
+    border: 1px solid rgba(200, 164, 93, 0.5);
+    backdrop-filter: blur(6px);
+  }
+
+  .da-director-name {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.28rem;
+    font-weight: 800;
+    color: #0a2240;
+  }
+
+  .da-director-role {
+    margin: 0.25rem 0 0;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #b4882a;
+  }
+
+  .da-contact-list {
+    margin-top: 1.1rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .da-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 0.82rem;
+    color: #475569;
+  }
+
+  .da-contact-item a {
+    color: #0a2240;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .da-contact-item a:hover {
+    text-decoration: underline;
+    color: #b4882a;
+  }
+
+  .da-motto-box {
+    margin-top: 1.25rem;
+    border-radius: 14px;
+    padding: 1rem 1.1rem;
+    background: linear-gradient(135deg, #0a2240 0%, #102d54 100%);
+    text-align: left;
+    border: 1px solid rgba(200, 164, 93, 0.35);
+  }
+
+  .da-motto-label {
+    margin: 0 0 0.35rem;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #f3d98b;
+  }
+
+  .da-motto-text {
+    margin: 0;
+    color: #ffffff;
+    font-size: 0.84rem;
+    line-height: 1.55;
+    font-style: italic;
+  }
+
+  .da-letter-card {
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    border-radius: 20px;
+    padding: 2rem 2.25rem;
+    box-shadow: 0 10px 30px -18px rgba(10, 34, 64, 0.12);
+  }
+
+  .da-letter-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .da-letter-tag {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    background: rgba(200, 164, 93, 0.16);
+    color: #8f691b;
+    border: 1px solid rgba(200, 164, 93, 0.4);
+  }
+
+  .da-letter-org {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #64748b;
+  }
+
+  .da-salutation {
+    margin: 0 0 1.4rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2vw, 1.6rem);
+    font-weight: 800;
+    color: #0a2240;
+    line-height: 1.35;
+  }
+
+  .da-letter-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: #334155;
+    font-size: 0.96rem;
+    line-height: 1.78;
+    text-align: justify;
+  }
+
+  .da-letter-body p {
+    margin: 0;
+  }
+
+  .da-welcome-lead {
+    font-weight: 700;
+    font-size: 1.02rem;
+    color: #0a2240;
+  }
+
+  .da-subaddress-block {
+    margin-top: 0.35rem;
+    padding: 1.05rem 1.25rem;
+    border-radius: 14px;
+    background: #f8fafc;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-left: 3px solid #c8a45d;
+  }
+
+  .da-subaddress-title {
+    margin: 0 0 0.35rem;
+    font-family: var(--font-display);
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: #0a2240;
+  }
+
+  .da-highlight-quote {
+    position: relative;
+    margin: 1.75rem 0;
+    padding: 1.15rem 1.5rem 1.15rem 2.25rem;
+    border-left: 4px solid #c8a45d;
+    background: linear-gradient(90deg, rgba(200, 164, 93, 0.12), transparent);
+    border-radius: 0 14px 14px 0;
+  }
+
+  .da-quote-glyph {
+    position: absolute;
+    left: 0.7rem;
+    top: 0.25rem;
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    line-height: 1;
+    color: #c8a45d;
+    opacity: 0.55;
+  }
+
+  .da-highlight-quote p {
+    margin: 0;
+    font-size: 1.06rem;
+    font-weight: 700;
+    font-style: italic;
+    color: #0a2240;
+    line-height: 1.55;
+  }
+
+  .da-signature-footer {
+    margin-top: 1.75rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid rgba(15, 23, 42, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .da-sig-emblem {
+    width: 52px;
+    height: 52px;
+    border-radius: 999px;
+    background: #0a2240;
+    color: #f3d98b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 2px solid rgba(200, 164, 93, 0.55);
+  }
+
+  .da-sig-text p {
+    margin: 0;
+  }
+
+  .da-sig-regards {
+    font-size: 0.76rem;
+    color: #64748b;
+    margin-bottom: 2px !important;
+  }
+
+  .da-sig-name {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #0a2240;
+  }
+
+  .da-sig-role {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #b4882a;
+    margin-top: 2px !important;
+  }
+
+  .da-sig-meta {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin-top: 3px !important;
+  }
+
+  /* ======================================================================
+     2026/2027 İXTİSASLARIN TƏHSİL HAQLARI (ADPK TUITION SHOWCASE)
+     ====================================================================== */
+  .tuition-fees-showcase {
+    background: linear-gradient(180deg, #fffdf7 0%, #f8fafc 100%);
+    border-top: 2px solid rgba(200, 164, 93, 0.35);
+  }
+
+  .tuition-header-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .tuition-header-left {
+    max-width: 700px;
+  }
+
+  .tuition-year-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: #0a2240;
+    color: #f3d98b;
+    border: 1px solid rgba(200, 164, 93, 0.55);
+    margin-bottom: 0.75rem;
+  }
+
+  .tuition-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+    font-weight: 900;
+    color: #0a2240;
+    letter-spacing: -0.02em;
+  }
+
+  .tuition-subtitle {
+    margin: 0.5rem 0 0;
+    font-size: 0.96rem;
+    color: #475569;
+    line-height: 1.6;
+  }
+
+  .tuition-kpi-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .tuition-kpi-card {
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 16px;
+    padding: 0.85rem 1.25rem;
+    min-width: 122px;
+    text-align: center;
+    box-shadow: 0 8px 20px -12px rgba(10, 34, 64, 0.14);
+  }
+
+  .tuition-kpi-gold {
+    background: linear-gradient(135deg, #0a2240 0%, #163b6b 100%);
+    border-color: rgba(200, 164, 93, 0.6);
+  }
+
+  .tuition-kpi-val {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.22rem;
+    font-weight: 900;
+    color: #0a2240;
+  }
+
+  .tuition-kpi-gold .tuition-kpi-val {
+    color: #f3d98b;
+  }
+
+  .tuition-kpi-lbl {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #64748b;
+    margin-top: 2px;
+  }
+
+  .tuition-kpi-gold .tuition-kpi-lbl {
+    color: #cbd5e1;
+  }
+
+  .tuition-note-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    padding: 1.1rem 1.35rem;
+    border-radius: 16px;
+    background: rgba(245, 158, 11, 0.09);
+    border: 1px solid rgba(245, 158, 11, 0.32);
+    color: #334155;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .tuition-note-banner p {
+    margin: 0;
+  }
+
+  .tuition-note-icon {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .tuition-table-card {
+    background: #ffffff;
+    border-radius: 20px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 18px 40px -24px rgba(10, 34, 64, 0.18);
+    overflow: hidden;
+  }
+
+  .tuition-table-scroll {
+    overflow-x: auto;
+  }
+
+  .tuition-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+  }
+
+  .tuition-table thead tr {
+    background: #0a2240;
+    color: #ffffff;
+    border-bottom: 3px solid #c8a45d;
+  }
+
+  .tuition-table th {
+    padding: 1rem 1.1rem;
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #f3d98b;
+  }
+
+  .tuition-table td {
+    padding: 0.95rem 1.1rem;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+    font-size: 0.92rem;
+    color: #1e293b;
+  }
+
+  .tuition-table tbody tr {
+    transition: background-color 0.2s ease;
+  }
+
+  .tuition-table tbody tr:nth-child(even) {
+    background: rgba(248, 250, 252, 0.7);
+  }
+
+  .tuition-table tbody tr:hover {
+    background: rgba(200, 164, 93, 0.1);
+  }
+
+  .tuition-table .t-center {
+    text-align: center;
+  }
+
+  .tuition-table .t-left {
+    text-align: left;
+  }
+
+  .tuition-table .t-num {
+    font-weight: 700;
+    color: #64748b;
+  }
+
+  .tuition-table .t-major {
+    font-weight: 700;
+    color: #0a2240;
+  }
+
+  .tuition-table .t-method {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #475569;
+  }
+
+  .tuition-code-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    background: rgba(10, 34, 64, 0.07);
+    color: #0a2240;
+    border: 1px solid rgba(10, 34, 64, 0.12);
+  }
+
+  .tuition-year-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    background: rgba(16, 185, 129, 0.12);
+    color: #047857;
+    border: 1px solid rgba(16, 185, 129, 0.28);
+  }
+
+  .tuition-price-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+  }
+
+  .tuition-price-pill.price-tier-high {
+    background: rgba(200, 164, 93, 0.2);
+    color: #7c580d;
+    border: 1px solid rgba(200, 164, 93, 0.55);
+  }
+
+  .tuition-price-pill.price-tier-std {
+    background: rgba(10, 34, 64, 0.08);
+    color: #0a2240;
+    border: 1px solid rgba(10, 34, 64, 0.18);
+  }
+
+  .tuition-benefits-banner {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.6rem 2rem;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #0a2240 0%, #0f2c52 100%);
+    color: #ffffff;
+    border: 1px solid rgba(200, 164, 93, 0.45);
+    box-shadow: 0 18px 36px -20px rgba(10, 34, 64, 0.45);
+  }
+
+  .tuition-benefits-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: rgba(200, 164, 93, 0.2);
+    border: 1px solid rgba(200, 164, 93, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    flex-shrink: 0;
+  }
+
+  .tuition-benefits-body h3 {
+    margin: 0 0 0.35rem;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #f3d98b;
+  }
+
+  .tuition-benefits-body p {
+    margin: 0;
+    font-size: 0.88rem;
+    color: #cbd5e1;
+    line-height: 1.6;
+  }
+
+  /* Majors Catalog Inline Tuition Pill */
+  .majors-catalog-table thead th.th-tuition {
+    width: 185px;
+    text-align: center;
+  }
+
+  .majors-catalog-table tbody td.td-tuition {
+    text-align: center;
+  }
+
+  .major-tuition-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  .major-tuition-badge small {
+    font-size: 0.68rem;
+    font-weight: 600;
+    opacity: 0.8;
+  }
+
+  .major-tuition-badge.tier-gold {
+    background: rgba(200, 164, 93, 0.22);
+    color: #875e0c;
+    border: 1px solid rgba(200, 164, 93, 0.55);
+  }
+
+  .major-tuition-badge.tier-navy {
+    background: rgba(10, 34, 64, 0.08);
+    color: #0a2240;
+    border: 1px solid rgba(10, 34, 64, 0.2);
+  }
+
+  /* Dark Mode Support for Director Address & Tuition Fees */
+  html.dark .director-address-showcase,
+  body.dark-mode .director-address-showcase {
+    background: linear-gradient(145deg, #0d1a2e 0%, #091322 100%);
+    border-color: rgba(200, 164, 93, 0.25);
+  }
+
+  html.dark .da-section-heading,
+  body.dark-mode .da-section-heading,
+  html.dark .da-director-name,
+  body.dark-mode .da-director-name,
+  html.dark .da-salutation,
+  body.dark-mode .da-salutation,
+  html.dark .da-welcome-lead,
+  body.dark-mode .da-welcome-lead,
+  html.dark .da-subaddress-title,
+  body.dark-mode .da-subaddress-title,
+  html.dark .da-highlight-quote p,
+  body.dark-mode .da-highlight-quote p,
+  html.dark .da-sig-name,
+  body.dark-mode .da-sig-name {
+    color: #f8fafc;
+  }
+
+  html.dark .da-profile-card,
+  body.dark-mode .da-profile-card,
+  html.dark .da-letter-card,
+  body.dark-mode .da-letter-card {
+    background: #102038;
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  html.dark .da-subaddress-block,
+  body.dark-mode .da-subaddress-block {
+    background: rgba(15, 23, 42, 0.65);
+    border-color: rgba(255, 255, 255, 0.07);
+    border-left-color: #c8a45d;
+  }
+
+  html.dark .da-letter-body,
+  body.dark-mode .da-letter-body,
+  html.dark .da-contact-item,
+  body.dark-mode .da-contact-item {
+    color: #cbd5e1;
+  }
+
+  html.dark .da-contact-item a,
+  body.dark-mode .da-contact-item a {
+    color: #f3d98b;
+  }
+
+  html.dark .da-director-role,
+  body.dark-mode .da-director-role,
+  html.dark .da-sig-role,
+  body.dark-mode .da-sig-role {
+    color: #f3d98b;
+  }
+
+  html.dark .tuition-fees-showcase,
+  body.dark-mode .tuition-fees-showcase {
+    background: linear-gradient(180deg, #071324 0%, #0b1b33 100%);
+    border-top-color: rgba(200, 164, 93, 0.4);
+  }
+
+  html.dark .tuition-title,
+  body.dark-mode .tuition-title,
+  html.dark .tuition-kpi-val,
+  body.dark-mode .tuition-kpi-val,
+  html.dark .tuition-table .t-major,
+  body.dark-mode .tuition-table .t-major {
+    color: #f8fafc;
+  }
+
+  html.dark .tuition-subtitle,
+  body.dark-mode .tuition-subtitle,
+  html.dark .tuition-note-banner,
+  body.dark-mode .tuition-note-banner,
+  html.dark .tuition-table td,
+  body.dark-mode .tuition-table td,
+  html.dark .tuition-table .t-method,
+  body.dark-mode .tuition-table .t-method {
+    color: #cbd5e1;
+  }
+
+  html.dark .tuition-kpi-card,
+  body.dark-mode .tuition-kpi-card,
+  html.dark .tuition-table-card,
+  body.dark-mode .tuition-table-card {
+    background: #102038;
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  html.dark .tuition-table tbody tr:nth-child(even),
+  body.dark-mode .tuition-table tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.025);
+  }
+
+  html.dark .tuition-table tbody tr:hover,
+  body.dark-mode .tuition-table tbody tr:hover {
+    background: rgba(200, 164, 93, 0.14);
+  }
+
+  html.dark .tuition-code-badge,
+  body.dark-mode .tuition-code-badge {
+    background: rgba(255, 255, 255, 0.08);
+    color: #f3d98b;
+    border-color: rgba(200, 164, 93, 0.3);
+  }
+
+  html.dark .tuition-price-pill.price-tier-high,
+  body.dark-mode .tuition-price-pill.price-tier-high,
+  html.dark .major-tuition-badge.tier-gold,
+  body.dark-mode .major-tuition-badge.tier-gold {
+    background: rgba(200, 164, 93, 0.25);
+    color: #fde68a;
+    border-color: rgba(200, 164, 93, 0.55);
+  }
+
+  html.dark .tuition-price-pill.price-tier-std,
+  body.dark-mode .tuition-price-pill.price-tier-std,
+  html.dark .major-tuition-badge.tier-navy,
+  body.dark-mode .major-tuition-badge.tier-navy {
+    background: rgba(56, 189, 248, 0.14);
+    color: #bae6fd;
+    border-color: rgba(56, 189, 248, 0.32);
+  }
+
+  @media (max-width: 900px) {
+    .da-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .da-profile-card {
+      position: static;
+    }
+
+    .da-top-ministry {
+      text-align: left;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .director-address-showcase {
+      padding: 1.15rem;
+    }
+
+    .da-letter-card {
+      padding: 1.25rem;
+    }
+
+    .da-letter-body {
+      text-align: left;
+    }
+
+    .tuition-benefits-banner {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 1.25rem;
+    }
+  }
