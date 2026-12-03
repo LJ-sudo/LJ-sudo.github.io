@@ -303,6 +303,7 @@ const i18n = {
       "Bakı Dövlət Rabitə və Nəqliyyat Kolleci<br><span class=\"footer-entity\">Publik hüquqi şəxsi</span> — gələcəyin mütəxəssislərini yetişdiririk.",
     footer_quick: "Sürətli Keçidlər",
     footer_contact: "Əlaqə",
+    footer_useful: "Faydalı Linklər",
     dash_greeting: "Tədris Hesabatı",
     dash_group_prefix: "Qrup",
     sem1: "1-ci Semestr",
@@ -1271,7 +1272,7 @@ const i18n = {
     sub_intl_conf: "🏛️ Beynəlxalq konfranslar",
     sub_intl_cert: "🎖️ Beynəlxalq sertifikatlar",
     sub_intl_portal: "Tam Memorandum Portalı ↗",
-    sub_stu_honor: "🌟 Fəxri tələbələr (18)",
+    sub_stu_honor: "🌟 Fəxri tələbələr (19)",
     sub_stu_cert: "🎖️ Tələbə sertifikatları (42)",
     sub_stu_proj: "🚀 Tələbə layihələri",
     sub_stu_ach: "🏆 Tələbə nailiyyətləri",
@@ -1279,7 +1280,7 @@ const i18n = {
     sub_cert_t: "🎖️ Beynəlxalq sertifikatlar (Fəxri əməkdaşlar)",
     sub_cert_award: "🏆 Mükafatlar və diplomlar (24 Sənəd)",
     sub_cert_pdf: "📥 PDF Arxiv",
-    sub_news_list: "📰 Rəsmi xəbərlər və elanlar (118)",
+    sub_news_list: "📰 Rəsmi xəbərlər və elanlar (119)",
     sub_news_gal: "📸 Tədbirlər · Foto & Video Qalereya",
     sub_cnt_form: "📩 Elektron müraciət",
     sub_cnt_map: "📞 Əlaqə və xəritə",
@@ -1838,6 +1839,7 @@ const i18n = {
       "Baku State Communications and Transport College<br><span class=\"footer-entity\">Public Legal Entity</span> — Shaping the specialists of the future.",
     footer_quick: "Quick Links",
     footer_contact: "Contact",
+    footer_useful: "Useful Links",
     dash_greeting: "Academic Report",
     dash_group_prefix: "Group",
     sem1: "1st Semester",
@@ -2800,7 +2802,7 @@ const i18n = {
     sub_intl_conf: "🏛️ International Conferences",
     sub_intl_cert: "🎖️ International Certificates",
     sub_intl_portal: "Full Memorandum Portal ↗",
-    sub_stu_honor: "🌟 Honor Students (18)",
+    sub_stu_honor: "🌟 Honor Students (19)",
     sub_stu_cert: "🎖️ Student Certificates (42)",
     sub_stu_proj: "🚀 Student Projects",
     sub_stu_ach: "🏆 Student Achievements",
@@ -2808,7 +2810,7 @@ const i18n = {
     sub_cert_t: "🎖️ International Certificates (Honored Staff)",
     sub_cert_award: "🏆 Awards & Diplomas (24 Documents)",
     sub_cert_pdf: "📥 PDF Archive",
-    sub_news_list: "📰 Official News & Announcements (118)",
+    sub_news_list: "📰 Official News & Announcements (119)",
     sub_news_gal: "📸 Events · Photo & Video Gallery",
     sub_cnt_form: "📩 Online Application",
     sub_cnt_map: "📞 Contact & Map",
@@ -3361,6 +3363,7 @@ const i18n = {
       "Бакинский Государственный Колледж Связи и Транспорта<br><span class=\"footer-entity\">Публичное Юридическое Лицо</span> — готовим специалистов будущего.",
     footer_quick: "Быстрые Ссылки",
     footer_contact: "Контакты",
+    footer_useful: "Полезные Ссылки",
     dash_greeting: "Учебный Отчёт",
     dash_group_prefix: "Группа",
     sem1: "1-й Семестр",
@@ -4328,7 +4331,7 @@ const i18n = {
     sub_intl_conf: "🏛️ Международные конференции",
     sub_intl_cert: "🎖️ Международные сертификаты",
     sub_intl_portal: "Полный портал меморандумов ↗",
-    sub_stu_honor: "🌟 Почетные студенты (18)",
+    sub_stu_honor: "🌟 Почетные студенты (19)",
     sub_stu_cert: "🎖️ Сертификаты студентов (42)",
     sub_stu_proj: "🚀 Студенческие проекты",
     sub_stu_ach: "🏆 Достижения студентов",
@@ -4336,7 +4339,7 @@ const i18n = {
     sub_cert_t: "🎖️ Международные сертификаты (Почетные педагоги)",
     sub_cert_award: "🏆 Награды и дипломы (24 документа)",
     sub_cert_pdf: "📥 PDF Архив",
-    sub_news_list: "📰 Официальные новости и объявления (118)",
+    sub_news_list: "📰 Официальные новости и объявления (119)",
     sub_news_gal: "📸 Мероприятия · Фото и Видео галерея",
     sub_cnt_form: "📩 Электронное обращение",
     sub_cnt_map: "📞 Контакты и карта",
@@ -5535,6 +5538,59 @@ const openLessonsData = [
 ];
 
 const newsData = [
+  {
+    "id": 125,
+    "official_id": "xumar_imranli_mma_dunya_cempionati_2026",
+    "title_az": "🥉 Tələbəmizin beynəlxalq uğuru: İmranlı Xumar U20 Həvəskar MMA Dünya Çempionatında bürünc medal qazandı!",
+    "title_en": "🥉 International Success of Our Student: Xumar Imranli Wins Bronze Medal at the U20 Amateur MMA World Championship!",
+    "title_ru": "🥉 Международный успех нашей студентки: Хумар Имранлы завоевала бронзовую медаль на Чемпионате мира по любительскому ММА U20!",
+    "desc_az": "Sərhədçi İdman Kompleksində keçirilən U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında Telekommunikasiya şöbəsinin 166B qrup tələbəsi İmranlı Xumar fəxri 3-cü yerə layiq görülərək bürünc medal qazanıb...",
+    "desc_en": "Group 166B student of the Telecommunications Department Xumar Imranli took 3rd place and won the bronze medal at the U20 Amateur MMA World Championship held at Sarhadchi Sports Complex...",
+    "desc_ru": "Студентка группы 166B отделения телекоммуникаций Хумар Имранлы заняла почетное 3-е место и завоевала бронзовую медаль на Чемпионате мира по любительскому ММА U20 в Спортивном комплексе «Сархадчи»...",
+    "full_az": "🥉 Tələbəmizin beynəlxalq uğuru!\n\nSərhədçi İdman Kompleksində keçirilən U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında kollecin Telekommunikasiya şöbəsinin 166B qrup tələbəsi İmranlı Xumar uğurlu çıxış edərək fəxri 3-cü yerə layiq görülmüş və bürünc medal qazanmışdır.\n\nTələbəmizi bu möhtəşəm nailiyyəti münasibətilə təbrik edir, ona gələcək idman fəaliyyətində daha böyük qələbələr və yeni uğurlar arzulayırıq! 🇦🇿🏆\n\nUğurların daim olsun, Xumar!",
+    "full_en": "🥉 International success of our student!\n\nAt the U20 Amateur MMA World Championship held at the Sarhadchi Sports Complex, Xumar Imranli, a student of Group 166B in the Telecommunications Department of our college, delivered a successful performance, earning an honorable 3rd place and winning the bronze medal.\n\nWe congratulate our student on this remarkable achievement and wish her even greater victories and new successes in her future sporting career! 🇦🇿🏆\n\nMay success always accompany you, Xumar!",
+    "full_ru": "🥉 Международный успех нашей студентки!\n\nНа Чемпионате мира по любительскому ММА среди спортсменов возрастной категории U20, прошедшем в Спортивном комплексе «Сархадчи», студентка группы 166B отделения телекоммуникаций нашего колледжа Хумар Имранлы успешно выступила, заняла почетное 3-е место и завоевала бронзовую медаль.\n\nПоздравляем нашу студентку с этим великолепным достижением и желаем ей еще более громких побед и новых успехов в дальнейшей спортивной карьере! 🇦🇿🏆\n\nПусть успех всегда сопутствует тебе, Хумар!",
+    "date": "03 Dekabr 2026",
+    "date_az": "03 Dekabr 2026",
+    "date_en": "03 December 2026",
+    "date_ru": "03 Декабря 2026",
+    "image": "xumar_imranli_mma_2026.jpg",
+    "extra_videos": [
+      {
+        "src": "xumar_imranli_mma_2026.mp4",
+        "poster": "xumar_imranli_mma_2026.jpg",
+        "label_az": "İmranlı Xumar — U20 Həvəskar MMA Dünya Çempionatı (Bürünc Medal)",
+        "label_en": "Xumar Imranli — U20 Amateur MMA World Championship (Bronze Medal)",
+        "label_ru": "Хумар Имранлы — Чемпионат мира по любительскому ММА U20 (Бронзовая медаль)"
+      }
+    ],
+    "tag_az": "İdman / Beynəlxalq Uğur",
+    "tag_en": "Sports / International Success",
+    "tag_ru": "Спорт / Международный успех"
+  },
+  {
+    "id": 124,
+    "official_id": "aile_deyerleri_erken_evlilik_tedbir_2026",
+    "title_az": "BDRNK-da ailə dəyərlərinin qorunması, erkən evliliyin və qohum nikahlarının mənfi nəticələrinə dair maarifləndirici tədbir keçirilib",
+    "title_en": "Educational Event on Protecting Family Values and the Negative Consequences of Early and Consanguineous Marriages Held at BDRNK",
+    "title_ru": "В БГКСТ проведено просветительское мероприятие о защите семейных ценностей и негативных последствиях ранних и родственных браков",
+    "desc_az": "Bakı Dövlət Rabitə və Nəqliyyat Kollecində “Gənclərin düzgün istiqamətləndirilməsi, ailə və nikah institutunun əhəmiyyətinin təbliği, ailə dəyərlərinin qorunması və möhkəmləndirilməsi, eləcə də erkən evliliyin və qohumlar arasında nikahın mənfi nəticələri” mövzusunda maarifləndirici tədbir keçirildi...",
+    "desc_en": "An educational event on guiding youth, promoting the institution of family and marriage, safeguarding family values, and raising awareness about the negative consequences of early and consanguineous marriages was held at BDRNK...",
+    "desc_ru": "В Бакинском государственном колледже связи и транспорта прошло просветительское мероприятие, посвященное правильному ориентированию молодежи, укреплению семейных ценностей и негативным последствиям ранних и родственных браков...",
+    "full_az": "Bakı Dövlət Rabitə və Nəqliyyat Kollecində “Gənclərin düzgün istiqamətləndirilməsi, ailə və nikah institutunun əhəmiyyətinin təbliği, ailə dəyərlərinin qorunması və möhkəmləndirilməsi, eləcə də erkən evliliyin və qohumlar arasında nikahın mənfi nəticələri”-nə dair maarifləndirici tədbir keçirildi.\n\nTərbiyə işləri üzrə direktor müavini Şahmurad Məmmədovun və Humanitar elmlər fənn birləşməsinin müəllimi Kəmalə Tağıyevanın iştirakı ilə keçirilən tədbirdə müəllim və tələbələr iştirak etdilər.\n\nTədbir çərçivəsində ailə dəyərlərinin cəmiyyətdəki rolu, nikahın hüquqi və sosial əhəmiyyəti, erkən evliliyin doğurduğu fəsadlar, eləcə də qohumlar arasında nikahın mənfi nəticələri ətrafında ətraflı müzakirələr aparıldı. İştirakçıların fəallığı və mövzuya marağı tədbirin yüksək səviyyədə təşkil olunmasına, səmərəli fikir mübadiləsinin aparılmasına şərait yaratdı.\n\nƏminəm ki, bu istiqamətdə həyata keçirilən maarifləndirici tədbirlər gənclərin hüquqi biliklərinin və sosial məsuliyyət hissinin artırılmasına, onların gələcək ailə həyatına daha şüurlu və məsuliyyətli yanaşmalarının formalaşmasına mühüm töhfə verəcəkdir.\n\nSağlam cəmiyyətin təməli maarifli gənclikdən, möhkəm gələcəyin əsası isə qorunan ailə dəyərlərindən başlayır!",
+    "full_en": "An educational event on “Properly guiding youth, promoting the institution of family and marriage, protecting and strengthening family values, as well as the negative consequences of early marriage and consanguineous marriage” was held at Baku State Communications and Transport College.\n\nTeachers and students attended the event held with the participation of Deputy Director for Educational Affairs Shahmurad Mammadov and Humanities Department instructor Kamala Tagiyeva.\n\nDuring the event, detailed discussions were held around the role of family values in society, the legal and social importance of marriage, the harms caused by early marriage, and the negative consequences of consanguineous marriage. The active participation and strong interest of attendees contributed to organizing the event at a high level and conducting a productive exchange of views.\n\nWe are confident that educational events carried out in this direction will make an important contribution to enhancing young people's legal knowledge and sense of social responsibility, helping them form a more conscious and responsible approach toward future family life.\n\nThe foundation of a healthy society begins with educated youth, and the cornerstone of a strong future lies in preserved family values!",
+    "full_ru": "В Бакинском государственном колледже связи и транспорта прошло просветительское мероприятие на тему «Правильное ориентирование молодежи, пропаганда значимости института семьи и брака, защита и укрепление семейных ценностей, а также негативные последствия ранних и родственных браков».\n\nВ мероприятии, проведенном с участием заместителя директора по воспитательной работе Шахмурада Мамедова и преподавателя предметного объединения гуманитарных наук Кямали Тагиевой, приняли участие преподаватели и студенты.\n\nВ рамках мероприятия состоялись подробные обсуждения роли семейных ценностей в обществе, правового и социального значения брака, последствий ранних браков, а также негативных результатов браков между родственниками. Активность участников и их интерес к теме создали условия для проведения мероприятия на высоком уровне и плодотворного обмена мнениями.\n\nУверены, что просветительские мероприятия в данном направлении внесут важный вклад в повышение правовой грамотности и социальной ответственности молодежи, а также в формирование более осознанного и ответственного подхода к будущей семейной жизни.\n\nОснова здорового общества начинается с просвещенной молодежи, а фундамент крепкого будущего — с сохранения семейных ценностей!",
+    "date": "03 Dekabr 2026",
+    "date_az": "03 Dekabr 2026",
+    "date_en": "03 December 2026",
+    "date_ru": "03 Декабря 2026",
+    "image": "aile_deyerleri_tedbir_2026_poster.jpg",
+    "fb_reel_embed": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1928008104853836&show_text=0",
+    "url": "https://www.facebook.com/share/r/1A1vJ28ZRf/?mibextid=wwXIfr",
+    "tag_az": "Maarifləndirmə / Tədbir",
+    "tag_en": "Awareness / Event",
+    "tag_ru": "Просвещение / Мероприятие"
+  },
   {
     "id": 123,
     "official_id": "saglam_heyat_terzi_aciq_ders_2026",
@@ -14055,6 +14111,16 @@ function initGalleryModule() {
     ],
     events: [
       {
+        type: "facebook",
+        embedUrl: "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1928008104853836&show_text=0",
+        url: "https://www.facebook.com/share/r/1A1vJ28ZRf/?mibextid=wwXIfr",
+        label: "Ailə dəyərlərinin qorunması, erkən evliliyin və qohum nikahlarının mənfi nəticələri · Maarifləndirici Tədbir",
+        label_az: "Ailə dəyərlərinin qorunması, erkən evliliyin və qohum nikahlarının mənfi nəticələri · Maarifləndirici Tədbir",
+        label_en: "Protecting Family Values & Awareness on Early and Consanguineous Marriages · Educational Event",
+        label_ru: "Защита семейных ценностей, профилактика ранних и родственных браков · Просветительское мероприятие",
+        badge: "TƏDBİR · MAARİFLƏNDİRMƏ",
+      },
+      {
         type: "video",
         src: "WhatsApp Video 2026-11-16 at 14.08.23.mp4",
         tall: true,
@@ -14567,6 +14633,21 @@ function initGalleryModule() {
                 <div class="gal-media-info">
                   <span class="gal-media-label">${label || "Instagram Post"}</span>
                   <a href="https://www.instagram.com/${path}/${item.id}/" target="_blank" class="gal-media-zoom" aria-label="Instagramda bax">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                  </a>
+                </div>
+              </div>`;
+          }
+
+          if (item.type === "facebook") {
+            return `
+              <div class="gal-media-item gal-media-embed" style="animation-delay:${delay}">
+                <div class="instagram-embed-container" style="background:#040d1a;">
+                  <iframe src="${item.embedUrl}" title="${label || "Facebook Reel"}" frameborder="0" scrolling="no" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy"></iframe>
+                </div>
+                <div class="gal-media-info">
+                  <span class="gal-media-label" title="${label}">${label || "Facebook Reel"}</span>
+                  <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="gal-media-zoom" aria-label="Facebook-da bax">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
                   </a>
                 </div>
@@ -16013,6 +16094,212 @@ function initSceneTransition() {
 /* ═══════════════ HONORARY STUDENTS / FƏXRİ TƏLƏBƏLƏR MODULE ═══════════════ */
 (function initHonorStudentsModule() {
   const honorStudentsData = window.__bdrnkHonorStudents = [
+    {
+      "id": "xumar-imranli",
+      "fullName": "İmranlı Xumar",
+      "fullName_az": "İmranlı Xumar",
+      "fullName_en": "Xumar Imranli",
+      "fullName_ru": "Имранлы Хумар",
+      "photo": "xumar_imranli_mma_2026.jpg",
+      "fallbackPhoto": "logo.jpg",
+      "kickerIcon": "🥉",
+      "kicker": "MMA · U20 Dünya Çempionatı Bürünc Mükafatçısı",
+      "kicker_az": "MMA · U20 Dünya Çempionatı Bürünc Mükafatçısı",
+      "kicker_en": "MMA · U20 World Championship Bronze Medalist",
+      "kicker_ru": "ММА · Бронзовый призер Чемпионата мира U20",
+      "highlightsHeading": "BEYNƏLXALQ İDMAN NAİLİYYƏTİ",
+      "highlightsHeading_az": "BEYNƏLXALQ İDMAN NAİLİYYƏTİ",
+      "highlightsHeading_en": "INTERNATIONAL SPORTS ACHIEVEMENT",
+      "highlightsHeading_ru": "МЕЖДУНАРОДНОЕ СПОРТИВНОЕ ДОСТИЖЕНИЕ",
+      "avatarYearTag": "🥉 BAKU '26 · U20 MMA",
+      "titleBadge": "🥉 U20 Həvəskar MMA Dünya Çempionatı — III Yer (Bürünc Medal)",
+      "titleBadge_az": "🥉 U20 Həvəskar MMA Dünya Çempionatı — III Yer (Bürünc Medal)",
+      "titleBadge_en": "🥉 U20 Amateur MMA World Championship — 3rd Place (Bronze Medal)",
+      "titleBadge_ru": "🥉 Чемпионат мира по любительскому ММА U20 — III место (Бронза)",
+      "role": "Telekommunikasiya şöbəsi · 166B qrup tələbəsi · U20 Həvəskar MMA Dünya Çempionatının Bürünc Mükafatçısı",
+      "role_az": "Telekommunikasiya şöbəsi · 166B qrup tələbəsi · U20 Həvəskar MMA Dünya Çempionatının Bürünc Mükafatçısı",
+      "role_en": "Telecommunications Dept · Group 166B Student · U20 Amateur MMA World Championship Bronze Medalist",
+      "role_ru": "Отделение телекоммуникаций · Студентка группы 166B · Бронзовый призер Чемпионата мира по ММА U20",
+      "categories": [
+        "sports",
+        "international"
+      ],
+      "statusText": "U20 MMA Dünya Çempionatı · III Yer (Bürünc)",
+      "statusText_az": "U20 MMA Dünya Çempionatı · III Yer (Bürünc)",
+      "statusText_en": "U20 MMA World Championship · 3rd Place (Bronze)",
+      "statusText_ru": "Чемпионат мира по ММА U20 · III место (Бронза)",
+      "quote": "Sərhədçi İdman Kompleksində keçirilən U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında Azərbaycan bayrağını və kollecimizin adını şərəflə təmsil edərək fəxri kürsüyə yüksəlmək böyük qürurdur!",
+      "quote_az": "Sərhədçi İdman Kompleksində keçirilən U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında Azərbaycan bayrağını və kollecimizin adını şərəflə təmsil edərək fəxri kürsüyə yüksəlmək böyük qürurdur!",
+      "quote_en": "Rising to the podium while proudly representing Azerbaijan's flag and our college at the U20 Amateur MMA World Championship in Sarhadchi Sports Complex is a tremendous honor!",
+      "quote_ru": "Подняться на пьедестал почета, с честью представляя флаг Азербайджана и наш колледж на Чемпионате мира по любительскому ММА U20 в Спортивном комплексе «Сархадчи» — это огромная гордость!",
+      "flags": [
+        {
+          "emoji": "🇦🇿",
+          "name": "Azərbaycan",
+          "name_az": "Azərbaycan",
+          "name_en": "Azerbaijan",
+          "name_ru": "Азербайджан",
+          "note": "U20 MMA Dünya Çempionatı · Bakı 2026",
+          "note_az": "U20 MMA Dünya Çempionatı · Bakı 2026",
+          "note_en": "U20 MMA World Championship · Baku 2026",
+          "note_ru": "Чемпионат мира по ММА U20 · Баку 2026"
+        }
+      ],
+      "stats": [
+        {
+          "icon": "🥉",
+          "val": "III YER (BÜRÜNC)",
+          "val_az": "III YER (BÜRÜNC)",
+          "val_en": "3rd PLACE (BRONZE)",
+          "val_ru": "III МЕСТО (БРОНЗА)",
+          "label": "U20 MMA Dünya Çempionatı",
+          "label_az": "U20 MMA Dünya Çempionatı",
+          "label_en": "U20 MMA World Championship",
+          "label_ru": "Чемпионат мира по ММА U20",
+          "sub": "Sərhədçi İdman Kompleksi · Bakı 2026",
+          "sub_az": "Sərhədçi İdman Kompleksi · Bakı 2026",
+          "sub_en": "Sarhadchi Sports Complex · Baku 2026",
+          "sub_ru": "Спорткомплекс «Сархадчи» · Баку 2026"
+        },
+        {
+          "icon": "📡",
+          "val": "166B QRUPU",
+          "val_az": "166B QRUPU",
+          "val_en": "GROUP 166B",
+          "val_ru": "ГРУППА 166B",
+          "label": "Telekommunikasiya şöbəsi",
+          "label_az": "Telekommunikasiya şöbəsi",
+          "label_en": "Telecommunications Department",
+          "label_ru": "Отделение телекоммуникаций",
+          "sub": "Bakı Dövlət Rabitə və Nəqliyyat Kolleci",
+          "sub_az": "Bakı Dövlət Rabitə və Nəqliyyat Kolleci",
+          "sub_en": "Baku State Communications & Transport College",
+          "sub_ru": "Бакинский гос. колледж связи и транспорта"
+        }
+      ],
+      "highlights": [
+        {
+          "year": "2026",
+          "flag": "🥉",
+          "country": "Azərbaycan",
+          "country_az": "Azərbaycan",
+          "country_en": "Azerbaijan",
+          "country_ru": "Азербайджан",
+          "title": "U20 Həvəskar MMA Dünya Çempionatı — III Yer (Bürünc Medal)",
+          "title_az": "U20 Həvəskar MMA Dünya Çempionatı — III Yer (Bürünc Medal)",
+          "title_en": "U20 Amateur MMA World Championship — 3rd Place (Bronze Medal)",
+          "title_ru": "Чемпионат мира по любительскому ММА U20 — III место (Бронзовая медаль)",
+          "text": "Sərhədçi İdman Kompleksində keçirilən dünya çempionatında kollecin Telekommunikasiya şöbəsinin 166B qrup tələbəsi İmranlı Xumar fəxri 3-cü yerə layiq görülərək bürünc medal qazanmışdır.",
+          "text_az": "Sərhədçi İdman Kompleksində keçirilən dünya çempionatında kollecin Telekommunikasiya şöbəsinin 166B qrup tələbəsi İmranlı Xumar fəxri 3-cü yerə layiq görülərək bürünc medal qazanmışdır.",
+          "text_en": "At the World Championship held at Sarhadchi Sports Complex, Group 166B student of the Telecommunications Department Xumar Imranli earned 3rd place and won the bronze medal.",
+          "text_ru": "На чемпионате мира в спорткомплексе «Сархадчи» студентка группы 166B отделения телекоммуникаций Хумар Имранлы заняла 3-е место и завоевала бронзовую медаль."
+        }
+      ],
+      "tags": [
+        "#İmranlıXumar",
+        "#MMA",
+        "#U20DünyaÇempionatı",
+        "#BürüncMedal",
+        "#166B",
+        "#Telekommunikasiya",
+        "#BDRNK_FəxriTələbə"
+      ],
+      "tags_az": [
+        "#İmranlıXumar",
+        "#MMA",
+        "#U20DünyaÇempionatı",
+        "#BürüncMedal",
+        "#166B",
+        "#Telekommunikasiya",
+        "#BDRNK_FəxriTələbə"
+      ],
+      "tags_en": [
+        "#XumarImranli",
+        "#MMA",
+        "#U20WorldChampionship",
+        "#BronzeMedal",
+        "#Group166B",
+        "#Telecommunications",
+        "#BDRNK_HonorStudent"
+      ],
+      "tags_ru": [
+        "#ХумарИмранлы",
+        "#ММА",
+        "#ЧемпионатМираU20",
+        "#БронзоваяМедаль",
+        "#Группа166B",
+        "#Телекоммуникации",
+        "#БГКСТ_ПочетныйСтудент"
+      ],
+      "timeline": [
+        {
+          "year": "2026",
+          "badge": "🥉 Bakı 2026 · U20 MMA Dünya Çempionatı",
+          "badge_az": "🥉 Bakı 2026 · U20 MMA Dünya Çempionatı",
+          "badge_en": "🥉 Baku 2026 · U20 MMA World Championship",
+          "badge_ru": "🥉 Баку 2026 · Чемпионат мира по ММА U20",
+          "title": "Sərhədçi İdman Kompleksi — III Yer (Bürünc Medal)",
+          "title_az": "Sərhədçi İdman Kompleksi — III Yer (Bürünc Medal)",
+          "title_en": "Sarhadchi Sports Complex — 3rd Place (Bronze Medal)",
+          "title_ru": "Спорткомплекс «Сархадчи» — III место (Бронзовая медаль)",
+          "desc": "U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında uğurlu çıxış edərək fəxri 3-cü yeri tutmuş və bürünc medalla təltif olunmuşdur.",
+          "desc_az": "U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında uğurlu çıxış edərək fəxri 3-cü yeri tutmuş və bürünc medalla təltif olunmuşdur.",
+          "desc_en": "Delivered an impressive performance at the U20 Amateur MMA World Championship, taking 3rd place and receiving the bronze medal.",
+          "desc_ru": "Успешно выступила на Чемпионате мира по любительскому ММА U20, заняв почетное 3-е место и завоевав бронзовую медаль."
+        }
+      ],
+      "fullBio": [
+        "🥉 Tələbəmizin beynəlxalq uğuru!",
+        "Sərhədçi İdman Kompleksində keçirilən U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında kollecin Telekommunikasiya şöbəsinin 166B qrup tələbəsi İmranlı Xumar uğurlu çıxış edərək fəxri 3-cü yerə layiq görülmüş və bürünc medal qazanmışdır.",
+        "Tələbəmizi bu möhtəşəm nailiyyəti münasibətilə təbrik edir, ona gələcək idman fəaliyyətində daha böyük qələbələr və yeni uğurlar arzulayırıq! 🇦🇿🏆 Uğurların daim olsun, Xumar!"
+      ],
+      "fullBio_az": [
+        "🥉 Tələbəmizin beynəlxalq uğuru!",
+        "Sərhədçi İdman Kompleksində keçirilən U20 yaş kateqoriyası üzrə həvəskar MMA Dünya Çempionatında kollecin Telekommunikasiya şöbəsinin 166B qrup tələbəsi İmranlı Xumar uğurlu çıxış edərək fəxri 3-cü yerə layiq görülmüş və bürünc medal qazanmışdır.",
+        "Tələbəmizi bu möhtəşəm nailiyyəti münasibətilə təbrik edir, ona gələcək idman fəaliyyətində daha böyük qələbələr və yeni uğurlar arzulayırıq! 🇦🇿🏆 Uğurların daim olsun, Xumar!"
+      ],
+      "fullBio_en": [
+        "🥉 International success of our student!",
+        "At the U20 Amateur MMA World Championship held at Sarhadchi Sports Complex, Xumar Imranli, a student of Group 166B in the Telecommunications Department of our college, delivered a successful performance, earning 3rd place and winning the bronze medal.",
+        "We congratulate our student on this remarkable achievement and wish her even greater victories and new successes in her future sporting career! 🇦🇿🏆 May success always accompany you, Xumar!"
+      ],
+      "fullBio_ru": [
+        "🥉 Международный успех нашей студентки!",
+        "На Чемпионате мира по любительскому ММА U20, прошедшем в Спортивном комплексе «Сархадчи», студентка группы 166B отделения телекоммуникаций нашего колледжа Хумар Имранлы успешно выступила, заняла 3-е место и завоевала бронзовую медаль.",
+        "Поздравляем нашу студентку с этим великолепным достижением и желаем ей еще более громких побед и новых успехов в дальнейшей спортивной карьере! 🇦🇿🏆"
+      ],
+      "certificates": [
+        {
+          "icon": "🥉",
+          "title": "U20 Həvəskar MMA Dünya Çempionatı — III Yer Diplomu və Bürünc Medal",
+          "title_az": "U20 Həvəskar MMA Dünya Çempionatı — III Yer Diplomu və Bürünc Medal",
+          "title_en": "U20 Amateur MMA World Championship — 3rd Place Diploma & Bronze Medal",
+          "title_ru": "Чемпионат мира по любительскому ММА U20 — Диплом III степени и бронзовая медаль",
+          "sub": "Sərhədçi İdman Kompleksi · Bakı 2026 (UWW / AZEMMAGF)",
+          "sub_az": "Sərhədçi İdman Kompleksi · Bakı 2026 (UWW / AZEMMAGF)",
+          "sub_en": "Sarhadchi Sports Complex · Baku 2026 (UWW / AZEMMAGF)",
+          "sub_ru": "Спорткомплекс «Сархадчи» · Баку 2026 (UWW / AZEMMAGF)"
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "xumar_imranli_mma_2026.jpg",
+          "caption": "U20 Həvəskar MMA Dünya Çempionatı — Fəxri kürsü və bürünc medal (Bakı 2026)",
+          "caption_az": "U20 Həvəskar MMA Dünya Çempionatı — Fəxri kürsü və bürünc medal (Bakı 2026)",
+          "caption_en": "U20 Amateur MMA World Championship — Podium & Bronze Medal (Baku 2026)",
+          "caption_ru": "Чемпионат мира по любительскому ММА U20 — Пьедестал и бронзовая медаль (Баку 2026)"
+        },
+        {
+          "type": "video",
+          "src": "xumar_imranli_mma_2026.mp4",
+          "caption": "İmranlı Xumar — U20 Həvəskar MMA Dünya Çempionatından videoçarx",
+          "caption_az": "İmranlı Xumar — U20 Həvəskar MMA Dünya Çempionatından videoçarx",
+          "caption_en": "Xumar Imranli — Highlights from U20 Amateur MMA World Championship",
+          "caption_ru": "Хумар Имранлы — Видео с Чемпионата мира по любительскому ММА U20"
+        }
+      ]
+    },
     {
       "id": "senan-mirzezade",
       "fullName": "Mirzəzadə Sənan Azər oğlu",

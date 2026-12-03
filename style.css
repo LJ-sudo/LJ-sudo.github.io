@@ -6291,8 +6291,8 @@ body.dark-mode .sun-and-moon>.moon>circle {
 
 .footer-top {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 48px;
+  grid-template-columns: 1.6fr 1fr 1.15fr 1fr;
+  gap: 36px;
   padding: 64px 0 40px;
 }
 
@@ -6367,6 +6367,24 @@ body.dark-mode .sun-and-moon>.moon>circle {
   align-items: center;
   gap: 8px;
   text-decoration: none;
+}
+
+.footer-external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.footer-ext-icon {
+  color: #64748b;
+  flex-shrink: 0;
+  transition: color var(--transition), transform var(--transition);
+}
+
+.footer-external-link:hover .footer-ext-icon {
+  color: var(--gold-light);
+  transform: translate(1px, -1px);
 }
 
 .footer-links a:hover {
@@ -6489,7 +6507,7 @@ body.dark-mode .sun-and-moon>.moon>circle {
   }
 
   .footer-top {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 32px;
   }
 
