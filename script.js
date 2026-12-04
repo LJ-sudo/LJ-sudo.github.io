@@ -23326,9 +23326,9 @@ function initSceneTransition() {
       }
     });
 
-    // Update dynamic certificate category counts on filter buttons (Tab 9: Institutional only)
+    // Update dynamic certificate category counts on filter buttons (Institutional & Student-Team Awards)
     const institutionalCerts = certificatesData.filter((c) => c.category !== "telebe");
-    const catCountBtns = document.querySelectorAll("#panel-certificates .cert-filter-btn[data-cert-cat]");
+    const catCountBtns = document.querySelectorAll("#certificates .cert-filter-btn[data-cert-cat]");
     catCountBtns.forEach((btn) => {
       const cat = btn.getAttribute("data-cert-cat");
       const countSpan = btn.querySelector(".cert-btn-count");
@@ -23339,7 +23339,7 @@ function initSceneTransition() {
     });
 
     // Category filter buttons
-    const catBtns = document.querySelectorAll("#panel-certificates .cert-filter-btn[data-cert-cat]");
+    const catBtns = document.querySelectorAll("#certificates .cert-filter-btn[data-cert-cat]");
     catBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         catBtns.forEach((b) => b.classList.remove("active"));
@@ -27251,6 +27251,56 @@ const teacherCertificatesData = [
     desc_ru: "Официальный международный сертификат, подтверждающий успешное прохождение тренинга профессионального развития «Modern Classroom Practices: Emotional Intelligence in Education» преподавателем истории и гуманитарных дисциплин Саидой Гулиевой, организованного Eurovision Education Ltd (Великобритания), ESL Global Academy и TESL International.",
     imageUrl: "seideser2.jpeg",
     docUrl: "seideser2.jpeg"
+  },
+  {
+    id: "tcert-saida-03",
+    teacher: "Səidə Quliyeva",
+    dept: "FBK-07 Tarix və Humanitar Fənlər",
+    category: "beynelxalq",
+    badge_az: "Beynəlxalq Konfrans Sertifikatı",
+    badge_en: "International Conference Certificate",
+    badge_ru: "Сертификат Международной Конференции",
+    badgeClass: "badge-gold",
+    icon: "🎯",
+    year: "2026",
+    title_az: 'Beynəlxalq Konfrans: "The Art of Leadership and Self-Management" (Liderlik Sənəti və Özünü İdarəetmə)',
+    title_en: 'International Conference: "The Art of Leadership and Self-Management"',
+    title_ru: 'Международная Конференция: «Искусство Лидерства и Самоменеджмента» ("The Art of Leadership and Self-Management")',
+    issuer_az: "Maral Academy & IN Vision Group (Azərbaycan & Beynəlxalq)",
+    issuer_en: "Maral Academy & IN Vision Group (Azerbaijan & International)",
+    issuer_ru: "Maral Academy & IN Vision Group (Азербайджан и Международный)",
+    regNo: "MA-LSM-IC-100",
+    hours: "09 Avqust 2026 · Liderlik və Peşəkar İnkişaf Proqramı",
+    desc_az: "Kollecin Tarix və Humanitar Fənlər müəllimi Səidə Quliyevanın Maral Academy (CEO: Ruhan Maral) və IN Vision Group-un (təsisçi: İbrahim Hüseynov) birgə təşkilatçılığı ilə keçirilmiş 'The Art of Leadership and Self-Management' beynəlxalq konfransında fəal iştirakı, peşəkar inkişafı və liderlik mükəmməlliyinə verdiyi töhfəyə görə təltif olunduğu rəsmi beynəlxalq sertifikat.",
+    desc_en: "Official international certificate awarded to History and Humanities Teacher Saida Guliyeva by Maral Academy (CEO: Ruhan Maral) and IN Vision Group (Founder: Ibrahim Huseynov) for successfully participating in the International Conference 'The Art of Leadership and Self-Management', recognizing her commitment to professional development and leadership excellence.",
+    desc_ru: "Официальный международный сертификат, врученный преподавателю истории и гуманитарных дисциплин Саиде Гулиевой академией Maral Academy (CEO: Рухан Марал) и IN Vision Group (основатель: Ибрагим Гусейнов) за успешное участие в Международной Конференции «Искусство Лидерства и Самоменеджмента» и вклад в развитие лидерских качеств.",
+    imageUrl: "seideser3.jpeg",
+    docUrl: "seideser3.jpeg"
+  },
+  {
+    id: "tcert-saida-04",
+    teacher: "Səidə Quliyeva",
+    dept: "FBK-07 Tarix və Humanitar Fənlər",
+    category: "beynelxalq",
+    badge_az: "Süni İntellekt Təlim Sertifikatı",
+    badge_en: "AI Training Certificate",
+    badge_ru: "Сертификат Тренинга по ИИ",
+    badgeClass: "badge-blue",
+    icon: "🤖",
+    year: "2026",
+    title_az: 'Təlim Sertifikatı: "Müəllimlər üçün Süni İntellekt"',
+    title_en: 'Training Certificate: "Artificial Intelligence for Teachers"',
+    title_ru: 'Сертификат Тренинга: «Искусственный Интеллект для Преподавателей»',
+    issuer_az: "Uniser Training Center & Milli Təhsil və İnkişaf Platforması",
+    issuer_en: "Uniser Training Center & National Education and Development Platform",
+    issuer_ru: "Uniser Training Center и Национальная Платформа Образования и Развития",
+    regNo: "2609-0178",
+    hours: "06 Sentyabr 2026 · Müasir Təhsil Texnologiyaları və Süni İntellekt",
+    desc_az: "Kollecin Tarix və Humanitar Fənlər müəllimi Səidə Quliyevanın Uniser Training Center (direktor: Emin Xankişiyev) və Milli Təhsil və İnkişaf Platformasının təşkilatçılığı, Amerika Akkreditasiya Assosiasiyasının sertifikatlı təlimçisi Pərvanə Babışovanın təqdimatı ilə keçirilən 'Müəllimlər üçün Süni İntellekt' təlimini müvəffəqiyyətlə tamamladığına görə verilmiş rəsmi sertifikat.",
+    desc_en: "Official certificate awarded to History and Humanities Teacher Saida Guliyeva for successfully completing the 'Artificial Intelligence for Teachers' training organized by Uniser Training Center (Director: Emin Khankishiyev) and the National Education and Development Platform, led by American Accreditation Association certified trainer Parvana Babishova.",
+    desc_ru: "Официальный сертификат, выданный преподавателю истории и гуманитарных дисциплин Саиде Гулиевой за успешное завершение тренинга «Искусственный интеллект для преподавателей», организованного Uniser Training Center (директор: Эмин Ханкишиев) и Национальной Платформой Образования и Развития под руководством сертифицированного тренера Американской Ассоциации Аккредитации Парваны Бабышовой.",
+    imageUrl: "seideser4.jpeg",
+    docUrl: "seideser4.jpeg"
   },
   {
     id: "tcert-aytan-01",
