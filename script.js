@@ -20370,6 +20370,39 @@ function initSceneTransition() {
 (function initCertificatesModule() {
   const certificatesData = window.__bdrnkCertificates = [
     {
+      "id": 116,
+      "title_az": "Fəxri Fərman — Xalq Cümhuriyyətinin 100 illiyinə həsr olunmuş şeir müsabiqəsi (Qurbanzadə Röya)",
+      "title_en": "Honorary Certificate — Poetry Competition Dedicated to the 100th Anniversary of the Azerbaijan Democratic Republic (Roya Gurbanzada)",
+      "title_ru": "Почетная грамота — Конкурс стихов к 100-летию Азербайджанской Демократической Республики (Роя Гурбанзаде)",
+      "subtitle_az": "Azərbaycan Xalq Cümhuriyyətinin 100 illiyinə həsr olunmuş şeir müsabiqəsində fərqləndiyi üçün təltif olunur",
+      "subtitle_en": "Awarded for outstanding distinction in the poetry competition dedicated to the 100th anniversary of the Azerbaijan Democratic Republic",
+      "subtitle_ru": "Награждена за отличие в конкурсе стихов, посвященном 100-летию Азербайджанской Демократической Республики",
+      "recipient_az": "Qurbanzadə Röya (BDRNK tələbəsi)",
+      "recipient_en": "Roya Gurbanzada (BDRNK student)",
+      "recipient_ru": "Гурбанзаде Роя (студентка БГКСТ)",
+      "place_az": "FƏXRİ FƏRMAN",
+      "place_en": "HONORARY CITATION",
+      "place_ru": "ПОЧЕТНАЯ ГРАМОТА",
+      "placeType": "honor",
+      "sport_az": "Ədəbiyyat · Şeir Müsabiqəsi",
+      "sport_en": "Literature · Poetry Competition",
+      "sport_ru": "Литература · Конкурс стихов",
+      "sportIcon": "📜",
+      "category": "telebe",
+      "year": "2018",
+      "date_az": "22 may 2018",
+      "date_en": "May 22, 2018",
+      "date_ru": "22 мая 2018 г.",
+      "org_az": "Azərbaycan Xalq Cümhuriyyətinin 100 illiyinə həsr olunmuş şeir müsabiqəsi",
+      "org_en": "Poetry Competition Dedicated to the 100th Anniversary of the ADR",
+      "org_ru": "Конкурс стихов к 100-летию АДР",
+      "signer_az": "Q.C. Əliyev (Məktəbin direktoru)",
+      "signer_en": "G.J. Aliyev (School Principal)",
+      "signer_ru": "Г.Дж. Алиев (Директор школы)",
+      "img": "certificates/cert_qurbanzade_roya_2018.jpg",
+      "thumb": "certificates/thumbs/cert_qurbanzade_roya_2018.jpg"
+    },
+    {
       "id": 66,
       "title_az": "«Yazarlar» Jurnalı — «Ziyadar» Ədəbi Mükafatı (Bahar Bəxtiyarqızı)",
       "title_en": "“Yazarlar” Literary Magazine — “Ziyadar” Literary Award (Bahar Bakhtiyargizi)",
@@ -23216,6 +23249,7 @@ function initSceneTransition() {
       if (currentStuCertFilter === "Zairov" || currentStuCertFilter === "Murad") return rec.includes("zairov") || rec.includes("tahirov") || rec.includes("murad");
       if (currentStuCertFilter === "Mustafazadə" || currentStuCertFilter === "Zəhra") return rec.includes("mustafazadə") || rec.includes("zəhra") || rec.includes("zehra");
       if (currentStuCertFilter === "İsmayılova" || currentStuCertFilter === "Nəzrin") return rec.includes("ismayılova") || rec.includes("nəzrin") || rec.includes("nezrin");
+      if (currentStuCertFilter === "Qurbanzadə" || currentStuCertFilter === "Röya") return rec.includes("qurbanzadə") || rec.includes("röya");
       return (rec + " " + title + " " + sub).includes(currentStuCertFilter.toLowerCase());
     });
   }
