@@ -57,7 +57,7 @@
             }
         };
     </script>
-    <link rel="stylesheet" href="style.css?v=20261203_2135" />
+    <link rel="stylesheet" href="style.css?v=20261205_2018" />
     <link rel="stylesheet" href="tailwind-utilities.css?v=20261118_1400" />
     <link rel="stylesheet" href="design-system.css?v=20261124_1430" />
     <link rel="stylesheet" href="neon-preloader.css?v=20261122_01" />
@@ -321,9 +321,21 @@
         <div
             class="header-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-4">
             <a href="#hero" class="logo-group flex items-center gap-3 shrink-0 group">
-                <div id="navbar-logo-target" data-logo-target="true"
-                    class="logo-icon w-11 h-11 rounded-2xl overflow-hidden border border-slate-900/10 dark:border-white/15 shadow-sm group-hover:scale-105 transition-transform duration-300">
-                    <img src="logo.jpg" alt="BDRNK Logo" class="header-logo-img w-full h-full object-cover" />
+                <div class="logo-winter-wrap relative shrink-0">
+                    <div id="navbar-logo-target" data-logo-target="true"
+                        class="logo-icon w-11 h-11 rounded-2xl overflow-hidden border border-slate-900/10 dark:border-white/15 shadow-sm group-hover:scale-105 transition-transform duration-300">
+                        <img src="logo.jpg" alt="BDRNK Logo" class="header-logo-img w-full h-full object-cover" />
+                    </div>
+                    <span class="logo-winter-sparkle" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <line x1="12" y1="2" x2="12" y2="22" />
+                            <line x1="3.34" y1="7" x2="20.66" y2="17" />
+                            <line x1="20.66" y1="7" x2="3.34" y2="17" />
+                            <polyline points="9.5 4.5 12 7 14.5 4.5" />
+                            <polyline points="9.5 19.5 12 17 14.5 19.5" />
+                        </svg>
+                    </span>
+                    <span class="logo-winter-dot" aria-hidden="true"></span>
                 </div>
                 <div class="logo-text-wrap">
                     <h1
@@ -528,6 +540,33 @@
                 </a>
             </div>
         </nav>
+
+        <!-- Minimal Champagne-Gold New Year Header Garland (#2) -->
+        <div class="winter-garland" id="winter-garland" aria-hidden="true">
+            <svg class="winter-garland-cord" viewBox="0 0 1200 18" preserveAspectRatio="none">
+                <path d="M0,1 Q100,15 200,1 T400,1 T600,1 T800,1 T1000,1 T1200,1" fill="none" stroke="currentColor" stroke-width="1" />
+            </svg>
+            <div class="winter-garland-bulbs">
+                <span class="wg-bulb wg-gold" style="--bx:4%;--by:7px;--bd:0s;--bt:3.8s"></span>
+                <span class="wg-bulb wg-frost" style="--bx:9.5%;--by:10px;--bd:0.6s;--bt:4.2s"></span>
+                <span class="wg-bulb wg-ivory" style="--bx:15%;--by:5px;--bd:1.2s;--bt:3.6s"></span>
+                <span class="wg-bulb wg-gold" style="--bx:20.5%;--by:9px;--bd:0.3s;--bt:4.4s"></span>
+                <span class="wg-bulb wg-frost" style="--bx:26%;--by:11px;--bd:1.5s;--bt:3.9s"></span>
+                <span class="wg-bulb wg-gold" style="--bx:31.5%;--by:6px;--bd:0.9s;--bt:4.1s"></span>
+                <span class="wg-bulb wg-ivory" style="--bx:37%;--by:9px;--bd:0.2s;--bt:3.7s"></span>
+                <span class="wg-bulb wg-frost" style="--bx:42.5%;--by:11px;--bd:1.4s;--bt:4.5s"></span>
+                <span class="wg-bulb wg-gold" style="--bx:48%;--by:5px;--bd:0.7s;--bt:3.8s"></span>
+                <span class="wg-bulb wg-ivory" style="--bx:53.5%;--by:9px;--bd:1.8s;--bt:4.3s"></span>
+                <span class="wg-bulb wg-frost" style="--bx:59%;--by:11px;--bd:0.4s;--bt:3.6s"></span>
+                <span class="wg-bulb wg-gold" style="--bx:64.5%;--by:6px;--bd:1.1s;--bt:4.2s"></span>
+                <span class="wg-bulb wg-ivory" style="--bx:70%;--by:9px;--bd:0.5s;--bt:4.0s"></span>
+                <span class="wg-bulb wg-frost" style="--bx:75.5%;--by:11px;--bd:1.6s;--bt:3.7s"></span>
+                <span class="wg-bulb wg-gold" style="--bx:81%;--by:5px;--bd:0.8s;--bt:4.4s"></span>
+                <span class="wg-bulb wg-ivory" style="--bx:86.5%;--by:9px;--bd:1.3s;--bt:3.9s"></span>
+                <span class="wg-bulb wg-frost" style="--bx:92%;--by:10px;--bd:0.1s;--bt:4.1s"></span>
+                <span class="wg-bulb wg-gold" style="--bx:97%;--by:6px;--bd:1.0s;--bt:3.8s"></span>
+            </div>
+        </div>
 
     </header>
     <script src="js/neon-preloader.js?v=20261122_01"></script>
@@ -6728,53 +6767,6 @@
                                 <span class="gal-collapsed-num">02</span>
                                 <span class="gal-collapsed-icon">🎉</span>
                                 <span class="gal-collapsed-title" data-i18n="gallery_cat_events">Tədbirlər</span>
-                            </div>
-
-                            <div class="gal-portal-expanded">
-                                <div class="gal-portal-badge-row">
-                                    <span class="gal-portal-badge">
-                                        <span>🎉</span> <span data-i18n="gallery_cat_events">Tədbirlər</span>
-                                    </span>
-                                    <span class="gal-portal-count" id="gal-count-events">23 media</span>
-                                </div>
-                                <h3 class="gal-portal-headline" data-i18n="gal_headline_events">Təntənəli Toplantılar və
-                                    Tarixi
-                                    Günlər</h3>
-                                <p class="gal-portal-summary" data-i18n="gal_summary_events">
-                                    Dövlət bayramları, məzun buraxılışları, anım tədbirləri və beynəlxalq konfranslardan
-                                    yaddaqalan rəsmi kadrlar toplusu.
-                                </p>
-                                <div class="gal-portal-action">
-                                    <button type="button" class="btn btn-primary gal-portal-open-btn">
-                                        <span data-i18n="gallery_view_btn">Bax / Ətraflı Arxiv</span>
-                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                                            stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                                            <path d="M5 12h14M12 5l7 7-7 7" />
-                                        </svg>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Panel 3: Classrooms -->
-                        <div class="gal-portal-item" data-panel="rooms">
-                            <div class="gal-portal-bg" style="background-image: url('gallery_rooms.jpg');"></div>
-                            <div class="gal-portal-ambient"></div>
-                            <div class="gal-portal-vignette"></div>
-                            <div class="gal-portal-accent"></div>
-
-                            <div class="gal-portal-collapsed">
-                                <span class="gal-collapsed-num">03</span>
-                                <span class="gal-collapsed-icon">🏫</span>
-                                <span class="gal-collapsed-title" data-i18n="gallery_cat_rooms">Auditoriyalar</span>
-                            </div>
-
-                            <div class="gal-portal-expanded">
-                                <div class="gal-portal-badge-row">
-                                    <span class="gal-portal-badge">
-                                        <span>🏫</span> <span data-i18n="gallery_cat_rooms">Auditoriyalar</span>
-                                    </span>
-                                    <span class="gal-portal-count" id="gal-count-rooms">1 media</span>
                                 </div>
                                 <button type="button" class="btn btn-primary gal-portal-open-btn">
                                     <span data-i18n="gallery_view_btn">Bax / Ətraflı Arxiv</span>
@@ -8139,7 +8131,7 @@
     <script src="script.js?v=20261205_2005" defer></script>
     <script src="ui-tabs.js?v=20261204_2245" defer></script>
     <script src="js/portal-architecture.js?v=20261114_02" defer></script>
-    <script src="js/winter-snow.js?v=20261205_2005" defer></script>
+    <script src="js/winter-snow.js?v=20261205_2018" defer></script>
 </body>
 
 </html>

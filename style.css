@@ -25734,3 +25734,167 @@ body.dark-mode .major-tuition-badge.tier-navy {
     padding: 1.25rem;
   }
 }
+
+
+/* ═══ WINTER NEW YEAR DELICATE ACCENTS (#2 GARLAND + #4 LOGO FROST) ═══ */
+.logo-winter-wrap .logo-icon {
+  box-shadow: 0 0 0 1px rgba(207, 169, 94, 0.35), 0 4px 14px rgba(148, 192, 236, 0.22);
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
+}
+
+html.dark .logo-winter-wrap .logo-icon,
+html.dark-mode .logo-winter-wrap .logo-icon {
+  box-shadow: 0 0 0 1px rgba(232, 204, 142, 0.4), 0 4px 16px rgba(186, 222, 255, 0.18);
+}
+
+html.winter-decor-off .logo-winter-wrap .logo-icon {
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.logo-winter-sparkle {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 3;
+  color: #b4822c;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(241, 248, 255, 0.85) 65%, transparent 100%);
+  box-shadow: 0 0 10px rgba(212, 168, 83, 0.55), 0 0 4px rgba(148, 192, 236, 0.55);
+  animation: winterStarTwinkle 4.6s ease-in-out infinite;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+html.dark .logo-winter-sparkle,
+html.dark-mode .logo-winter-sparkle {
+  color: #f3d284;
+  background: radial-gradient(circle, rgba(11, 29, 58, 0.92) 0%, rgba(11, 29, 58, 0.6) 70%, transparent 100%);
+  box-shadow: 0 0 12px rgba(243, 210, 132, 0.65), 0 0 6px rgba(186, 222, 255, 0.45);
+}
+
+.logo-winter-dot {
+  position: absolute;
+  bottom: -2px;
+  left: -2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 3;
+  background: radial-gradient(circle, #ffffff 15%, #93c5fd 75%, transparent 100%);
+  box-shadow: 0 0 7px rgba(147, 197, 253, 0.85);
+  animation: winterStarTwinkle 3.8s ease-in-out 1.4s infinite reverse;
+  transition: opacity 0.4s ease;
+}
+
+@keyframes winterStarTwinkle {
+  0%, 100% {
+    opacity: 0.78;
+    transform: scale(0.94) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08) rotate(18deg);
+  }
+}
+
+.winter-garland {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 18px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 40;
+  transition: opacity 0.45s ease;
+}
+
+.winter-garland-cord {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 18px;
+  color: rgba(180, 130, 44, 0.34);
+}
+
+html.dark .winter-garland-cord,
+html.dark-mode .winter-garland-cord {
+  color: rgba(232, 204, 142, 0.42);
+}
+
+.winter-garland-bulbs {
+  position: relative;
+  width: 100%;
+  height: 18px;
+}
+
+.wg-bulb {
+  position: absolute;
+  left: var(--bx);
+  top: var(--by);
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: winterBulbGlow var(--bt, 4s) ease-in-out var(--bd, 0s) infinite;
+}
+
+.wg-bulb.wg-gold {
+  background: #e6be6a;
+  box-shadow: 0 0 7px 1.5px rgba(212, 168, 83, 0.65);
+}
+
+.wg-bulb.wg-ivory {
+  background: #fff8e7;
+  box-shadow: 0 0 7px 1.5px rgba(226, 184, 87, 0.55), 0 0 3px rgba(148, 192, 236, 0.45);
+}
+
+.wg-bulb.wg-frost {
+  background: #dff0ff;
+  box-shadow: 0 0 7px 1.5px rgba(125, 175, 226, 0.65);
+}
+
+@keyframes winterBulbGlow {
+  0%, 100% {
+    opacity: 0.42;
+    transform: translate(-50%, -50%) scale(0.88);
+  }
+  50% {
+    opacity: 0.96;
+    transform: translate(-50%, -50%) scale(1.18);
+  }
+}
+
+@media (max-width: 640px) {
+  .wg-bulb:nth-child(even) {
+    display: none;
+  }
+  .winter-garland {
+    height: 14px;
+  }
+  .wg-bulb {
+    width: 4px;
+    height: 4px;
+  }
+}
+
+html.winter-decor-off .winter-garland,
+html.winter-decor-off .logo-winter-sparkle,
+html.winter-decor-off .logo-winter-dot {
+  opacity: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-winter-sparkle,
+  .logo-winter-dot,
+  .wg-bulb {
+    animation: none !important;
+  }
+}

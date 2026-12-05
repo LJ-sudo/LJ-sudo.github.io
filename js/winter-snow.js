@@ -30,6 +30,7 @@
   }
 
   let isEnabled = getSavedState();
+  document.documentElement.classList.toggle("winter-decor-off", !isEnabled);
   let isDarkTheme = false;
 
   function detectDarkTheme() {
@@ -291,6 +292,7 @@
   function setEnabled(nextState) {
     isEnabled = Boolean(nextState);
     saveState(isEnabled);
+    document.documentElement.classList.toggle("winter-decor-off", !isEnabled);
     canvas.style.opacity = isEnabled ? "1" : "0";
     syncToggleUI();
     if (isEnabled) {
