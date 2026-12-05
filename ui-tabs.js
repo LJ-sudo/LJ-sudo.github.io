@@ -110,14 +110,14 @@
     "intl-certificates": "certificates",
 
     "honor-students": "students",
+    "student-certificates-section": "students",
     "student-projects-section": "students",
     "sports-trophies": "students",
     "trophy-stage": "students",
     "student-competitions-section": "students",
 
     "teacher-certificates": "certificates",
-    certificates: "certificates",
-    "cert-grid": "certificates",
+    "cert-grid": "students",
 
     news: "news",
     gallery: "news",
@@ -355,7 +355,6 @@
         "lectures",
         "international",
         "students",
-        "certificates",
         "news",
         "contact",
         "panel-" + nextTab,

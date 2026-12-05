@@ -304,6 +304,7 @@ const i18n = {
     footer_quick: "Sürətli Keçidlər",
     footer_contact: "Əlaqə",
     footer_useful: "Faydalı Linklər",
+    winter_snow_btn: "Qar",
     dash_greeting: "Tədris Hesabatı",
     dash_group_prefix: "Qrup",
     sem1: "1-ci Semestr",
@@ -1840,6 +1841,7 @@ const i18n = {
     footer_quick: "Quick Links",
     footer_contact: "Contact",
     footer_useful: "Useful Links",
+    winter_snow_btn: "Snow",
     dash_greeting: "Academic Report",
     dash_group_prefix: "Group",
     sem1: "1st Semester",
@@ -3364,6 +3366,7 @@ const i18n = {
     footer_quick: "Быстрые Ссылки",
     footer_contact: "Контакты",
     footer_useful: "Полезные Ссылки",
+    winter_snow_btn: "Снег",
     dash_greeting: "Учебный Отчёт",
     dash_group_prefix: "Группа",
     sem1: "1-й Семестр",
@@ -20370,6 +20373,39 @@ function initSceneTransition() {
 (function initCertificatesModule() {
   const certificatesData = window.__bdrnkCertificates = [
     {
+      "id": 116,
+      "title_az": "Fəxri Fərman — Xalq Cümhuriyyətinin 100 illiyinə həsr olunmuş şeir müsabiqəsi (Qurbanzadə Röya)",
+      "title_en": "Honorary Certificate — Poetry Competition Dedicated to the 100th Anniversary of the Azerbaijan Democratic Republic (Roya Gurbanzada)",
+      "title_ru": "Почетная грамота — Конкурс стихов к 100-летию Азербайджанской Демократической Республики (Роя Гурбанзаде)",
+      "subtitle_az": "Azərbaycan Xalq Cümhuriyyətinin 100 illiyinə həsr olunmuş şeir müsabiqəsində fərqləndiyi üçün təltif olunur",
+      "subtitle_en": "Awarded for outstanding distinction in the poetry competition dedicated to the 100th anniversary of the Azerbaijan Democratic Republic",
+      "subtitle_ru": "Награждена за отличие в конкурсе стихов, посвященном 100-летию Азербайджанской Демократической Республики",
+      "recipient_az": "Qurbanzadə Röya (BDRNK tələbəsi)",
+      "recipient_en": "Roya Gurbanzada (BDRNK student)",
+      "recipient_ru": "Гурбанзаде Роя (студентка БГКСТ)",
+      "place_az": "FƏXRİ FƏRMAN",
+      "place_en": "HONORARY CITATION",
+      "place_ru": "ПОЧЕТНАЯ ГРАМОТА",
+      "placeType": "honor",
+      "sport_az": "Ədəbiyyat · Şeir Müsabiqəsi",
+      "sport_en": "Literature · Poetry Competition",
+      "sport_ru": "Литература · Конкурс стихов",
+      "sportIcon": "📜",
+      "category": "telebe",
+      "year": "2018",
+      "date_az": "22 may 2018",
+      "date_en": "May 22, 2018",
+      "date_ru": "22 мая 2018 г.",
+      "org_az": "Azərbaycan Xalq Cümhuriyyətinin 100 illiyinə həsr olunmuş şeir müsabiqəsi",
+      "org_en": "Poetry Competition Dedicated to the 100th Anniversary of the ADR",
+      "org_ru": "Конкурс стихов к 100-летию АДР",
+      "signer_az": "Q.C. Əliyev (Məktəbin direktoru)",
+      "signer_en": "G.J. Aliyev (School Principal)",
+      "signer_ru": "Г.Дж. Алиев (Директор школы)",
+      "img": "certificates/cert_qurbanzade_roya_2018.jpg",
+      "thumb": "certificates/thumbs/cert_qurbanzade_roya_2018.jpg"
+    },
+    {
       "id": 66,
       "title_az": "«Yazarlar» Jurnalı — «Ziyadar» Ədəbi Mükafatı (Bahar Bəxtiyarqızı)",
       "title_en": "“Yazarlar” Literary Magazine — “Ziyadar” Literary Award (Bahar Bakhtiyargizi)",
@@ -23216,6 +23252,7 @@ function initSceneTransition() {
       if (currentStuCertFilter === "Zairov" || currentStuCertFilter === "Murad") return rec.includes("zairov") || rec.includes("tahirov") || rec.includes("murad");
       if (currentStuCertFilter === "Mustafazadə" || currentStuCertFilter === "Zəhra") return rec.includes("mustafazadə") || rec.includes("zəhra") || rec.includes("zehra");
       if (currentStuCertFilter === "İsmayılova" || currentStuCertFilter === "Nəzrin") return rec.includes("ismayılova") || rec.includes("nəzrin") || rec.includes("nezrin");
+      if (currentStuCertFilter === "Qurbanzadə" || currentStuCertFilter === "Röya") return rec.includes("qurbanzadə") || rec.includes("röya");
       return (rec + " " + title + " " + sub).includes(currentStuCertFilter.toLowerCase());
     });
   }
@@ -23326,9 +23363,9 @@ function initSceneTransition() {
       }
     });
 
-    // Update dynamic certificate category counts on filter buttons (Tab 9: Institutional only)
+    // Update dynamic certificate category counts on filter buttons (Institutional & Student-Team Awards)
     const institutionalCerts = certificatesData.filter((c) => c.category !== "telebe");
-    const catCountBtns = document.querySelectorAll("#panel-certificates .cert-filter-btn[data-cert-cat]");
+    const catCountBtns = document.querySelectorAll("#certificates .cert-filter-btn[data-cert-cat]");
     catCountBtns.forEach((btn) => {
       const cat = btn.getAttribute("data-cert-cat");
       const countSpan = btn.querySelector(".cert-btn-count");
@@ -23339,7 +23376,7 @@ function initSceneTransition() {
     });
 
     // Category filter buttons
-    const catBtns = document.querySelectorAll("#panel-certificates .cert-filter-btn[data-cert-cat]");
+    const catBtns = document.querySelectorAll("#certificates .cert-filter-btn[data-cert-cat]");
     catBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         catBtns.forEach((b) => b.classList.remove("active"));
@@ -27251,6 +27288,56 @@ const teacherCertificatesData = [
     desc_ru: "Официальный международный сертификат, подтверждающий успешное прохождение тренинга профессионального развития «Modern Classroom Practices: Emotional Intelligence in Education» преподавателем истории и гуманитарных дисциплин Саидой Гулиевой, организованного Eurovision Education Ltd (Великобритания), ESL Global Academy и TESL International.",
     imageUrl: "seideser2.jpeg",
     docUrl: "seideser2.jpeg"
+  },
+  {
+    id: "tcert-saida-03",
+    teacher: "Səidə Quliyeva",
+    dept: "FBK-07 Tarix və Humanitar Fənlər",
+    category: "beynelxalq",
+    badge_az: "Beynəlxalq Konfrans Sertifikatı",
+    badge_en: "International Conference Certificate",
+    badge_ru: "Сертификат Международной Конференции",
+    badgeClass: "badge-gold",
+    icon: "🎯",
+    year: "2026",
+    title_az: 'Beynəlxalq Konfrans: "The Art of Leadership and Self-Management" (Liderlik Sənəti və Özünü İdarəetmə)',
+    title_en: 'International Conference: "The Art of Leadership and Self-Management"',
+    title_ru: 'Международная Конференция: «Искусство Лидерства и Самоменеджмента» ("The Art of Leadership and Self-Management")',
+    issuer_az: "Maral Academy & IN Vision Group (Azərbaycan & Beynəlxalq)",
+    issuer_en: "Maral Academy & IN Vision Group (Azerbaijan & International)",
+    issuer_ru: "Maral Academy & IN Vision Group (Азербайджан и Международный)",
+    regNo: "MA-LSM-IC-100",
+    hours: "09 Avqust 2026 · Liderlik və Peşəkar İnkişaf Proqramı",
+    desc_az: "Kollecin Tarix və Humanitar Fənlər müəllimi Səidə Quliyevanın Maral Academy (CEO: Ruhan Maral) və IN Vision Group-un (təsisçi: İbrahim Hüseynov) birgə təşkilatçılığı ilə keçirilmiş 'The Art of Leadership and Self-Management' beynəlxalq konfransında fəal iştirakı, peşəkar inkişafı və liderlik mükəmməlliyinə verdiyi töhfəyə görə təltif olunduğu rəsmi beynəlxalq sertifikat.",
+    desc_en: "Official international certificate awarded to History and Humanities Teacher Saida Guliyeva by Maral Academy (CEO: Ruhan Maral) and IN Vision Group (Founder: Ibrahim Huseynov) for successfully participating in the International Conference 'The Art of Leadership and Self-Management', recognizing her commitment to professional development and leadership excellence.",
+    desc_ru: "Официальный международный сертификат, врученный преподавателю истории и гуманитарных дисциплин Саиде Гулиевой академией Maral Academy (CEO: Рухан Марал) и IN Vision Group (основатель: Ибрагим Гусейнов) за успешное участие в Международной Конференции «Искусство Лидерства и Самоменеджмента» и вклад в развитие лидерских качеств.",
+    imageUrl: "seideser3.jpeg",
+    docUrl: "seideser3.jpeg"
+  },
+  {
+    id: "tcert-saida-04",
+    teacher: "Səidə Quliyeva",
+    dept: "FBK-07 Tarix və Humanitar Fənlər",
+    category: "beynelxalq",
+    badge_az: "Süni İntellekt Təlim Sertifikatı",
+    badge_en: "AI Training Certificate",
+    badge_ru: "Сертификат Тренинга по ИИ",
+    badgeClass: "badge-blue",
+    icon: "🤖",
+    year: "2026",
+    title_az: 'Təlim Sertifikatı: "Müəllimlər üçün Süni İntellekt"',
+    title_en: 'Training Certificate: "Artificial Intelligence for Teachers"',
+    title_ru: 'Сертификат Тренинга: «Искусственный Интеллект для Преподавателей»',
+    issuer_az: "Uniser Training Center & Milli Təhsil və İnkişaf Platforması",
+    issuer_en: "Uniser Training Center & National Education and Development Platform",
+    issuer_ru: "Uniser Training Center и Национальная Платформа Образования и Развития",
+    regNo: "2609-0178",
+    hours: "06 Sentyabr 2026 · Müasir Təhsil Texnologiyaları və Süni İntellekt",
+    desc_az: "Kollecin Tarix və Humanitar Fənlər müəllimi Səidə Quliyevanın Uniser Training Center (direktor: Emin Xankişiyev) və Milli Təhsil və İnkişaf Platformasının təşkilatçılığı, Amerika Akkreditasiya Assosiasiyasının sertifikatlı təlimçisi Pərvanə Babışovanın təqdimatı ilə keçirilən 'Müəllimlər üçün Süni İntellekt' təlimini müvəffəqiyyətlə tamamladığına görə verilmiş rəsmi sertifikat.",
+    desc_en: "Official certificate awarded to History and Humanities Teacher Saida Guliyeva for successfully completing the 'Artificial Intelligence for Teachers' training organized by Uniser Training Center (Director: Emin Khankishiyev) and the National Education and Development Platform, led by American Accreditation Association certified trainer Parvana Babishova.",
+    desc_ru: "Официальный сертификат, выданный преподавателю истории и гуманитарных дисциплин Саиде Гулиевой за успешное завершение тренинга «Искусственный интеллект для преподавателей», организованного Uniser Training Center (директор: Эмин Ханкишиев) и Национальной Платформой Образования и Развития под руководством сертифицированного тренера Американской Ассоциации Аккредитации Парваны Бабышовой.",
+    imageUrl: "seideser4.jpeg",
+    docUrl: "seideser4.jpeg"
   },
   {
     id: "tcert-aytan-01",
