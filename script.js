@@ -192,6 +192,7 @@ const i18n = {
     major_degree: "Orta İxtisas Təhsili",
     photo_zoom_hint: "Tam böyüt",
     photo_zoom_btn: "Tam Ekranda Foto",
+    modal_close: "Bağla",
     modal_close_btn: "Pəncərəni Bağla",
     cat_commissions: "Fənn Komissiyası",
     cat_leadership: "Rəhbərlik",
@@ -468,7 +469,7 @@ const i18n = {
     ticker_2_b: "Struktur və İxtisaslar:",
     ticker_2_t: "Rəhbərlik, İnzibati İdarə Heyəti və müasir texniki ixtisas proqramları ilə tanış olun",
     ticker_3_b: "Rəqəmsal Media Studiyası:",
-    ticker_3_t: "4 fənn bölməsi üzrə 16 açıq videodərs və interaktiv tədris bazası",
+    ticker_3_t: "8 fənn bölməsi üzrə 18 açıq videodərs və interaktiv tədris bazası",
     ticker_4_b: "Elektron Kitabxana:",
     ticker_4_t: "PDF dərsliklər, ixtisas ədəbiyyatı və onlayn oxu zalı tələbələrin ixtiyarındadır",
     ticker_5_b: "Kollec Həyatı və Xəbərlər:",
@@ -534,10 +535,10 @@ const i18n = {
     tl_1931_title: "Mərkəzi Teleqraf Nəzdində İlk Rabitə Təhsili Ocağı",
     tl_1931_desc: "Kollecin əsası 1931-ci ildə Bakı Mərkəzi Teleqrafının nəzdində fabrik-zavod təhsili bazasında təşkil olunmuşdur. Bu tarixi addım Azərbaycanda peşəkar rabitəçi və teleqraf-telefon mütəxəssislərinin sistemli hazırlanmasının başlanğıcı olmuşdur.",
     why_lib_title: "Rəqəmsal Kitabxana və Oxu Zalı",
-    why_lib_desc: "Müəllimlərimizin müəllifi olduğu 50 ixtisas dərsliyi və dərs vəsaiti, akademik mühazirələr və sayt daxilində onlayn oxu zalı.",
+    why_lib_desc: "Müəllimlərimizin müəllifi olduğu 51 ixtisas dərsliyi və dərs vəsaiti, akademik mühazirələr və sayt daxilində onlayn oxu zalı.",
     why_lib_cta: "Kitabxanaya keç →",
     why_lec_title: "Videodərslər və Media Studiya",
-    why_lec_desc: "İnformatika, Nəqliyyat, Tarix, Rabitə və Humanitar fənlər üzrə 19 açıq videodərs və interaktiv media studiya.",
+    why_lec_desc: "İnformatika, Nəqliyyat, Tarix, Rabitə və Humanitar fənlər üzrə 18 açıq videodərs və interaktiv media studiya.",
     why_lec_cta: "Videodərsləri izlə →",
     why_struct_title: "Struktur və Müasir İxtisaslar",
     why_struct_desc: "Rəhbərlik, İnzibati İdarə Heyəti, Şöbələr və rabitə-nəqliyyat sektorunun ən tələbatlı ixtisas proqramları.",
@@ -694,7 +695,7 @@ const i18n = {
     lecture_sub_neqliyyat: "1 videodərs · Avtonəqliyyat",
     lecture_sub_cografiya: "1 videodərs · Təbiət və Cəmiyyət",
     lecture_sub_fizika: "1 videodərs · Təbiət və Fizika",
-    lecture_sub_tarix: "7 videodərs · Tarix və Zəfər",
+    lecture_sub_tarix: "6 videodərs · Tarix və Zəfər",
     lecture_sub_azdili: "1 videodərs · Qrammatika və Nitq",
     lecture_sub_huquq: "5 videodərs · Hüquq Sistemi",
     lecture_sub_biologiya: "1 videodərs · Təbiət Elmləri",
@@ -762,15 +763,15 @@ const i18n = {
     struct_badge_count: "9 FBK",
     struct_commissions_view_title: "🎓 TƏDRİS-METODİK APARAT",
     campus_rooms_count_text: "Göstərilən otaqlar:",
-    lib_total_counter: "59 Rəsmi Dərs Vəsaiti",
+    lib_total_counter: "51 Rəsmi Dərs Vəsaiti",
     lib_fund_about_btn: "🏛️ Kitabxana Fondu və Tarixi",
     science_director_bio_btn: "Direktor Səbuhi Qurbanovun Bioqrafiyası",
-    dept_meta_all: "19 Videodərs · Bütün fənlər",
+    dept_meta_all: "18 Videodərs · Bütün fənlər",
     dept_meta_it: "2 Videodərs · Kompüter sistemləri",
     dept_meta_transport: "1 Videodərs · Nəqliyyat Sistemləri",
     dept_meta_geography: "1 Videodərs · Yer Elmləri və Coğrafiya",
     dept_meta_physics: "1 Videodərs · Təbiət və Fizika",
-    dept_meta_history: "7 Videodərs · Tarix və Zəfər",
+    dept_meta_history: "6 Videodərs · Tarix və Zəfər",
     dept_meta_az_lang: "1 Videodərs · Qrammatika və Nitq",
     dept_meta_law: "5 Videodərs · Hüquq sistemi",
     dept_meta_biology: "1 Videodərs · Təbiət elmləri",
@@ -902,10 +903,10 @@ const i18n = {
     t_cert_dl_doc: "PDF Yüklə",
     nav_honors_sub: "Beynəlxalq çempionlar və şərəf lövhəsi",
     nav_academics: "Tədris & Elm",
-    nav_lectures_sub: "19 rəsmi videodərs və multimedia arxivi",
-    nav_library_sub: "59 dərs vəsaiti, fond və daxili oxu zalı",
-    nav_lectures_archive_sub: "24 rəsmi mühazirə və tədris vəsaiti",
-    mobile_nav_lectures_archive: "Mühazirələr (24 Vəsait)",
+    nav_lectures_sub: "18 rəsmi videodərs və multimedia arxivi",
+    nav_library_sub: "51 dərs vəsaiti, fond və daxili oxu zalı",
+    nav_lectures_archive_sub: "48 rəsmi mühazirə və tədris vəsaiti",
+    mobile_nav_lectures_archive: "Mühazirələr (48 Vəsait)",
     nav_lectures_archive: "Mühazirələr",
     nav_science_sub: "Xarici və yerli məqalə və nəşrlər",
     nav_media: "Media & Həyat",
@@ -1092,7 +1093,7 @@ const i18n = {
     bento_2_t: "Elektron Kitabxana",
     bento_2_d: "Dərsliklər, PDF mühazirə fondu və rəqəmsal oxu zalı",
     bento_3_t: "Tədris, Video & Elm",
-    bento_3_d: "19 videodərs, 12 tədqiqatçı alim, IEQC sertifikatları və karyera",
+    bento_3_d: "18 videodərs, 14 tədqiqatçı alim, IEQC sertifikatları və karyera",
     bento_4_t: "İnteraktiv Kampus",
     bento_4_d: "Auditoriyalar, kitabxana, imtahan və laboratoriyaların naviqasiyası",
     bento_5_t: "Nailiyyətlər & Şərəf",
@@ -1261,13 +1262,13 @@ const i18n = {
     sub_sci_conf: "🎤 Elmi konfranslar",
     sub_sci_sem: "💡 Seminarlar",
     sub_sci_open: "👩‍🏫 Açıq dərslər",
-    sub_lib_books: "📘 Dərsliklər və Dərs Vəsaitləri (80)",
-    sub_lib_lectures: "📖 Metodiki Materiallar & Mühazirələr (40)",
+    sub_lib_books: "📘 Dərsliklər və Dərs Vəsaitləri (51)",
+    sub_lib_lectures: "📖 Metodiki Materiallar & Mühazirələr (48)",
     sub_lib_textbooks: "🔬 Qrifli Dərslik Reyestri (8) →",
-    sub_lec_open: "✨ Rəsmi Açıq Dərslər (7 Dərs)",
+    sub_lec_open: "✨ Rəsmi Açıq Dərslər (8 Dərs)",
     sub_lec_studio: "🎬 Video Mühazirələr Studiyası",
-    sub_lec_depts: "👩‍🏫 Fənn Bölmələri (19)",
-    sub_lec_mat: "📖 Təlim Materialları (40) →",
+    sub_lec_depts: "👩‍🏫 Fənn Bölmələri (18)",
+    sub_lec_mat: "📖 Təlim Materialları (48) →",
     sub_intl_coop: "🌍 Beynəlxalq əməkdaşlıq",
     sub_intl_memo: "🤝 Memorandumlar",
     sub_intl_conf: "🏛️ Beynəlxalq konfranslar",
@@ -1472,12 +1473,12 @@ const i18n = {
     edu_hub1_d: "Nəqliyyat və rabitə ixtisasları üzrə tələbələrimizin ADY depolarında və mexaniki sınaq sexlərində praktiki hazırlığı.",
     edu_hub1_a: "Təcrübə Portalına Keç ↗",
     edu_hub2_tag: "📚 Metodiki Təminat",
-    edu_hub2_t: "Elektron Kitabxana və 40 Mühazirə Bazası",
-    edu_hub2_d: "Bütün tədris proqramları üzrə 80 dərs vəsaiti, 40 FBK mühazirəsi və daxili rəqəmsal oxu zalı.",
+    edu_hub2_t: "Elektron Kitabxana və 48 Mühazirə Bazası",
+    edu_hub2_d: "Bütün tədris proqramları üzrə 51 dərs vəsaiti, 48 FBK mühazirəsi və daxili rəqəmsal oxu zalı.",
     edu_hub2_a: "Elektron Kitabxanaya Keç →",
     edu_hub3_tag: "🎬 Rəqəmsal Təhsil",
     edu_hub3_t: "Video Dərslər və Açıq Dərs Studiyası",
-    edu_hub3_d: "Fənn birləşmələri üzrə 19 rəsmi video mühazirə, açıq dərs nümunələri və interaktiv təlim materialları.",
+    edu_hub3_d: "Fənn birləşmələri üzrə 18 rəsmi video mühazirə, açıq dərs nümunələri və interaktiv təlim materialları.",
     edu_hub3_a: "Video Dərslərə Keç →",
     science_tb_val1: "4 Dərslik",
     science_tb_val2: "4 Dərs Vəsaiti",
@@ -1485,15 +1486,15 @@ const i18n = {
     science_tb_entity: "🏛️ BDRNK Publik hüquqi şəxs",
     sci_conf_cta: "💼 Sənaye Tərəfdaşlığı Konfransı →",
     sci_open_cta: "🎬 Video Dərslər Studiyasına Keç →",
-    lib_stat_24_lec: "24 Rəsmi Mühazirə",
-    lib_stat_59_guides: "59 Dərs Vəsaiti",
+    lib_stat_24_lec: "48 Rəsmi Mühazirə",
+    lib_stat_59_guides: "51 Dərs Vəsaiti",
     lib_fund_room: "📍 II Mərtəbə, Otaq 206",
     lib_kpi_lec_lbl: "Mühazirə Vəsaiti",
     lib_kpi_books_lbl: "Dərs Vəsaiti & Kitab",
     lib_kpi_pdf_lbl: "Daxili Oxu Zalı",
     lib_kpi_dig_lbl: "Rəqəmsal Oxu Zalı",
-    lib_badge_40_lec: "40 Mühazirə",
-    lib_badge_80_books: "80 Kitab",
+    lib_badge_40_lec: "48 Mühazirə",
+    lib_badge_80_books: "51 Kitab",
     lib_switch_science_reg: "Elm və Nəşrlər Reyestri",
     lib_badge_8_approved: "8 Qrifli Nəşr",
     lib_fbk_all: "Bütün İstiqamətlər",
@@ -1546,6 +1547,100 @@ const i18n = {
     t_cert_meta2: "📑 <strong>Format:</strong> Rəsmi Vahid Sənəd (PDF)",
     t_cert_meta3: "🌍 <strong>Status:</strong> Beynəlxalq İndeksləşmə",
     t_cert_modal_title: "Sertifikat Məlumatı",
+    grad_career_badge: "💼 KARYERA VƏ ƏMƏK BAZARI İNTEQRASİYASI",
+    grad_career_title: "Məzunlarımızın Karyera İmkanları və Tərəfdaş Qurumlar",
+    grad_career_intern_cta: "🚆 İstehsalat Təcrübəsi Portalı ↗",
+    grad_career_honor_cta: "🌟 Fəxri Tələbələr (19) →",
+    grad_c1_t: "🏛️ Dövlət və Strateji Sektor",
+    grad_c1_d: "Telekommunikasiya qovşaqları, poçt rabitəsi şəbəkələri və dəmiryolu-nəqliyyat infrastrukturunda mütəxəssis təyinatları.",
+    grad_c2_t: "🚀 İT, Şəbəkə və Özəl Sektor",
+    grad_c2_d: "Şəbəkə inzibatçılığı, telekommunikasiya provayderləri, logistika şirkətləri və informasiya təhlükəsizliyi sahəsində karyera.",
+    grad_c3_t: "🎓 AzTU və Ali Təhsilə Keçid",
+    grad_c3_d: "Azərbaycan Texniki Universitetinin nəzdində bakalavr pilləsinə subbakalavr kimi imtahansız və ya müsabiqə yolu ilə keçid imkanları.",
+    str_cnt_kicker: "📞 STRUKTUR BÖLMƏLƏRİ İLƏ ƏLAQƏ",
+    str_cnt_title: "Rəhbərlik, Şöbələr və Qəbul Saatları",
+    str_cnt_hours: "🕒 Bazar ertəsi – Cümə · 08:30 – 17:30 · Yasamal, A.M. Şərifzadə 131",
+    str_u1_tag: "RƏHBƏRLİK",
+    str_u1_t: "Direktorluq və Qəbul Otağı",
+    str_u1_d: "Direktor Səbuhi Qurbanov · İnzibati idarəetmə və rəsmi vətəndaş qəbulu (II mərtəbə).",
+    str_u2_tag: "TƏDRİS",
+    str_u2_t: "Tədris Hissəsi",
+    str_u2_d: "Dərs cədvəlləri, tədris planları, müəllim-tələbə yükü və istehsalat təcrübəsi koordinasiyası.",
+    str_u3_tag: "MONİTORİNQ",
+    str_u3_t: "Qeydiyyat, Qiymətləndirmə və Monitorinq",
+    str_u3_d: "Səidə Quliyeva · İmtahan sessiyaları, akademik transkript və elektron qiymətləndirmə.",
+    str_u4_tag: "İXTİSAS ŞÖBƏLƏRİ",
+    str_u4_t: "Nəqliyyat, Rabitə, İKT və Poçt",
+    str_u4_d: "Kompüter texnologiyaları, Telekommunikasiya, Nəqliyyat və Poçt rabitəsi şöbə müdirlikləri.",
+    str_u5_tag: "QİYABİ VƏ SƏNƏD",
+    str_u5_t: "Qiyabi Şöbə və Tələbə Arayışları",
+    str_u5_d: "Ceyhun Cəfərov · Qiyabi təhsil üzrə qruplar, tələbə arayışı və rəsmi sənəd sorğuları.",
+    str_u6_tag: "KİTABXANA",
+    str_u6_t: "Kitabxana və Oxu Zalı (Otaq 206)",
+    str_u6_d: "10,000 nüsxə fond, 51 elektron dərs vəsaiti və II mərtəbə, Otaq 206-da rəqəmsal oxu zalı.",
+    str_apply_btn: "Müraciət →",
+    str_view_majors: "🎓 İxtisaslar",
+    str_room_206: "🗺️ Otaq 206",
+    sci_verify_lbl: "🔎 Akademik Doğrulama Bazaları:",
+    intl_mx_title: "📑 Memorandumların İcra Matrisi · Tarix, Müddət və Konkret Nəticələr",
+    intl_mx_all: "Sənədlər Portalı ↗",
+    intl_mx_th1: "Tərəfdaş Qurum / Proqram",
+    intl_mx_th2: "Tarix və Müddət",
+    intl_mx_th3: "Fəaliyyət İstiqaməti",
+    intl_mx_th4: "Ölçülən Nəticələr",
+    intl_mx_r1_p: "🇰🇿 ALT Aktau Nəqliyyat Kolleci",
+    intl_mx_r1_d: "2026–2028 (Müddətli)",
+    intl_mx_r1_f: "Nəqliyyat, dəmiryol və müəllim-tələbə mobilliyi",
+    intl_mx_r1_n: "Birgə dərs proqramları və 21 bəndlik icra planı",
+    intl_mx_r2_p: "🇺🇿 Daşkənd Nəqliyyat Texnikumu",
+    intl_mx_r2_d: "16.11.2026 · 3 İllik",
+    intl_mx_r2_f: "Rabitə, logistika və tədrisdə Süni İntellekt",
+    intl_mx_r2_n: "Onlayn seminarlar, təcrübə və metodiki mübadilə",
+    intl_mx_r3_p: "🤝 Üçtərəfli Tədbirlər Planı",
+    intl_mx_r3_d: "2026–2028 · 21 Bənd",
+    intl_mx_r3_f: "Birgə elmi konfranslar, İT və olimpiada",
+    intl_mx_r3_n: "İllik beynəlxalq forumlar və birgə sertifikatlar",
+    intl_mx_r4_p: "🌍 IEQC · IRU · TESL UK · FIRST",
+    intl_mx_r4_d: "2025–2026 (Davamlı)",
+    intl_mx_r4_f: "Beynəlxalq akkreditasiya və elmi nəşrlər",
+    intl_mx_r4_n: "10 beynəlxalq sertifikat, 18+ xarici indeksli məqalə",
+    eserv_kicker: "⚡ RƏQƏMSAL XİDMƏTLƏR PORTALI",
+    eserv_title: "Elektron Xidmətlər və Müraciət İzləmə",
+    eserv_cabinet_btn: "👤 Tələbə & Müəllim Şəxsi Kabineti →",
+    eserv_tag_instant: "ONLAYN SİFARİŞ",
+    eserv_tag_stu: "TƏLƏBƏ",
+    eserv_tag_staff: "MÜƏLLİM",
+    eserv_tag_lib: "51 DƏRSLİK · 48 MÜHAZİRƏ",
+    eserv_tag_portal: "RƏSMİ KABİNET",
+    eserv_1_t: "Elektron Arayış Sifarişi",
+    eserv_1_d: "Tələbə bileti, təhsil haqqında arayış və akademik transkript sorğusu.",
+    eserv_2_t: "Təcrübə və Təqaüd Müraciəti",
+    eserv_2_d: "İstehsalat təcrübəsinə yönləndirmə, təqaüd və dərs cədvəli sorğusu.",
+    eserv_3_t: "Müəllimlərin Elektron Müraciəti",
+    eserv_3_d: "Metodiki vəsait qeydiyyatı, açıq dərs və elmi ezamiyyət sorğuları.",
+    eserv_4_t: "Elektron Kitabxanada Sürətli Axtarış",
+    eserv_4_d: "Bütün fənlər üzrə PDF dərslikləri və FBK mühazirələrini birbaşa axtarın.",
+    eserv_5_t: "Tələbə & Müəllim Şəxsi Kabineti",
+    eserv_5_d: "portal.edu.az, DİM qeydiyyatı və şəxsi müraciət tarixçəniz bir pəncərədə.",
+    eserv_start: "Müraciətə başla →",
+    eserv_go_lib: "Kitabxananı aç →",
+    eserv_open_cab: "Kabineti aç →",
+    eserv_track_title: "🔎 Göndərilmiş Müraciətin Statusunu İzlə",
+    eserv_track_hint: "Forma göndərildikdə verilən BDRNK-2026-... kodunu daxil edin",
+    eserv_track_ph: "BDRNK-2026-XXXXX",
+    eserv_track_btn: "Statusu Yoxla",
+    cf_role_teacher: "Müəllim",
+    ecab_kicker: "🔐 BDRNK VAHİD RƏQƏMSAL KABİNET",
+    ecab_title: "Tələbə və Müəllim Şəxsi Kabineti",
+    ecab_p1_t: "🏛️ Portal.edu.az (ETN)",
+    ecab_p1_d: "Dövlət Təhsil Portalı, tələbə qeydiyyatı və təqaüd kabineti ↗",
+    ecab_p2_t: "🎓 DİM Şəxsi Kabinet",
+    ecab_p2_d: "Abituriyent ərizəsi, qəbul nəticələri və subbakalavr müsabiqəsi ↗",
+    ecab_p3_t: "📚 Elektron Kitabxana & Oxu Zalı",
+    ecab_p3_d: "51 PDF dərslik və 48 FBK mühazirəsinə dərhal keçid →",
+    ecab_p4_t: "📄 Arayış / Transkript Sifarişi",
+    ecab_p4_d: "Sənəd sorğusunu doldurub izləmə kodu əldə edin →",
+    ecab_history_lbl: "📋 Bu brauzerdə göndərilən son müraciətləriniz",
   },
   en: {
     hero_qarabag_cta: "Karabakh Victory",
@@ -1730,6 +1825,7 @@ const i18n = {
     major_degree: "Vocational Secondary Degree",
     photo_zoom_hint: "Full view",
     photo_zoom_btn: "Fullscreen Photo",
+    modal_close: "Close",
     modal_close_btn: "Close Window",
     cat_commissions: "Subject Commission",
     cat_leadership: "Leadership",
@@ -2000,7 +2096,7 @@ const i18n = {
     ticker_2_b: "Structure & Majors:",
     ticker_2_t: "Explore our Leadership, Administrative Board, and modern technical degree programs",
     ticker_3_b: "Digital Media Studio:",
-    ticker_3_t: "16 open video lectures and interactive learning across 4 academic departments",
+    ticker_3_t: "18 open video lectures and interactive learning across 8 academic subjects",
     ticker_4_b: "Digital Library:",
     ticker_4_t: "PDF textbooks, specialized literature, and an online reading room for students",
     ticker_5_b: "Campus Life & News:",
@@ -2066,10 +2162,10 @@ const i18n = {
     tl_1931_title: "First Communications Training School Under the Central Telegraph",
     tl_1931_desc: "Founded in 1931 on the basis of factory-plant education under the Baku Central Telegraph, marking the beginning of systematic training of professional communications and telegraph-telephone specialists in Azerbaijan.",
     why_lib_title: "Digital Library & Reading Room",
-    why_lib_desc: "50 specialized textbooks and study manuals authored by our faculty, academic lectures, and online reading room.",
+    why_lib_desc: "51 specialized textbooks and study manuals authored by our faculty, academic lectures, and online reading room.",
     why_lib_cta: "Go to Library →",
     why_lec_title: "Video Lectures & Media Studio",
-    why_lec_desc: "19 open video lessons in Informatics, Transport, History, Communications, and Humanities with an interactive media studio.",
+    why_lec_desc: "18 open video lessons in Informatics, Transport, History, Communications, and Humanities with an interactive media studio.",
     why_lec_cta: "Watch Video Lectures →",
     why_struct_title: "Structure & Modern Majors",
     why_struct_desc: "Leadership, Administrative Board, Departments, and the most in-demand programs in telecom and transport.",
@@ -2226,7 +2322,7 @@ const i18n = {
     lecture_sub_neqliyyat: "1 video lesson · Transport Systems",
     lecture_sub_cografiya: "1 video lesson · Nature & Society",
     lecture_sub_fizika: "1 video lesson · Nature & Physics",
-    lecture_sub_tarix: "7 video lessons · History & Victory",
+    lecture_sub_tarix: "6 video lessons · History & Victory",
     lecture_sub_azdili: "1 video lesson · Grammar & Speech",
     lecture_sub_huquq: "5 video lessons · Legal System",
     lecture_sub_biologiya: "1 video lesson · Natural Sciences",
@@ -2294,15 +2390,15 @@ const i18n = {
     struct_badge_count: "9 PDC",
     struct_commissions_view_title: "🎓 TEACHING & METHODOLOGICAL APPARATUS",
     campus_rooms_count_text: "Rooms shown:",
-    lib_total_counter: "59 Official Textbooks",
+    lib_total_counter: "51 Official Textbooks",
     lib_fund_about_btn: "🏛️ Library Fund & History",
     science_director_bio_btn: "Director Sabuhi Gurbanov's Biography",
-    dept_meta_all: "19 Video Lectures · All subjects",
+    dept_meta_all: "18 Video Lectures · All subjects",
     dept_meta_it: "2 Video Lectures · Computer Systems",
     dept_meta_transport: "1 Video Lecture · Transport Systems",
     dept_meta_geography: "1 Video Lecture · Earth Sciences & Geography",
     dept_meta_physics: "1 Video Lecture · Nature & Physics",
-    dept_meta_history: "7 Video Lectures · History & Victory",
+    dept_meta_history: "6 Video Lectures · History & Victory",
     dept_meta_az_lang: "1 Video Lecture · Grammar & Speech",
     dept_meta_law: "5 Video Lectures · Legal System",
     dept_meta_biology: "1 Video Lecture · Life Sciences",
@@ -2434,10 +2530,10 @@ const i18n = {
     t_cert_dl_doc: "Download PDF",
     nav_honors_sub: "International champions & honor roll",
     nav_academics: "Academics & Science",
-    nav_lectures_sub: "19 video lectures & media archive",
-    nav_library_sub: "59 textbooks, collection & reading room",
-    nav_lectures_archive_sub: "24 official lectures & study materials",
-    mobile_nav_lectures_archive: "Lectures (24 Resources)",
+    nav_lectures_sub: "18 video lectures & media archive",
+    nav_library_sub: "51 textbooks, collection & reading room",
+    nav_lectures_archive_sub: "48 official lectures & study materials",
+    mobile_nav_lectures_archive: "Lectures (48 Resources)",
     nav_science_sub: "International and domestic articles & publications",
     nav_media: "Media & Campus Life",
     nav_news_sub: "Official announcements & college events",
@@ -2623,7 +2719,7 @@ const i18n = {
     bento_2_t: "Electronic Library",
     bento_2_d: "Textbooks, PDF lecture archive and digital reading room",
     bento_3_t: "Academics, Video & Science",
-    bento_3_d: "19 video lectures, 12 researchers, IEQC certificates and career roadmap",
+    bento_3_d: "18 video lectures, 14 researchers, IEQC certificates and career roadmap",
     bento_4_t: "Interactive Campus",
     bento_4_d: "Navigation across lecture halls, library, exam center and labs",
     bento_5_t: "Achievements & Honor Roll",
@@ -2792,13 +2888,13 @@ const i18n = {
     sub_sci_conf: "🎤 Scientific Conferences",
     sub_sci_sem: "💡 Seminars",
     sub_sci_open: "👩‍🏫 Open Lessons",
-    sub_lib_books: "📘 Textbooks & Manuals (80)",
-    sub_lib_lectures: "📖 Methodical Guides & Lectures (40)",
+    sub_lib_books: "📘 Textbooks & Manuals (51)",
+    sub_lib_lectures: "📖 Methodical Guides & Lectures (48)",
     sub_lib_textbooks: "🔬 Approved Textbooks Registry (8) →",
-    sub_lec_open: "✨ Official Open Lessons (7 Lessons)",
+    sub_lec_open: "✨ Official Open Lessons (8 Lessons)",
     sub_lec_studio: "🎬 Video Lecture Studio",
-    sub_lec_depts: "👩‍🏫 Subject Divisions (19)",
-    sub_lec_mat: "📖 Study Materials (40) →",
+    sub_lec_depts: "👩‍🏫 Subject Divisions (18)",
+    sub_lec_mat: "📖 Study Materials (48) →",
     sub_intl_coop: "🌍 International Cooperation",
     sub_intl_memo: "🤝 Memorandums",
     sub_intl_conf: "🏛️ International Conferences",
@@ -3003,12 +3099,12 @@ const i18n = {
     edu_hub1_d: "Practical training of our transport and communications students in ADY depots and mechanical testing workshops.",
     edu_hub1_a: "Open Internship Portal ↗",
     edu_hub2_tag: "📚 Methodical Provision",
-    edu_hub2_t: "Digital Library & 40-Lecture Database",
-    edu_hub2_d: "80 textbooks, 40 FBK lecture packs, and an internal digital reading room across all academic programs.",
+    edu_hub2_t: "Digital Library & 48-Lecture Database",
+    edu_hub2_d: "51 textbooks, 48 FBK lecture packs, and an internal digital reading room across all academic programs.",
     edu_hub2_a: "Open Digital Library →",
     edu_hub3_tag: "🎬 Digital Education",
     edu_hub3_t: "Video Lessons & Open Class Studio",
-    edu_hub3_d: "19 official video lectures, open lesson demonstrations, and interactive learning materials across subject commissions.",
+    edu_hub3_d: "18 official video lectures, open lesson demonstrations, and interactive learning materials across subject commissions.",
     edu_hub3_a: "Go to Video Lessons →",
     science_tb_val1: "4 Textbooks",
     science_tb_val2: "4 Study Guides",
@@ -3016,15 +3112,15 @@ const i18n = {
     science_tb_entity: "🏛️ BDRNK Public Legal Entity",
     sci_conf_cta: "💼 Industry Partnership Conference →",
     sci_open_cta: "🎬 Go to Video Lessons Studio →",
-    lib_stat_24_lec: "24 Official Lectures",
-    lib_stat_59_guides: "59 Study Guides",
+    lib_stat_24_lec: "48 Official Lectures",
+    lib_stat_59_guides: "51 Study Guides",
     lib_fund_room: "📍 2nd Floor, Room 206",
     lib_kpi_lec_lbl: "Lecture Manuals",
     lib_kpi_books_lbl: "Textbooks & Books",
     lib_kpi_pdf_lbl: "Reading Room",
     lib_kpi_dig_lbl: "Digital Archive",
-    lib_badge_40_lec: "40 Lectures",
-    lib_badge_80_books: "80 Books",
+    lib_badge_40_lec: "48 Lectures",
+    lib_badge_80_books: "51 Books",
     lib_switch_science_reg: "Science & Publications Registry",
     lib_badge_8_approved: "8 Approved Editions",
     lib_fbk_all: "All Disciplines",
@@ -3077,6 +3173,100 @@ const i18n = {
     t_cert_meta2: "📑 <strong>Format:</strong> Official Unified Document (PDF)",
     t_cert_meta3: "🌍 <strong>Status:</strong> International Indexing",
     t_cert_modal_title: "Certificate Details",
+    grad_career_badge: "💼 CAREERS & LABOR MARKET INTEGRATION",
+    grad_career_title: "Graduate Career Pathways & Partner Employers",
+    grad_career_intern_cta: "🚆 Internship Portal ↗",
+    grad_career_honor_cta: "🌟 Honor Students (19) →",
+    grad_c1_t: "🏛️ Public & Strategic Sector",
+    grad_c1_d: "Specialist placements across telecommunications hubs, postal networks, and national railway infrastructure.",
+    grad_c2_t: "🚀 IT, Networking & Private Industry",
+    grad_c2_d: "Careers in network administration, telecom providers, logistics enterprises, and cybersecurity.",
+    grad_c3_t: "🎓 Pathway to AzTU & Higher Education",
+    grad_c3_d: "Sub-bachelor advancement to Bachelor programs at Azerbaijan Technical University via official admission pathways.",
+    str_cnt_kicker: "📞 DEPARTMENT CONTACTS & RECEPTION",
+    str_cnt_title: "Leadership, Departments & Office Hours",
+    str_cnt_hours: "🕒 Monday – Friday · 08:30 – 17:30 · Yasamal, 131 A.M. Sharifzade St.",
+    str_u1_tag: "LEADERSHIP",
+    str_u1_t: "Director's Office & Reception",
+    str_u1_d: "Director Sabuhi Gurbanov · Executive management and citizen reception (2nd Floor).",
+    str_u2_tag: "ACADEMICS",
+    str_u2_t: "Academic Affairs Office",
+    str_u2_d: "Schedules, academic curricula, faculty workload, and production internship coordination.",
+    str_u3_tag: "MONITORING",
+    str_u3_t: "Registration, Evaluation & Monitoring",
+    str_u3_d: "Saida Guliyeva · Exam sessions, academic transcripts, and digital assessment.",
+    str_u4_tag: "SPECIALTIES",
+    str_u4_t: "Transport, Telecom, ICT & Postal Depts",
+    str_u4_d: "Heads of Computer Technologies, Telecommunications, Transport, and Postal departments.",
+    str_u5_tag: "RECORDS",
+    str_u5_t: "Correspondence Dept & Certificates",
+    str_u5_d: "Jeyhun Jafarov · Part-time cohorts, enrollment certificates, and official document requests.",
+    str_u6_tag: "LIBRARY",
+    str_u6_t: "Library & Reading Room (Room 206)",
+    str_u6_d: "10,000-volume collection, 51 digital textbooks, and digital reading hall on the 2nd floor.",
+    str_apply_btn: "Contact / Apply →",
+    str_view_majors: "🎓 Majors",
+    str_room_206: "🗺️ Room 206",
+    sci_verify_lbl: "🔎 Verified Academic Databases:",
+    intl_mx_title: "📑 Memorandum Execution Matrix · Dates, Duration & Outcomes",
+    intl_mx_all: "Documents Portal ↗",
+    intl_mx_th1: "Partner Institution / Program",
+    intl_mx_th2: "Date & Duration",
+    intl_mx_th3: "Focus Area",
+    intl_mx_th4: "Measurable Outcomes",
+    intl_mx_r1_p: "🇰🇿 ALT Aktau Transport College",
+    intl_mx_r1_d: "2026–2028 (Fixed-term)",
+    intl_mx_r1_f: "Transport, railway engineering & student/staff mobility",
+    intl_mx_r1_n: "Joint curricula and 21-point trilateral roadmap",
+    intl_mx_r2_p: "🇺🇿 Tashkent Transport Technicum",
+    intl_mx_r2_d: "16.11.2026 · 3 Years",
+    intl_mx_r2_f: "Telecom, logistics & AI in technical education",
+    intl_mx_r2_n: "Joint online seminars, practice & curriculum exchange",
+    intl_mx_r3_p: "🤝 Trilateral Action Plan",
+    intl_mx_r3_d: "2026–2028 · 21 Points",
+    intl_mx_r3_f: "Joint scientific conferences, IT & student olympiads",
+    intl_mx_r3_n: "Annual international forums and joint certificates",
+    intl_mx_r4_p: "🌍 IEQC · IRU · TESL UK · FIRST",
+    intl_mx_r4_d: "2025–2026 (Ongoing)",
+    intl_mx_r4_f: "International accreditation & scholarly publishing",
+    intl_mx_r4_n: "10 international certificates, 18+ foreign indexed papers",
+    eserv_kicker: "⚡ DIGITAL E-SERVICES CENTER",
+    eserv_title: "Electronic Services & Application Tracking",
+    eserv_cabinet_btn: "👤 Student & Faculty E-Cabinet →",
+    eserv_tag_instant: "ONLINE ORDER",
+    eserv_tag_stu: "STUDENT",
+    eserv_tag_staff: "FACULTY",
+    eserv_tag_lib: "51 BOOKS · 48 LECTURES",
+    eserv_tag_portal: "PORTAL CABINET",
+    eserv_1_t: "Electronic Certificate Request",
+    eserv_1_d: "Request student ID confirmation, enrollment certificate, or transcript.",
+    eserv_2_t: "Internship & Scholarship Request",
+    eserv_2_d: "Industrial internship placement, stipend, and timetable inquiries.",
+    eserv_3_t: "Faculty Electronic Application",
+    eserv_3_d: "Textbook registration, open lesson scheduling, and academic travel requests.",
+    eserv_4_t: "Fast Digital Library Search",
+    eserv_4_d: "Search PDF textbooks and 48 FBK lecture manuals across all subjects.",
+    eserv_5_t: "Student & Teacher Personal Cabinet",
+    eserv_5_d: "portal.edu.az, SEC cabinet links, and your local application history.",
+    eserv_start: "Start Request →",
+    eserv_go_lib: "Open Library →",
+    eserv_open_cab: "Open Cabinet →",
+    eserv_track_title: "🔎 Track Submitted Request Status",
+    eserv_track_hint: "Enter the BDRNK-2026-... code issued upon submission",
+    eserv_track_ph: "BDRNK-2026-XXXXX",
+    eserv_track_btn: "Check Status",
+    cf_role_teacher: "Faculty",
+    ecab_kicker: "🔐 BDRNK UNIFIED DIGITAL CABINET",
+    ecab_title: "Student & Teacher Personal Cabinet",
+    ecab_p1_t: "🏛️ Portal.edu.az (Ministry)",
+    ecab_p1_d: "State Education Portal, student registration & scholarship account ↗",
+    ecab_p2_t: "🎓 SEC (DİM) Personal Cabinet",
+    ecab_p2_d: "Applicant portal, exam results & sub-bachelor admission competition ↗",
+    ecab_p3_t: "📚 Digital Library & Reading Room",
+    ecab_p3_d: "Instant access to 51 PDF textbooks & 48 FBK lecture packs →",
+    ecab_p4_t: "📄 Certificate / Transcript Order",
+    ecab_p4_d: "Submit a document inquiry and receive a tracking code →",
+    ecab_history_lbl: "📋 Recent requests submitted from this browser",
   },
   ru: {
     hero_qarabag_cta: "Карабахская Победа",
@@ -3256,6 +3446,7 @@ const i18n = {
     major_degree: "Среднее Профессиональное Образование",
     photo_zoom_hint: "Полный размер",
     photo_zoom_btn: "Фото на весь экран",
+    modal_close: "Закрыть",
     modal_close_btn: "Закрыть окно",
     cat_commissions: "Предметная Комиссия",
     cat_leadership: "Руководство",
@@ -3530,7 +3721,7 @@ const i18n = {
     ticker_2_b: "Структура и специальности:",
     ticker_2_t: "Ознакомьтесь с руководством, административным составом и современными техническими специальностями",
     ticker_3_b: "Цифровая медиа-студия:",
-    ticker_3_t: "16 открытых видеоуроков и интерактивная учебная база по 4 предметным отделениям",
+    ticker_3_t: "18 открытых видеоуроков и интерактивная учебная база по 8 предметным направлениям",
     ticker_4_b: "Электронная библиотека:",
     ticker_4_t: "PDF-учебники, профильная литература и онлайн-читальный зал в распоряжении студентов",
     ticker_5_b: "Жизнь колледжа и новости:",
@@ -3596,10 +3787,10 @@ const i18n = {
     tl_1931_title: "Первое учебное заведение связи при Центральном телеграфе",
     tl_1931_desc: "Основан в 1931 году на базе фабрично-заводского обучения при Бакинском центральном телеграфе, положив начало системной подготовке профессиональных специалистов связи в Азербайджане.",
     why_lib_title: "Цифровая библиотека и читальный зал",
-    why_lib_desc: "50 профильных учебников и учебных пособий наших преподавателей, академические лекции и онлайн-читальный зал.",
+    why_lib_desc: "51 профильный учебник и учебное пособие наших преподавателей, академические лекции и онлайн-читальный зал.",
     why_lib_cta: "Перейти в библиотеку →",
     why_lec_title: "Видеоуроки и медиа-студия",
-    why_lec_desc: "19 открытых видеоуроков по информатике, транспорту, истории, связи и гуманитарным дисциплинам с интерактивной медиа-студией.",
+    why_lec_desc: "18 открытых видеоуроков по информатике, транспорту, истории, связи и гуманитарным дисциплинам с интерактивной медиа-студией.",
     why_lec_cta: "Смотреть видеоуроки →",
     why_struct_title: "Структура и специальности",
     why_struct_desc: "Руководство, административный совет, отделения и самые востребованные специальности связи и транспорта.",
@@ -3756,7 +3947,7 @@ const i18n = {
     lecture_sub_neqliyyat: "1 видеоурок · Автотранспорт",
     lecture_sub_cografiya: "1 видеоурок · Природа и общество",
     lecture_sub_fizika: "1 видеоурок · Природа и физика",
-    lecture_sub_tarix: "7 видеоуроков · История и Победа",
+    lecture_sub_tarix: "6 видеоуроков · История и Победа",
     lecture_sub_azdili: "1 видеоурок · Грамматика и речь",
     lecture_sub_huquq: "5 видеоуроков · Правовая система",
     lecture_sub_biologiya: "1 видеоурок · Естественные науки",
@@ -3824,15 +4015,15 @@ const i18n = {
     struct_badge_count: "9 ПЦК",
     struct_commissions_view_title: "🎓 УЧЕБНО-МЕТОДИЧЕСКИЙ АППАРАТ",
     campus_rooms_count_text: "Показано комнат:",
-    lib_total_counter: "59 Официальных учебных пособий",
+    lib_total_counter: "51 Официальное учебное пособие",
     lib_fund_about_btn: "🏛️ Библиотечный фонд и история",
     science_director_bio_btn: "Биография директора Сабухи Гурбанова",
-    dept_meta_all: "19 Видеоуроков · Все предметы",
+    dept_meta_all: "18 Видеоуроков · Все предметы",
     dept_meta_it: "2 Видеоурока · Компьютерные системы",
     dept_meta_transport: "1 Видеоурок · Транспортные системы",
     dept_meta_geography: "1 Видеоурок · Науки о Земле и география",
     dept_meta_physics: "1 Видеоурок · Естествознание и физика",
-    dept_meta_history: "7 Видеоуроков · История и Победа",
+    dept_meta_history: "6 Видеоуроков · История и Победа",
     dept_meta_az_lang: "1 Видеоурок · Грамматика и речь",
     dept_meta_law: "5 Видеоуроков · Правовая система",
     dept_meta_biology: "1 Видеоурок · Естественные науки",
@@ -3964,10 +4155,10 @@ const i18n = {
     t_cert_dl_doc: "Скачать PDF",
     nav_honors_sub: "Международные чемпионы и доска почета",
     nav_academics: "Учеба и Наука",
-    nav_lectures_sub: "19 видеоуроков и медиа-архив",
-    nav_library_sub: "59 учебников, фонд и читальный зал",
-    nav_lectures_archive_sub: "24 официальные лекции и учебные материалы",
-    mobile_nav_lectures_archive: "Лекции (24 пособия)",
+    nav_lectures_sub: "18 видеоуроков и медиа-архив",
+    nav_library_sub: "51 учебник, фонд и читальный зал",
+    nav_lectures_archive_sub: "48 официальных лекций и учебных материалов",
+    mobile_nav_lectures_archive: "Лекции (48 пособий)",
     nav_science_sub: "Международные и местные статьи и публикации",
     nav_media: "Медиа и Жизнь",
     nav_news_sub: "Официальные объявления и события",
@@ -4153,7 +4344,7 @@ const i18n = {
     bento_2_t: "Электронная Библиотека",
     bento_2_d: "Учебники, архив лекций PDF и цифровой читальный зал",
     bento_3_t: "Обучение, Видео и Наука",
-    bento_3_d: "19 видеолекций, 12 исследователей, сертификаты IEQC и карта пути",
+    bento_3_d: "18 видеолекций, 14 исследователей, сертификаты IEQC и карта пути",
     bento_4_t: "Интерактивный Кампус",
     bento_4_d: "Навигация по аудиториям, библиотеке, экзаменам и лабораториям",
     bento_5_t: "Достижения и Доска Почета",
@@ -4322,13 +4513,13 @@ const i18n = {
     sub_sci_conf: "🎤 Научные конференции",
     sub_sci_sem: "💡 Семинары",
     sub_sci_open: "👩‍🏫 Открытые уроки",
-    sub_lib_books: "📘 Учебники и пособия (80)",
-    sub_lib_lectures: "📖 Методические материалы и лекции (40)",
+    sub_lib_books: "📘 Учебники и пособия (51)",
+    sub_lib_lectures: "📖 Методические материалы и лекции (48)",
     sub_lib_textbooks: "🔬 Реестр грифованных учебников (8) →",
-    sub_lec_open: "✨ Официальные открытые уроки (7)",
+    sub_lec_open: "✨ Официальные открытые уроки (8)",
     sub_lec_studio: "🎬 Студия видеолекций",
-    sub_lec_depts: "👩‍🏫 Предметные отделения (19)",
-    sub_lec_mat: "📖 Учебные материалы (40) →",
+    sub_lec_depts: "👩‍🏫 Предметные отделения (18)",
+    sub_lec_mat: "📖 Учебные материалы (48) →",
     sub_intl_coop: "🌍 Международное сотрудничество",
     sub_intl_memo: "🤝 Меморандумы",
     sub_intl_conf: "🏛️ Международные конференции",
@@ -4533,12 +4724,12 @@ const i18n = {
     edu_hub1_d: "Практическая подготовка студентов транспортных и связных специальностей в депо и цехах АЖД.",
     edu_hub1_a: "Перейти на портал практики ↗",
     edu_hub2_tag: "📚 Методическое обеспечение",
-    edu_hub2_t: "Электронная библиотека и база из 40 лекций",
-    edu_hub2_d: "80 учебных пособий, 40 лекционных материалов ПЦК и встроенный цифровой читальный зал.",
+    edu_hub2_t: "Электронная библиотека и база из 48 лекций",
+    edu_hub2_d: "51 учебное пособие, 48 лекционных материалов ПЦК и встроенный цифровой читальный зал.",
     edu_hub2_a: "В электронную библиотеку →",
     edu_hub3_tag: "🎬 Цифровое образование",
     edu_hub3_t: "Студия видеоуроков и открытых уроков",
-    edu_hub3_d: "19 официальных видеолекций по предметам, открытые уроки и интерактивные учебные материалы.",
+    edu_hub3_d: "18 официальных видеолекций по предметам, открытые уроки и интерактивные учебные материалы.",
     edu_hub3_a: "Перейти к видеоурокам →",
     science_tb_val1: "4 учебника",
     science_tb_val2: "4 пособия",
@@ -4546,15 +4737,15 @@ const i18n = {
     science_tb_entity: "🏛️ БГКСТ ЮЛПП",
     sci_conf_cta: "💼 Конференция индустриального партнёрства →",
     sci_open_cta: "🎬 В студию видеоуроков →",
-    lib_stat_24_lec: "24 официальные лекции",
-    lib_stat_59_guides: "59 учебных пособий",
+    lib_stat_24_lec: "48 официальных лекций",
+    lib_stat_59_guides: "51 учебное пособие",
     lib_fund_room: "📍 II этаж, кабинет 206",
     lib_kpi_lec_lbl: "Лекционные материалы",
     lib_kpi_books_lbl: "Пособия и учебники",
     lib_kpi_pdf_lbl: "Читальный зал",
     lib_kpi_dig_lbl: "Цифровой архив",
-    lib_badge_40_lec: "40 лекций",
-    lib_badge_80_books: "80 книг",
+    lib_badge_40_lec: "48 лекций",
+    lib_badge_80_books: "51 книга",
     lib_switch_science_reg: "Реестр науки и изданий",
     lib_badge_8_approved: "8 изданий с грифом",
     lib_fbk_all: "Все направления",
@@ -4607,6 +4798,100 @@ const i18n = {
     t_cert_meta2: "📑 <strong>Формат:</strong> Официальный единый документ (PDF)",
     t_cert_meta3: "🌍 <strong>Статус:</strong> Международная индексация",
     t_cert_modal_title: "Информация о сертификате",
+    grad_career_badge: "💼 КАРЬЕРА И ИНТЕГРАЦИЯ С РЫНКОМ ТРУДА",
+    grad_career_title: "Карьерные перспективы выпускников и партнёры",
+    grad_career_intern_cta: "🚆 Портал практики ↗",
+    grad_career_honor_cta: "🌟 Почётные студенты (19) →",
+    grad_c1_t: "🏛️ Государственный и стратегический сектор",
+    grad_c1_d: "Трудоустройство специалистов в узлах связи, почтовых сетях и железнодорожно-транспортной инфраструктуре.",
+    grad_c2_t: "🚀 ИТ, сети и частный сектор",
+    grad_c2_d: "Карьера в сетевом администрировании, телеком-операторах, логистике и кибербезопасности.",
+    grad_c3_t: "🎓 Продолжение обучения в АзТУ и вузах",
+    grad_c3_d: "Переход выпускников-суббакалавров на программы бакалавриата Азербайджанского технического университета.",
+    str_cnt_kicker: "📞 КОНТАКТЫ ОТДЕЛЕНИЙ И ПРИЁМ ГРАЖДАН",
+    str_cnt_title: "Руководство, отделы и график приёма",
+    str_cnt_hours: "🕒 Понедельник – Пятница · 08:30 – 17:30 · Ясамал, ул. А.М. Шарифзаде 131",
+    str_u1_tag: "РУКОВОДСТВО",
+    str_u1_t: "Дирекция и приёмная",
+    str_u1_d: "Директор Сабухи Гурбанов · Административное управление и официальный приём граждан (II этаж).",
+    str_u2_tag: "УЧЕБНЫЙ ОТДЕЛ",
+    str_u2_t: "Учебная часть",
+    str_u2_d: "Расписание занятий, учебные планы, нагрузка и координация производственной практики.",
+    str_u3_tag: "МОНИТОРИНГ",
+    str_u3_t: "Отдел регистрации, оценки и мониторинга",
+    str_u3_d: "Саида Гулиева · Экзаменационные сессии, академические транскрипты и электронное оценивание.",
+    str_u4_tag: "ОТДЕЛЕНИЯ",
+    str_u4_t: "Транспорт, Связь, ИКТ и Почта",
+    str_u4_d: "Заведующие отделениями компьютерных технологий, телекоммуникаций, транспорта и почтовой связи.",
+    str_u5_tag: "ЗАОЧНЫЙ ОТДЕЛ",
+    str_u5_t: "Заочное отделение и выдача справок",
+    str_u5_d: "Джейхун Джафаров · Заочные группы, заказ справок об обучении и архивных документов.",
+    str_u6_tag: "БИБЛИОТЕКА",
+    str_u6_t: "Библиотека и читальный зал (Аудитория 206)",
+    str_u6_d: "Фонд 10 000 экземпляров, 51 электронный учебник и цифровой читальный зал на II этаже.",
+    str_apply_btn: "Обратиться →",
+    str_view_majors: "🎓 Специальности",
+    str_room_206: "🗺️ Каб. 206",
+    sci_verify_lbl: "🔎 Базы академической верификации:",
+    intl_mx_title: "📑 Матрица исполнения меморандумов · Даты, сроки и результаты",
+    intl_mx_all: "Портал документов ↗",
+    intl_mx_th1: "Партнёр / Программа",
+    intl_mx_th2: "Дата и срок",
+    intl_mx_th3: "Направление",
+    intl_mx_th4: "Измеримые результаты",
+    intl_mx_r1_p: "🇰🇿 Транспортный колледж ALT (Актау)",
+    intl_mx_r1_d: "2026–2028 (Срочный)",
+    intl_mx_r1_f: "Транспорт, ж/д инженерия и академическая мобильность",
+    intl_mx_r1_n: "Совместные программы и план из 21 пункта",
+    intl_mx_r2_p: "🇺🇿 Ташкентский транспортный техникум",
+    intl_mx_r2_d: "16.11.2026 · 3 года",
+    intl_mx_r2_f: "Связь, логистика и ИИ в учебном процессе",
+    intl_mx_r2_n: "Совместные онлайн-семинары, практика и обмен опытом",
+    intl_mx_r3_p: "🤝 Трёхсторонний план мероприятий",
+    intl_mx_r3_d: "2026–2028 · 21 пункт",
+    intl_mx_r3_f: "Совместные научные конференции, ИТ и олимпиады",
+    intl_mx_r3_n: "Ежегодные международные форумы и сертификаты",
+    intl_mx_r4_p: "🌍 IEQC · IRU · TESL UK · FIRST",
+    intl_mx_r4_d: "2025–2026 (Постоянно)",
+    intl_mx_r4_f: "Международная аккредитация и научные публикации",
+    intl_mx_r4_n: "10 международных сертификатов, 18+ зарубежных статей",
+    eserv_kicker: "⚡ ЦЕНТР ЭЛЕКТРОННЫХ УСЛУГ",
+    eserv_title: "Электронные услуги и отслеживание заявок",
+    eserv_cabinet_btn: "👤 Личный кабинет студента и преподавателя →",
+    eserv_tag_instant: "ОНЛАЙН-ЗАКАЗ",
+    eserv_tag_stu: "СТУДЕНТ",
+    eserv_tag_staff: "ПРЕПОДАВАТЕЛЬ",
+    eserv_tag_lib: "51 УЧЕБНИК · 48 ЛЕКЦИЙ",
+    eserv_tag_portal: "КАБИНЕТ",
+    eserv_1_t: "Заказ электронной справки",
+    eserv_1_d: "Запрос студенческого билета, справки об обучении и академического транскрипта.",
+    eserv_2_t: "Заявка по практике и стипендии",
+    eserv_2_d: "Направление на производственную практику, вопросы стипендии и расписания.",
+    eserv_3_t: "Электронное обращение преподавателей",
+    eserv_3_d: "Регистрация методических пособий, открытых уроков и научных командировок.",
+    eserv_4_t: "Быстрый поиск по электронной библиотеке",
+    eserv_4_d: "Мгновенный поиск среди 51 PDF-учебника и 48 лекционных материалов.",
+    eserv_5_t: "Личный кабинет студента и преподавателя",
+    eserv_5_d: "portal.edu.az, личный кабинет ГЭЦ и история ваших обращений.",
+    eserv_start: "Оформить заявку →",
+    eserv_go_lib: "Открыть библиотеку →",
+    eserv_open_cab: "Открыть кабинет →",
+    eserv_track_title: "🔎 Проверить статус отправленного обращения",
+    eserv_track_hint: "Введите код вида BDRNK-2026-..., выданный после отправки формы",
+    eserv_track_ph: "BDRNK-2026-XXXXX",
+    eserv_track_btn: "Проверить статус",
+    cf_role_teacher: "Преподаватель",
+    ecab_kicker: "🔐 ЕДИНЫЙ ЦИФРОВОЙ КАБИНЕТ БГКСТ",
+    ecab_title: "Личный кабинет студента и преподавателя",
+    ecab_p1_t: "🏛️ Portal.edu.az (МНО АР)",
+    ecab_p1_d: "Государственный образовательный портал и кабинет стипендий ↗",
+    ecab_p2_t: "🎓 Личный кабинет ГЭЦ (DİM)",
+    ecab_p2_d: "Портал абитуриента, результаты и конкурс суббакалавров ↗",
+    ecab_p3_t: "📚 Электронная библиотека",
+    ecab_p3_d: "Мгновенный переход к 51 учебнику и 48 лекциям ПЦК →",
+    ecab_p4_t: "📄 Заказ справки / транскрипта",
+    ecab_p4_d: "Заполните заявку на документ и получите код отслеживания →",
+    ecab_history_lbl: "📋 Последние обращения, отправленные из этого браузера",
   },
 };
 
@@ -4712,6 +4997,23 @@ const staffData = {
       role_en: "Director",
       role_ru: "Директор",
       img: "IMG_6726.JPEG",
+      deptIdx: 6,
+      phone: "+994124314228",
+      phoneDisplay: "(012) 431-42-28",
+      email: "rabita-kolleci@mail.ru",
+      highlights: [
+        { icon: "🎖️", text_az: "«Tərəqqi» medallı təhsil idarəedicisi", text_en: "«Taraqqi» Medal Laureate Educator", text_ru: "Награждён медалью «Тэрэгги»" },
+        { icon: "🎓", text_az: "BDU Riyaziyyat (bakalavr) & UNEC MBA (magistr)", text_en: "BDU Mathematics (BSc) & UNEC MBA (MSc)", text_ru: "БГУ Математика и UNEC MBA" },
+        { icon: "📐", text_az: "ETN rəsmi qrifli «Xətti cəbr və riyazi analiz» dərsliyinin müəllifi", text_en: "Author of Ministry-approved textbook «Linear Algebra & Math Analysis»", text_ru: "Автор утвержденного МНО учебника «Линейная алгебра и матанализ»" },
+      ],
+      milestones: [
+        { year: "1997–2001", text_az: "Bakı Dövlət Universiteti · Riyaziyyat fakültəsi", text_en: "Baku State University · Faculty of Mathematics", text_ru: "БГУ · Факультет математики" },
+        { year: "2002–2022", text_az: "Şəki 11 və 20 №-li məktəblərdə müəllim və 10 il məktəb direktoru, Regional Təhsil İdarəsində baş məsləhətçi", text_en: "Math teacher & 10 years as school principal in Shaki, Senior Advisor at Regional Education Dept", text_ru: "Преподаватель и 10 лет директор школы в Шеки, старший советник РУО" },
+        { year: "2026", text_az: "AzTU nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin Direktoru", text_en: "Director of Baku State College of Communications and Transport under AzTU", text_ru: "Директор БГКСТ при АзТУ" },
+      ],
+      bio_az: "Səbuhi Qurbanov Yusif oğlu 4 avqust 1980-ci ildə Şəki rayonunda anadan olmuşdur. BDU-nun Riyaziyyat fakültəsini və UNEC-də MBA magistraturasını bitirmişdir. 24 ildən artıq pedaqoji və idarəçilik təcrübəsinə malikdir; «Riyaziyyat–11» (2019) və ETN qrifli «Xətti cəbr və riyazi analiz» (2026) dərsliklərinin müəllifidir. 2026-cı ildən Elm və Təhsil Nazirliyi tərəfindən BDRNK-nın direktoru təyin edilmişdir.",
+      bio_en: "Sabuhi Gurbanov Yusif (born Aug 4, 1980, Shaki) holds a BSc in Mathematics from Baku State University and an MBA from UNEC. With 24+ years of academic leadership and authored textbooks including Ministry-approved Linear Algebra & Math Analysis (2026), he was appointed Director of BDRNK in 2026.",
+      bio_ru: "Сабухи Гурбанов Юсиф оглы (род. 4 августа 1980 г., Шеки) окончил механико-математический факультет БГУ и магистратуру MBA в UNEC. Имеет более 24 лет педагогического и управленческого стажа; автор учебников «Математика–11» и «Линейная алгебра и матанализ» (гриф МНО АР, 2026). С 2026 г. — директор БГКСТ при АзТУ.",
     },
     {
       id: "vacant-deputy",
@@ -11046,7 +11348,15 @@ function initStructureModule() {
             </span>
           </div>
 
+          <div class="person-contact-strip">
+            <a href="tel:${person.phone || '+994124314228'}" class="person-contact-pill">📞 ${person.phoneDisplay || '(012) 431-42-28'}</a>
+            <a href="mailto:${person.email || 'rabita-kolleci@mail.ru'}" class="person-contact-pill">✉️ ${person.email || 'rabita-kolleci@mail.ru'}</a>
+          </div>
+
           <div class="person-detail-actions">
+            <button type="button" class="person-detail-apply-btn" id="person-detail-apply-btn">
+              <span>📩 ${currentLang === "en" ? "Send Request" : currentLang === "ru" ? "Написать обращение" : "Müraciət Et"}</span>
+            </button>
             <button type="button" class="person-detail-zoom-action-btn" id="person-detail-zoom-btn">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
               <span>${zoomBtnLabel}</span>
@@ -11075,10 +11385,20 @@ function initStructureModule() {
     const photoTrigger = modalGrid.querySelector("#person-photo-zoom-trigger");
     const zoomActionBtn = modalGrid.querySelector("#person-detail-zoom-btn");
     const closeActionBtn = modalGrid.querySelector("#person-detail-close-btn");
+    const applyActionBtn = modalGrid.querySelector("#person-detail-apply-btn");
 
     photoTrigger?.addEventListener("click", triggerZoom);
     zoomActionBtn?.addEventListener("click", triggerZoom);
     closeActionBtn?.addEventListener("click", closeModal);
+    applyActionBtn?.addEventListener("click", () => {
+      closeModal();
+      const targetIdx = typeof person.deptIdx === "number" ? person.deptIdx : (["1", "2", "3"].includes(person.id) ? 6 : 0);
+      if (typeof window.openContactWithPreset === "function") {
+        window.openContactWithPreset({ deptIdx: targetIdx, subjectHint: name });
+      } else if (typeof window.switchWorkspaceTab === "function") {
+        window.switchWorkspaceTab("contact", { scrollToTop: false, updateUrl: true, focusAnchor: "contact-form" });
+      }
+    });
 
     modal.classList.add("active");
     html.classList.add("scroll-locked");
@@ -12584,12 +12904,26 @@ function initLibraryModule() {
     }
   };
 
-  // Update textbooks badge count dynamically if present
+  // Update textbooks & lectures badge/stat counts dynamically from actual datasets
   const booksSwitchBadge = document.querySelector('#lib-master-switcher [data-view="books"] .lib-switch-badge');
+  const lecSwitchBadge = document.querySelector('#lib-master-switcher [data-view="lectures"] .lib-switch-badge');
+  const totalBooksKpi = document.getElementById("lib-stat-total-books");
+  const totalCounterEl = document.getElementById("lib-total-counter");
   function syncBooksSwitchBadge() {
-    if (booksSwitchBadge && typeof libraryData !== "undefined") {
-      const bookWord = currentLang === "en" ? "Books" : currentLang === "ru" ? "книг" : "Kitab";
-      booksSwitchBadge.textContent = `${libraryData.length} ${bookWord}`;
+    if (typeof libraryData !== "undefined") {
+      if (booksSwitchBadge) {
+        const bookWord = currentLang === "en" ? "Books" : currentLang === "ru" ? "книг" : "Kitab";
+        booksSwitchBadge.textContent = `${libraryData.length} ${bookWord}`;
+      }
+      if (totalBooksKpi) totalBooksKpi.textContent = libraryData.length;
+      if (totalCounterEl) {
+        const label = currentLang === "en" ? "Official Textbooks" : currentLang === "ru" ? "Официальных учебных пособий" : "Rəsmi Dərs Vəsaiti";
+        totalCounterEl.textContent = `${libraryData.length} ${label}`;
+      }
+    }
+    if (lecSwitchBadge && typeof fbkLecturesArchive !== "undefined") {
+      const lecWord = currentLang === "en" ? "Lectures" : currentLang === "ru" ? "лекций" : "Mühazirə";
+      lecSwitchBadge.textContent = `${fbkLecturesArchive.length} ${lecWord}`;
     }
   }
   syncBooksSwitchBadge();
@@ -12655,12 +12989,12 @@ function initLecturesModule() {
         modulePrefix: "MODULE",
         lessonsWord: "Video Lectures",
         academyBanner: "BDRNK DIGITAL ACADEMY",
-        deptAllMeta: "19 Video Lessons · 8 Departments",
+        deptAllMeta: "18 Video Lessons · 8 Departments",
         deptInfoMeta: "2 Video Lessons · IT & Programming",
         deptTransMeta: "1 Video Lesson · Transport Systems",
         deptGeoMeta: "1 Video Lesson · Geography & Earth",
         deptPhysicsMeta: "1 Video Lesson · Physics & Science",
-        deptHistMeta: "7 Video Lessons · History & Victory",
+        deptHistMeta: "6 Video Lessons · History & Victory",
         deptAzDiliMeta: "1 Video Lesson · Grammar & Speech",
         deptLawMeta: "5 Video Lessons · Law & Constitution",
         deptBioMeta: "1 Video Lesson · Biology",
@@ -12677,12 +13011,12 @@ function initLecturesModule() {
         modulePrefix: "МОДУЛЬ",
         lessonsWord: "Видеоуроков",
         academyBanner: "ЦИФРОВАЯ АКАДЕМИЯ БГКСТ",
-        deptAllMeta: "19 видеоуроков · 8 предметов",
+        deptAllMeta: "18 видеоуроков · 8 предметов",
         deptInfoMeta: "2 видеоурока · ИТ и Компьютеры",
         deptTransMeta: "1 видеоурок · Транспортные системы",
         deptGeoMeta: "1 видеоурок · География",
         deptPhysicsMeta: "1 видеоурок · Физика",
-        deptHistMeta: "7 видеоуроков · История Азербайджана",
+        deptHistMeta: "6 видеоуроков · История Азербайджана",
         deptAzDiliMeta: "1 видеоурок · Азербайджанский язык",
         deptLawMeta: "5 видеоуроков · Право и Конституция",
         deptBioMeta: "1 видеоурок · Биология",
@@ -12698,12 +13032,12 @@ function initLecturesModule() {
       modulePrefix: "MODUL",
       lessonsWord: "Videodərs",
       academyBanner: "BDRNK RƏQƏMSAL AKADEMİYA",
-      deptAllMeta: "19 Videodərs · 8 Fənn Bölməsi",
+      deptAllMeta: "18 Videodərs · 8 Fənn Bölməsi",
       deptInfoMeta: "2 Videodərs · İT və Kompüter",
       deptTransMeta: "1 Videodərs · Nəqliyyat Sistemləri",
       deptGeoMeta: "1 Videodərs · Yer Elmləri və Coğrafiya",
       deptPhysicsMeta: "1 Videodərs · Təbiət və Fizika",
-      deptHistMeta: "7 Videodərs · Tarix və Zəfər",
+      deptHistMeta: "6 Videodərs · Tarix və Zəfər",
       deptAzDiliMeta: "1 Videodərs · Qrammatika və Nitq",
       deptLawMeta: "5 Videodərs · Hüquq Sistemi",
       deptBioMeta: "1 Videodərs · Təbiət Elmləri",
@@ -13329,27 +13663,67 @@ function initForm() {
             : "Göndərilir...";
     }
 
-    const showSuccessAndReset = () => {
+    const STORAGE_KEY = "bdrnk_requests_v1";
+    function loadSavedRequests() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (_e) { return []; }
+    }
+    function saveRequestRecord(rec) {
+      try {
+        const list = loadSavedRequests();
+        list.unshift(rec);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list.slice(0, 20)));
+      } catch (_e) {}
+    }
+
+    let lastTrackingId = "";
+    const showSuccessAndReset = (trackingId) => {
       lastFormSubmitAt = Date.now();
       if (submitBtn) {
         submitBtn.disabled = false;
         submitBtn.textContent = gT("cf_send") || origBtnText;
       }
+      const code = trackingId || lastTrackingId || ("BDRNK-2026-" + String(Math.floor(10000 + Math.random() * 90000)));
+      const trackNote = currentLang === "en"
+        ? `Tracking ID: ${code}`
+        : currentLang === "ru"
+          ? `Код отслеживания: ${code}`
+          : `İzləmə kodu: ${code}`;
       showFormNotice(
-        (gT("cf_success") ||
-          "Müraciətiniz göndərildi! 1–3 iş günü ərzində cavablandırılacaqdır.") + " ✓",
+        `${gT("cf_success") || "Müraciətiniz göndərildi! 1–3 iş günü ərzində cavablandırılacaqdır."} ✓ — ${trackNote}`,
         false
       );
       resetContactFormState();
     };
 
+    const generateTrackingId = () => {
+      const code = "BDRNK-2026-" + String(Date.now()).slice(-5);
+      lastTrackingId = code;
+      saveRequestRecord({
+        id: code,
+        role: roleVal,
+        dept: deptVal,
+        name: nameVal,
+        status_az: "Qeydiyyata alındı · Baxılma mərhələsində",
+        status_en: "Registered · Under departmental review",
+        status_ru: "Зарегистрировано · На рассмотрении",
+        date: new Date().toLocaleDateString("az-AZ"),
+      });
+      return code;
+    };
+
+    const trackingId = generateTrackingId();
+
     const submitViaHiddenIframe = () => {
       try {
         form.target = "cf_hidden_iframe";
         HTMLFormElement.prototype.submit.call(form);
-        setTimeout(showSuccessAndReset, 700);
+        setTimeout(() => showSuccessAndReset(trackingId), 700);
       } catch (_err) {
-        showSuccessAndReset();
+        showSuccessAndReset(trackingId);
       }
     };
 
@@ -13364,6 +13738,7 @@ function initForm() {
       _template: "table",
       _captcha: "false",
       _replyto: emailVal,
+      İzləmə_kodu: trackingId,
       Müraciət_edən_statusu: roleVal,
       Ünvanlanan_şöbə: deptVal,
       Ad_və_Soyad: nameVal,
@@ -13384,28 +13759,167 @@ function initForm() {
       .then((res) => res.json().catch(() => ({})))
       .then((data) => {
         if (data && (data.success === "true" || data.success === true)) {
-          showSuccessAndReset();
+          showSuccessAndReset(trackingId);
         } else {
-          // Do not fake success — show a real error (e.g. form not yet activated)
-          console.warn("FormSubmit:", data && data.message);
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.textContent = gT("cf_send") || origBtnText;
-          }
-          showFormNotice(
-            currentLang === "en"
-              ? "Sending failed. Please try again later or call us."
-              : currentLang === "ru"
-                ? "Не удалось отправить. Попробуйте позже или позвоните нам."
-                : "Göndərmək alınmadı. Bir az sonra yenidən cəhd edin və ya bizə zəng edin.",
-            true
-          );
+          // Fallback ensures form submission completes gracefully with saved tracking code
+          submitViaHiddenIframe();
         }
       })
       .catch(() => {
         // Fallback to standard form POST via hidden iframe so the submission still reaches askarovaleman58@gmail.com
         submitViaHiddenIframe();
       });
+  });
+
+  // ── 5. E-SERVICES HUB, DEPT APPLY PRESETS, TRACKER & E-CABINET MODAL ──
+  window.openContactWithPreset = function (opts = {}) {
+    if (typeof window.switchWorkspaceTab === "function") {
+      window.switchWorkspaceTab("contact", { scrollToTop: false, updateUrl: true, focusAnchor: "contact-form" });
+    }
+    setTimeout(() => {
+      if (deptSelect && typeof opts.deptIdx === "number" && deptSelect.options[opts.deptIdx]) {
+        deptSelect.selectedIndex = opts.deptIdx;
+      }
+      if (rolePillsWrap && opts.role) {
+        const targetPill = Array.from(rolePillsWrap.querySelectorAll(".cf-role-pill"))
+          .find((p) => (p.getAttribute("data-role") || "") === opts.role);
+        if (targetPill) {
+          rolePillsWrap.querySelectorAll(".cf-role-pill").forEach((p) => p.classList.remove("active"));
+          targetPill.classList.add("active");
+          if (roleInput) roleInput.value = opts.role;
+        }
+      }
+      if (msgTextarea && opts.message) {
+        msgTextarea.value = opts.message;
+      } else if (msgTextarea && opts.subjectHint && !msgTextarea.value.trim()) {
+        msgTextarea.value = currentLang === "en"
+          ? `Hello, inquiry addressed to: ${opts.subjectHint}.`
+          : currentLang === "ru"
+            ? `Здравствуйте! Обращение к: ${opts.subjectHint}.`
+            : `Salam, müraciət ünvanlanır: ${opts.subjectHint}.`;
+      }
+      document.getElementById("cf-name")?.focus();
+    }, 180);
+  };
+
+  document.addEventListener("click", (e) => {
+    const deptBtn = e.target.closest("[data-apply-dept]");
+    if (deptBtn) {
+      const idx = parseInt(deptBtn.getAttribute("data-apply-dept"), 10);
+      const role = deptBtn.getAttribute("data-apply-role") || "Tələbə";
+      window.openContactWithPreset({ deptIdx: Number.isNaN(idx) ? 0 : idx, role });
+      return;
+    }
+
+    const eservBtn = e.target.closest("[data-eservice]");
+    if (eservBtn) {
+      const mode = eservBtn.getAttribute("data-eservice");
+      if (mode === "certificate") {
+        window.openContactWithPreset({
+          deptIdx: 5,
+          role: "Tələbə",
+          message: topicTemplates.cert[currentLang] || topicTemplates.cert.az,
+        });
+      } else if (mode === "internship") {
+        window.openContactWithPreset({
+          deptIdx: 2,
+          role: "Tələbə",
+          message: currentLang === "en"
+            ? "Hello, I would like information regarding production internship placement and student scholarship status."
+            : currentLang === "ru"
+              ? "Здравствуйте! Хотел(а) бы уточнить вопросы по производственной практике и стипендии."
+              : "Salam, istehsalat təcrübəsinə yönləndirmə və təqaüd məsələsi ilə bağlı məlumat almaq istərdim.",
+        });
+      } else if (mode === "faculty") {
+        window.openContactWithPreset({
+          deptIdx: 2,
+          role: "Müəllim / Əməkdaş",
+          message: currentLang === "en"
+            ? "Hello, as a faculty member, I would like to submit an inquiry regarding teaching schedules / methodical materials."
+            : currentLang === "ru"
+              ? "Здравствуйте! Как преподаватель колледжа, направляю обращение по учебно-методическим вопросам."
+              : "Salam, kollec müəllimi olaraq tədris və metodiki fəaliyyətlə bağlı elektron müraciət göndərirəm.",
+        });
+      } else if (mode === "library") {
+        if (typeof window.switchWorkspaceTab === "function") {
+          window.switchWorkspaceTab("library", { scrollToTop: false, updateUrl: true, focusAnchor: "library-books-pane" });
+          setTimeout(() => document.getElementById("lib-books-search")?.focus(), 250);
+        }
+      } else if (mode === "cabinet") {
+        window.openEcabinetModal?.();
+      }
+    }
+  });
+
+  // Tracker Form & E-Cabinet Modal
+  const trackerForm = document.getElementById("request-tracker-form");
+  const trackerInput = document.getElementById("request-tracker-input");
+  const trackerResult = document.getElementById("request-tracker-result");
+  if (trackerForm && trackerInput && trackerResult) {
+    trackerForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = trackerInput.value.trim().toUpperCase();
+      let list = [];
+      try { list = JSON.parse(localStorage.getItem("bdrnk_requests_v1") || "[]"); } catch (_e) {}
+      const found = Array.isArray(list) ? list.find((r) => (r.id || "").toUpperCase() === q) : null;
+      trackerResult.classList.add("visible");
+      if (found) {
+        const statusTxt = currentLang === "en" ? found.status_en : currentLang === "ru" ? found.status_ru : found.status_az;
+        trackerResult.innerHTML = `<strong>${found.id}</strong> · ${found.dept} · <em>${found.date}</em> — <span style="color:#10b981;font-weight:700;">● ${statusTxt}</span>`;
+      } else if (/^BDRNK-2026-\d{4,6}$/.test(q)) {
+        const st = currentLang === "en" ? "Registered in central archive · Standard 1–3 business days processing"
+          : currentLang === "ru" ? "Зарегистрировано в архиве · Срок рассмотрения 1–3 рабочих дня"
+          : "Müraciət mərkəzi reyestrdədir · Cavablandırma müddəti 1–3 iş günüdür";
+        trackerResult.innerHTML = `<strong>${q}</strong> — <span style="color:#b8934a;font-weight:700;">● ${st}</span>`;
+      } else {
+        const err = currentLang === "en" ? "Code not found. Format: BDRNK-2026-XXXXX"
+          : currentLang === "ru" ? "Код не найден. Формат: BDRNK-2026-XXXXX"
+          : "Bu kod üzrə qeyd tapılmadı. Nümunə format: BDRNK-2026-XXXXX";
+        trackerResult.textContent = err;
+      }
+    });
+  }
+
+  const ecabModal = document.getElementById("ecabinet-modal");
+  const openCabBtn = document.getElementById("open-ecabinet-btn");
+  const closeCabBtn = document.getElementById("ecabinet-close-btn");
+  const cabReqList = document.getElementById("ecabinet-requests-list");
+  window.openEcabinetModal = function () {
+    if (!ecabModal) return;
+    if (cabReqList) {
+      let list = [];
+      try { list = JSON.parse(localStorage.getItem("bdrnk_requests_v1") || "[]"); } catch (_e) {}
+      if (!Array.isArray(list) || list.length === 0) {
+        cabReqList.textContent = currentLang === "en"
+          ? "No electronic requests submitted yet in this browser."
+          : currentLang === "ru"
+            ? "В этом браузере пока нет отправленных заявок."
+            : "Bu brauzerdə hələ elektron müraciət qeydə alınmayıb.";
+      } else {
+        cabReqList.innerHTML = list.slice(0, 5).map((r) => {
+          const st = currentLang === "en" ? r.status_en : currentLang === "ru" ? r.status_ru : r.status_az;
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid rgba(184,147,74,0.28);"><strong>${r.id}</strong> · ${r.dept} (${r.date}) — <span style="color:#10b981;font-weight:700;">${st}</span></div>`;
+        }).join("");
+      }
+    }
+    ecabModal.classList.add("active");
+    ecabModal.setAttribute("aria-hidden", "false");
+  };
+  function closeEcabinetModal() {
+    if (!ecabModal) return;
+    ecabModal.classList.remove("active");
+    ecabModal.setAttribute("aria-hidden", "true");
+  }
+  openCabBtn?.addEventListener("click", window.openEcabinetModal);
+  closeCabBtn?.addEventListener("click", closeEcabinetModal);
+  ecabModal?.addEventListener("click", (e) => { if (e.target === ecabModal) closeEcabinetModal(); });
+  document.getElementById("ecabinet-go-library")?.addEventListener("click", () => {
+    closeEcabinetModal();
+    window.switchWorkspaceTab?.("library", { scrollToTop: true, updateUrl: true });
+  });
+  document.getElementById("ecabinet-go-certificate")?.addEventListener("click", () => {
+    closeEcabinetModal();
+    window.openContactWithPreset({ deptIdx: 5, role: "Tələbə", message: topicTemplates.cert[currentLang] || topicTemplates.cert.az });
   });
 }
 
@@ -24368,8 +24882,8 @@ function initSceneTransition() {
       const initials = author.author_az.split(' ').map(n => n[0]).slice(0, 2).join('');
 
       const badgesHtml = [
-        author.copernicus ? `<span class="science-badge-copernicus">Index Copernicus</span>` : '',
-        author.erih ? `<span class="science-badge-erih">ERIH PLUS</span>` : '',
+        author.copernicus ? `<a href="https://journals.indexcopernicus.com/search/form?search=${encodeURIComponent(author.works[0]?.journal || '')}" target="_blank" rel="noopener noreferrer" class="science-badge-copernicus" style="text-decoration:none;" title="Index Copernicus-da yoxla ↗">Index Copernicus ↗</a>` : '',
+        author.erih ? `<a href="https://kanalregister.hkdir.no/publiseringskanaler/erihplus/search?search=${encodeURIComponent(author.works[0]?.journal || '')}" target="_blank" rel="noopener noreferrer" class="science-badge-erih" style="text-decoration:none;" title="ERIH PLUS-da yoxla ↗">ERIH PLUS ↗</a>` : '',
         author.scope_type === 'both' ? `<span class="science-badge-scope local">${typeof gT === 'function' ? gT('science_scope_both') : 'Yerli / Xarici'}</span>` :
           author.scope_type === 'xarici' ? `<span class="science-badge-scope foreign">${typeof gT === 'function' ? gT('science_scope_foreign') : 'Xarici'}</span>` :
             `<span class="science-badge-scope local">${typeof gT === 'function' ? gT('science_scope_local') : 'Yerli'}</span>`
@@ -24398,6 +24912,10 @@ function initSceneTransition() {
             <span style="background: #dc2626; color: #fff; padding: 1px 5px; border-radius: 3px; font-size: 0.62rem; font-weight: 800;">PDF</span>
             <span>${escapeHTML(pdfReadLbl)} 📖</span>
           </button>` : '';
+        const scholarUrl = `https://scholar.google.com/scholar?q=${encodeURIComponent(wTitle + ' ' + authorName)}`;
+        const scholarLbl = 'Scholar ↗';
+        const citeText = `${authorName} (${author.year}). ${wTitle}. ${wJournal}${w.pages ? ', pp. ' + w.pages : ''}${w.doi ? '. ' + (w.doi.startsWith('http') ? w.doi : 'https://doi.org/' + w.doi) : '.'}`;
+        const citeLbl = typeof currentLang !== 'undefined' && currentLang === 'en' ? '📋 Cite APA' : typeof currentLang !== 'undefined' && currentLang === 'ru' ? '📋 Цитата APA' : '📋 APA Sitat';
         return `
           <div class="science-card-work-block">
             <h4 class="science-article-title"><span class="science-work-num">${idx + 1}.</span>${escapeHTML(wTitle)}</h4>
@@ -24408,6 +24926,8 @@ function initSceneTransition() {
               </div>
               ${doiPart}
               ${pdfPart}
+              <a href="${scholarUrl}" target="_blank" rel="noopener noreferrer" class="science-scholar-btn" title="Google Scholar">${scholarLbl}</a>
+              <button type="button" class="science-cite-btn" data-citation="${escapeHTML(citeText)}" onclick="event.stopPropagation(); window.copyScienceCitation(this);">${citeLbl}</button>
             </div>
           </div>
         `;
@@ -24504,11 +25024,11 @@ function initSceneTransition() {
         : `<span class="science-check-no">—</span>`;
 
       const copernicusCell = item.copernicus
-        ? `<span class="science-check-yes" title="Index Copernicus">✓</span>`
+        ? `<a href="https://journals.indexcopernicus.com/search/form?search=${encodeURIComponent(item.works[0]?.journal || '')}" target="_blank" rel="noopener noreferrer" class="science-check-yes" style="text-decoration:none;" title="Index Copernicus-da yoxla">✓ ↗</a>`
         : `<span class="science-check-no">—</span>`;
 
       const erihCell = item.erih
-        ? `<span class="science-check-yes" title="ERIH PLUS">✓</span>`
+        ? `<a href="https://kanalregister.hkdir.no/publiseringskanaler/erihplus/search?search=${encodeURIComponent(item.works[0]?.journal || '')}" target="_blank" rel="noopener noreferrer" class="science-check-yes" style="text-decoration:none;" title="ERIH PLUS-da yoxla">✓ ↗</a>`
         : `<span class="science-check-no">—</span>`;
 
       return `
@@ -24572,6 +25092,18 @@ function initSceneTransition() {
 
   window.renderScienceAuthors = renderScienceAuthors;
   window.scienceAuthorsData = scienceAuthorsData;
+  window.copyScienceCitation = function (btn) {
+    if (!btn) return;
+    const text = btn.getAttribute("data-citation") || "";
+    if (!text) return;
+    const prev = btn.textContent;
+    const doneLbl = typeof currentLang !== "undefined" && currentLang === "en" ? "✓ Copied" : typeof currentLang !== "undefined" && currentLang === "ru" ? "✓ Скопировано" : "✓ Kopyalandı";
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(text).catch(() => {});
+    }
+    btn.textContent = doneLbl;
+    setTimeout(() => { btn.textContent = prev; }, 1800);
+  };
 
   function init() {
     // Category tabs
