@@ -6450,6 +6450,15 @@ body.dark-mode .sun-and-moon>.moon>circle {
   color: #e2c78c;
   font-weight: 500;
   letter-spacing: 0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.footer-author-name:hover {
+  color: #f5dfae;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .footer-bottom-links {
