@@ -25907,3 +25907,568 @@ html.winter-decor-off .logo-winter-dot {
     animation: none !important;
   }
 }
+
+/* ═══ INSTITUTIONAL CONTACTS, SCIENCE INDEXES, INTL MATRIX, CAREERS & E-SERVICES HUB ═══ */
+.person-contact-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 12px;
+}
+
+.person-contact-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #0a2240;
+  background: rgba(10, 34, 64, 0.06);
+  border: 1px solid rgba(10, 34, 64, 0.14);
+  transition: all 0.2s ease;
+}
+
+.person-contact-pill:hover {
+  border-color: #b8934a;
+  color: #b8934a;
+}
+
+html.dark .person-contact-pill,
+body.dark-mode .person-contact-pill {
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.person-detail-apply-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  color: #071930;
+  background: linear-gradient(135deg, #dfc07f 0%, #c8a45d 100%);
+  box-shadow: 0 6px 16px rgba(184, 147, 74, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.person-detail-apply-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(184, 147, 74, 0.36);
+}
+
+.struct-contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+@media (max-width: 1024px) {
+  .struct-contacts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .struct-contacts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.struct-dept-card {
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(10, 34, 64, 0.09);
+  box-shadow: 0 10px 26px rgba(10, 34, 64, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+html.dark .struct-dept-card,
+body.dark-mode .struct-dept-card {
+  background: rgba(17, 32, 56, 0.86);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+.struct-dept-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.struct-dept-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #b8934a;
+}
+
+.struct-dept-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0a2240;
+}
+
+html.dark .struct-dept-title,
+body.dark-mode .struct-dept-title {
+  color: #f8fafc;
+}
+
+.struct-dept-meta {
+  font-size: 0.82rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+html.dark .struct-dept-meta,
+body.dark-mode .struct-dept-meta {
+  color: #cbd5e1;
+}
+
+.struct-dept-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 6px;
+}
+
+.struct-dept-link,
+.struct-dept-apply {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid rgba(10, 34, 64, 0.14);
+  background: rgba(10, 34, 64, 0.05);
+  color: #0a2240;
+  transition: all 0.2s ease;
+}
+
+html.dark .struct-dept-link,
+body.dark-mode .struct-dept-link {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #e2e8f0;
+}
+
+.struct-dept-apply {
+  background: linear-gradient(135deg, #dfc07f 0%, #c8a45d 100%);
+  border-color: transparent;
+  color: #071930;
+}
+
+.sci-verify-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(10, 34, 64, 0.09);
+}
+
+html.dark .sci-verify-bar,
+body.dark-mode .sci-verify-bar {
+  background: rgba(17, 32, 56, 0.85);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+.sci-verify-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #b8934a;
+  margin-right: 4px;
+}
+
+.sci-verify-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #0a2240;
+  background: rgba(10, 34, 64, 0.05);
+  border: 1px solid rgba(10, 34, 64, 0.12);
+  transition: all 0.2s ease;
+}
+
+.sci-verify-pill:hover {
+  border-color: #c8a45d;
+  color: #b8934a;
+  transform: translateY(-1px);
+}
+
+html.dark .sci-verify-pill,
+body.dark-mode .sci-verify-pill {
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.science-scholar-btn,
+.science-cite-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.science-scholar-btn {
+  background: rgba(37, 99, 235, 0.09);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  color: #1d4ed8;
+}
+
+html.dark .science-scholar-btn,
+body.dark-mode .science-scholar-btn {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.16);
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.science-cite-btn {
+  background: rgba(200, 164, 93, 0.12);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  color: #926d27;
+}
+
+html.dark .science-cite-btn,
+body.dark-mode .science-cite-btn {
+  color: #f3d799;
+  background: rgba(200, 164, 93, 0.18);
+}
+
+.intl-matrix-wrap,
+.grad-careers-wrap {
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(10, 34, 64, 0.09);
+  box-shadow: 0 12px 32px rgba(10, 34, 64, 0.06);
+}
+
+html.dark .intl-matrix-wrap,
+html.dark .grad-careers-wrap,
+body.dark-mode .intl-matrix-wrap,
+body.dark-mode .grad-careers-wrap {
+  background: rgba(17, 32, 56, 0.88);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+.intl-matrix-table-scroll {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.intl-matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+  font-size: 0.85rem;
+}
+
+.intl-matrix-table th {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #b8934a;
+  border-bottom: 1px solid rgba(10, 34, 64, 0.12);
+}
+
+html.dark .intl-matrix-table th,
+body.dark-mode .intl-matrix-table th {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.intl-matrix-table td {
+  padding: 13px 14px;
+  color: #1e293b;
+  border-bottom: 1px solid rgba(10, 34, 64, 0.06);
+  vertical-align: top;
+}
+
+html.dark .intl-matrix-table td,
+body.dark-mode .intl-matrix-table td {
+  color: #e2e8f0;
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+.grad-careers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+@media (max-width: 960px) {
+  .grad-careers-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grad-career-card {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(10, 34, 64, 0.04);
+  border: 1px solid rgba(10, 34, 64, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+html.dark .grad-career-card,
+body.dark-mode .grad-career-card {
+  background: rgba(8, 17, 32, 0.65);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.grad-partner-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.grad-partner-chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0a2240;
+  background: rgba(200, 164, 93, 0.14);
+  border: 1px solid rgba(200, 164, 93, 0.32);
+}
+
+html.dark .grad-partner-chip,
+body.dark-mode .grad-partner-chip {
+  color: #f3d799;
+}
+
+.eserv-hub-wrap {
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(10, 34, 64, 0.09);
+  box-shadow: 0 12px 32px rgba(10, 34, 64, 0.06);
+  space-y: 18px;
+}
+
+html.dark .eserv-hub-wrap,
+body.dark-mode .eserv-hub-wrap {
+  background: rgba(17, 32, 56, 0.88);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+.eserv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+@media (max-width: 1024px) {
+  .eserv-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .eserv-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.eserv-card {
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(10, 34, 64, 0.035);
+  border: 1px solid rgba(10, 34, 64, 0.09);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.eserv-card:hover {
+  transform: translateY(-2px);
+  border-color: #c8a45d;
+  box-shadow: 0 8px 22px rgba(10, 34, 64, 0.1);
+}
+
+html.dark .eserv-card,
+body.dark-mode .eserv-card {
+  background: rgba(8, 17, 32, 0.68);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+.eserv-tracker-box {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(200, 164, 93, 0.1);
+  border: 1px solid rgba(200, 164, 93, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eserv-tracker-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.eserv-tracker-input {
+  flex: 1 1 220px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(10, 34, 64, 0.16);
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.88rem;
+  font-family: var(--font-mono);
+}
+
+html.dark .eserv-tracker-input,
+body.dark-mode .eserv-tracker-input {
+  background: rgba(8, 17, 32, 0.9);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f8fafc;
+}
+
+.eserv-tracker-result {
+  font-size: 0.84rem;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(10, 34, 64, 0.1);
+  color: #0f172a;
+  display: none;
+}
+
+.eserv-tracker-result.visible {
+  display: block;
+}
+
+html.dark .eserv-tracker-result,
+body.dark-mode .eserv-tracker-result {
+  background: rgba(8, 17, 32, 0.86);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #e2e8f0;
+}
+
+.ecabinet-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 13, 26, 0.72);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 99998;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.ecabinet-modal-backdrop.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ecabinet-modal-dialog {
+  width: 100%;
+  max-width: 680px;
+  max-height: 88vh;
+  overflow-y: auto;
+  border-radius: 24px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid rgba(10, 34, 64, 0.12);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+  padding: 24px;
+  position: relative;
+}
+
+html.dark .ecabinet-modal-dialog,
+body.dark-mode .ecabinet-modal-dialog {
+  background: #0d1d35;
+  color: #f8fafc;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ecabinet-links-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 14px 0 18px;
+}
+
+@media (max-width: 640px) {
+  .ecabinet-links-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ecabinet-portal-card {
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(10, 34, 64, 0.1);
+  background: rgba(10, 34, 64, 0.03);
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ecabinet-portal-card:hover {
+  border-color: #c8a45d;
+  transform: translateY(-1px);
+}
+
+html.dark .ecabinet-portal-card,
+body.dark-mode .ecabinet-portal-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+}
