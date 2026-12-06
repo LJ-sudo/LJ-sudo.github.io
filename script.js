@@ -29064,6 +29064,17 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
         wrapper.classList.add("is-open");
       }
 
+      window.openAboutDropdown = positionAndOpen;
+      window.closeAboutDropdown = closeNow;
+      window.toggleAboutDropdown = () => {
+        if (menu.classList.contains("is-open")) {
+          closeNow();
+          return false;
+        }
+        positionAndOpen();
+        return true;
+      };
+
       function scheduleClose(delay = 180) {
         if (closeTimer) clearTimeout(closeTimer);
         closeTimer = setTimeout(closeNow, delay);

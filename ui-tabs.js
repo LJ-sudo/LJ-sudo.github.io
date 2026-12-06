@@ -435,6 +435,29 @@
     if (tabTrigger) {
       // Allow Ctrl/Cmd/Shift/Middle-click to open as a new browser tab natively
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1) return;
+
+      const aboutWrapper = tabTrigger.closest("#nav-about-dropdown-wrapper");
+      if (aboutWrapper && tabTrigger.getAttribute("data-workspace-tab") === "about") {
+        const aboutMenu = document.getElementById("nav-about-dropdown-menu");
+        const isTouchOrMobile = !(window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches) || window.innerWidth < 1024;
+        if (e.target.closest("svg")) {
+          e.preventDefault();
+          e.stopPropagation();
+          if (typeof window.toggleAboutDropdown === "function") {
+            window.toggleAboutDropdown();
+          }
+          return;
+        }
+        if (isTouchOrMobile && aboutMenu && !aboutMenu.classList.contains("is-open")) {
+          e.preventDefault();
+          e.stopPropagation();
+          if (typeof window.openAboutDropdown === "function") {
+            window.openAboutDropdown();
+          }
+          return;
+        }
+      }
+
       e.preventDefault();
       e.stopPropagation();
       const targetTab = tabTrigger.getAttribute("data-workspace-tab");
