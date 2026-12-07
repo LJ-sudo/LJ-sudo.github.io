@@ -4998,22 +4998,7 @@ const staffData = {
       role_ru: "Директор",
       img: "IMG_6726.JPEG",
       deptIdx: 6,
-      phone: "+994124314228",
-      phoneDisplay: "(012) 431-42-28",
       email: "rabita-kolleci@mail.ru",
-      highlights: [
-        { icon: "🎖️", text_az: "«Tərəqqi» medallı təhsil idarəedicisi", text_en: "«Taraqqi» Medal Laureate Educator", text_ru: "Награждён медалью «Тэрэгги»" },
-        { icon: "🎓", text_az: "BDU Riyaziyyat (bakalavr) & UNEC MBA (magistr)", text_en: "BDU Mathematics (BSc) & UNEC MBA (MSc)", text_ru: "БГУ Математика и UNEC MBA" },
-        { icon: "📐", text_az: "ETN rəsmi qrifli «Xətti cəbr və riyazi analiz» dərsliyinin müəllifi", text_en: "Author of Ministry-approved textbook «Linear Algebra & Math Analysis»", text_ru: "Автор утвержденного МНО учебника «Линейная алгебра и матанализ»" },
-      ],
-      milestones: [
-        { year: "1997–2001", text_az: "Bakı Dövlət Universiteti · Riyaziyyat fakültəsi", text_en: "Baku State University · Faculty of Mathematics", text_ru: "БГУ · Факультет математики" },
-        { year: "2002–2022", text_az: "Şəki 11 və 20 №-li məktəblərdə müəllim və 10 il məktəb direktoru, Regional Təhsil İdarəsində baş məsləhətçi", text_en: "Math teacher & 10 years as school principal in Shaki, Senior Advisor at Regional Education Dept", text_ru: "Преподаватель и 10 лет директор школы в Шеки, старший советник РУО" },
-        { year: "2026", text_az: "AzTU nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin Direktoru", text_en: "Director of Baku State College of Communications and Transport under AzTU", text_ru: "Директор БГКСТ при АзТУ" },
-      ],
-      bio_az: "Səbuhi Qurbanov Yusif oğlu 4 avqust 1980-ci ildə Şəki rayonunda anadan olmuşdur. BDU-nun Riyaziyyat fakültəsini və UNEC-də MBA magistraturasını bitirmişdir. 24 ildən artıq pedaqoji və idarəçilik təcrübəsinə malikdir; «Riyaziyyat–11» (2019) və ETN qrifli «Xətti cəbr və riyazi analiz» (2026) dərsliklərinin müəllifidir. 2026-cı ildən Elm və Təhsil Nazirliyi tərəfindən BDRNK-nın direktoru təyin edilmişdir.",
-      bio_en: "Sabuhi Gurbanov Yusif (born Aug 4, 1980, Shaki) holds a BSc in Mathematics from Baku State University and an MBA from UNEC. With 24+ years of academic leadership and authored textbooks including Ministry-approved Linear Algebra & Math Analysis (2026), he was appointed Director of BDRNK in 2026.",
-      bio_ru: "Сабухи Гурбанов Юсиф оглы (род. 4 августа 1980 г., Шеки) окончил механико-математический факультет БГУ и магистратуру MBA в UNEC. Имеет более 24 лет педагогического и управленческого стажа; автор учебников «Математика–11» и «Линейная алгебра и матанализ» (гриф МНО АР, 2026). С 2026 г. — директор БГКСТ при АзТУ.",
     },
     {
       id: "vacant-deputy",
@@ -11349,7 +11334,6 @@ function initStructureModule() {
           </div>
 
           <div class="person-contact-strip">
-            <a href="tel:${person.phone || '+994124314228'}" class="person-contact-pill">📞 ${person.phoneDisplay || '(012) 431-42-28'}</a>
             <a href="mailto:${person.email || 'rabita-kolleci@mail.ru'}" class="person-contact-pill">✉️ ${person.email || 'rabita-kolleci@mail.ru'}</a>
           </div>
 
