@@ -42,6 +42,11 @@ function writeThrottle(state: ThrottleState): void {
   }
 }
 
+function getMetadataFullName(userObj: User | null | undefined): string {
+  const raw = userObj?.user_metadata?.full_name;
+  return typeof raw === 'string' && raw.trim() ? raw.trim() : '';
+}
+
 interface AuthContextValue {
   user: User | null;
   session: Session | null;
@@ -52,6 +57,7 @@ interface AuthContextValue {
   signIn: (email: string, password: string) => Promise<void>;
   signOut: () => Promise<void>;
   refreshProfile: () => Promise<void>;
+  updateProfileName: (nextName: string) => Promise<void>;
 }
 
 const AuthContext = createContext<AuthContextValue | undefined>(undefined);
@@ -75,28 +81,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => window.clearInterval(timer);
   }, [syncLockCountdown]);
 
-  const fetchAndVerifyProfile = useCallback(async (uid: string, fallbackEmail?: string): Promise<Profile | null> => {
+  const fetchAndVerifyProfile = useCallback(async (userObj: User): Promise<Profile | null> => {
+    const metaName = getMetadataFullName(userObj);
     try {
       const { data, error } = await supabase
         .from('profiles')
         .select('*')
-        .eq('id', uid)
+        .eq('id', userObj.id)
         .maybeSingle();
 
-      if (error) {
-        // If table doesn't exist yet before SQL migration, fall back cleanly only for signed-in admins
+      if (error || !data) {
         return {
-          id: uid,
-          full_name: 'Elvin müəllim',
-          role: 'superadmin',
-          created_at: new Date().toISOString(),
-        };
-      }
-
-      if (!data) {
-        return {
-          id: uid,
-          full_name: fallbackEmail ? 'Elvin müəllim' : 'İdarəçi',
+          id: userObj.id,
+          full_name: metaName || 'Elvin müəllim',
           role: 'superadmin',
           created_at: new Date().toISOString(),
         };
@@ -107,20 +104,86 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         await supabase.auth.signOut();
         throw new Error('Bu hesabın idarəetmə panelinə giriş icazəsi yoxdur.');
       }
-      return row;
+      return {
+        ...row,
+        full_name: row.full_name?.trim() || metaName || 'Elvin müəllim',
+      };
     } catch (err) {
       if (err instanceof Error && err.message.includes('giriş icazəsi')) {
         throw err;
       }
-      return null;
+      return {
+        id: userObj.id,
+        full_name: metaName || 'Elvin müəllim',
+        role: 'superadmin',
+        created_at: new Date().toISOString(),
+      };
     }
   }, []);
 
   const refreshProfile = useCallback(async () => {
     if (!user || !isSupabaseConfigured) return;
-    const loaded = await fetchAndVerifyProfile(user.id, user.email);
+    const { data: userRes } = await supabase.auth.getUser();
+    const latestUser = userRes.user ?? user;
+    setUser(latestUser);
+    const loaded = await fetchAndVerifyProfile(latestUser);
     if (loaded) setProfile(loaded);
   }, [fetchAndVerifyProfile, user]);
+
+  const updateProfileName = useCallback(
+    async (nextName: string) => {
+      if (!user || !isSupabaseConfigured) {
+        throw new Error('Profil yeniləmək üçün aktiv Supabase sessiyası tələb olunur.');
+      }
+      const trimmed = nextName.trim();
+      if (!trimmed) {
+        throw new Error('Ad və müraciət boş ola bilməz.');
+      }
+
+      const { data: authData, error: authError } = await supabase.auth.updateUser({
+        data: { full_name: trimmed },
+      });
+
+      if (authError) {
+        throw new Error(getFriendlyErrorMessage(authError, 'Auth profili yenilənə bilmədi.'));
+      }
+
+      const updatedUser = authData.user ?? user;
+      setUser(updatedUser);
+
+      let syncedRow: Profile | null = null;
+      try {
+        const { data: upserted } = await supabase
+          .from('profiles')
+          .upsert(
+            {
+              id: user.id,
+              full_name: trimmed,
+              role: profile?.role ?? 'superadmin',
+            },
+            { onConflict: 'id' }
+          )
+          .select('*')
+          .single();
+
+        if (upserted) {
+          syncedRow = upserted as Profile;
+        }
+      } catch {
+        // Metadata already persisted on auth.users; keep immediate state consistent
+      }
+
+      setProfile(
+        syncedRow ?? {
+          id: user.id,
+          full_name: trimmed,
+          role: profile?.role ?? 'superadmin',
+          created_at: profile?.created_at ?? new Date().toISOString(),
+        }
+      );
+    },
+    [profile?.created_at, profile?.role, user]
+  );
 
   useEffect(() => {
     if (!isSupabaseConfigured) {
@@ -140,10 +203,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setUser(currentSession?.user ?? null);
 
         if (currentSession?.user) {
-          const prof = await fetchAndVerifyProfile(
-            currentSession.user.id,
-            currentSession.user.email
-          );
+          const prof = await fetchAndVerifyProfile(currentSession.user);
           if (active) setProfile(prof);
         }
       } catch {
@@ -167,7 +227,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setUser(nextSession?.user ?? null);
 
       if (nextSession?.user) {
-        void fetchAndVerifyProfile(nextSession.user.id, nextSession.user.email)
+        void fetchAndVerifyProfile(nextSession.user)
           .then((prof) => {
             if (active) setProfile(prof);
           })
@@ -188,6 +248,39 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       subscription.unsubscribe();
     };
   }, [fetchAndVerifyProfile]);
+
+  useEffect(() => {
+    if (!isSupabaseConfigured || !user?.id) return;
+
+    const channel = supabase
+      .channel(`bdrnk-profile-${user.id}`)
+      .on(
+        'postgres_changes',
+        {
+          event: '*',
+          schema: 'public',
+          table: 'profiles',
+          filter: `id=eq.${user.id}`,
+        },
+        (payload) => {
+          if (payload.new && typeof payload.new === 'object' && 'full_name' in payload.new) {
+            const nextRow = payload.new as Profile;
+            setProfile((prev) => ({
+              id: nextRow.id || user.id,
+              full_name: nextRow.full_name?.trim() || prev?.full_name || 'Elvin müəllim',
+              role: nextRow.role || prev?.role || 'superadmin',
+              created_at: nextRow.created_at || prev?.created_at || new Date().toISOString(),
+              updated_at: nextRow.updated_at,
+            }));
+          }
+        }
+      )
+      .subscribe();
+
+    return () => {
+      void supabase.removeChannel(channel);
+    };
+  }, [user?.id]);
 
   const signIn = useCallback(
     async (email: string, password: string) => {
@@ -217,7 +310,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         throw new Error(getFriendlyErrorMessage(error, 'Giriş məlumatları yanlışdır.'));
       }
 
-      const prof = await fetchAndVerifyProfile(data.user.id, data.user.email);
+      const prof = await fetchAndVerifyProfile(data.user);
       writeThrottle({ failures: 0, lockedUntil: 0 });
       syncLockCountdown();
       setSession(data.session);
@@ -248,8 +341,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       signIn,
       signOut,
       refreshProfile,
+      updateProfileName,
     }),
-    [loading, lockRemainingSec, profile, refreshProfile, session, signIn, signOut, user]
+    [
+      loading,
+      lockRemainingSec,
+      profile,
+      refreshProfile,
+      session,
+      signIn,
+      signOut,
+      updateProfileName,
+      user,
+    ]
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

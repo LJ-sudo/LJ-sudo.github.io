@@ -1,10 +1,13 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import {
   CheckCircle2,
+  Copy,
   Database,
   HardDrive,
+  Images,
   KeyRound,
   Loader2,
+  Radio,
   RefreshCw,
   ShieldCheck,
   UserCheck,
@@ -14,11 +17,17 @@ import { toast } from 'sonner';
 import { useAuth } from '../context/AuthContext';
 import { useDashboardStats } from '../hooks/useDashboardStats';
 import { formatDateTimeAz } from '../lib/format';
-import { checkSupabaseHealth, getFriendlyErrorMessage, isSupabaseConfigured, supabase } from '../lib/supabase';
+import {
+  SQL_UPGRADE_SCRIPT,
+  checkSupabaseHealth,
+  getFriendlyErrorMessage,
+  isSupabaseConfigured,
+  supabase,
+} from '../lib/supabase';
 import type { ConnectionHealthResult } from '../types/database';
 
 export function SettingsPage() {
-  const { user, profile, refreshProfile } = useAuth();
+  const { user, profile, updateProfileName } = useAuth();
   const { metrics } = useDashboardStats();
 
   const [fullName, setFullName] = useState(profile?.full_name || 'Elvin müəllim');
@@ -53,25 +62,15 @@ export function SettingsPage() {
 
   async function handleProfileSave(e: FormEvent) {
     e.preventDefault();
-    if (!user || !isSupabaseConfigured) {
-      toast.error('Profil yeniləmək üçün aktiv Supabase sessiyası lazımdır.');
-      return;
-    }
     if (!fullName.trim()) {
-      toast.error('Ad və soyad boş ola bilməz.');
+      toast.error('Ad və müraciət boş ola bilməz.');
       return;
     }
 
     setSavingProfile(true);
     try {
-      const { error } = await supabase
-        .from('profiles')
-        .update({ full_name: fullName.trim() })
-        .eq('id', user.id);
-
-      if (error) throw error;
-      await refreshProfile();
-      toast.success('Profil məlumatları yeniləndi.');
+      await updateProfileName(fullName);
+      toast.success('Profil məlumatları dərhal yeniləndi!');
     } catch (err) {
       toast.error(getFriendlyErrorMessage(err, 'Profil yenilənə bilmədi.'));
     } finally {
@@ -108,12 +107,21 @@ export function SettingsPage() {
     }
   }
 
+  async function handleCopySql() {
+    try {
+      await navigator.clipboard.writeText(SQL_UPGRADE_SCRIPT);
+      toast.success('SQL skripti buferə kopyalandı! Supabase SQL Editor-da icra edə bilərsiniz.');
+    } catch {
+      toast.error('Kopyalama mümkün olmadı. Fayldan kopyalayın: 002_realtime_gallery_and_grants.sql');
+    }
+  }
+
   return (
     <div className="space-y-6">
       <div>
         <h2 className="text-lg font-display font-bold text-[#0D2B58]">Sistem Ayarları və Profil</h2>
         <p className="text-xs text-slate-500">
-          Admin hesabının təhlükəsizliyi, Supabase bağlantı diaqnostikası və sayt statistikası
+          Admin profili, şifrə dəyişikliyi, Supabase real-vaxt diaqnostikası və sayt statistikası
         </p>
       </div>
 
@@ -253,6 +261,16 @@ export function SettingsPage() {
                 icon: Database,
               },
               {
+                label: 'Qalereya Cədvəli (gallery_items)',
+                ok: health?.galleryTableOk ?? false,
+                icon: Images,
+              },
+              {
+                label: 'Real-Vaxt Sinxronizasiya Kanalı',
+                ok: health?.realtimeReady ?? false,
+                icon: Radio,
+              },
+              {
                 label: 'Storage Bucket: bdrnk-images (5 MB)',
                 ok: health?.imagesBucketOk ?? false,
                 icon: HardDrive,
@@ -279,7 +297,7 @@ export function SettingsPage() {
                     </span>
                   ) : (
                     <span className="inline-flex items-center gap-1 text-rose-600 font-semibold">
-                      <XCircle className="w-4 h-4" /> Bağlı deyil
+                      <XCircle className="w-4 h-4" /> Tələb olunur
                     </span>
                   )}
                 </div>
@@ -294,7 +312,7 @@ export function SettingsPage() {
           )}
         </section>
 
-        {/* Site Stats Summary */}
+        {/* Site Stats Summary + Realtime/Gallery SQL Upgrade */}
         <section className="bg-white p-6 rounded-2xl border border-slate-200 shadow-card space-y-4">
           <div>
             <h3 className="text-sm font-display font-bold text-[#0D2B58]">
@@ -308,10 +326,10 @@ export function SettingsPage() {
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs">
             {[
               { label: 'Xəbərlər', val: metrics.newsCount },
+              { label: 'Qalereya', val: metrics.galleryCount },
               { label: 'PDF Dərsliklər', val: metrics.libraryCount },
               { label: 'Memorandumlar', val: metrics.memorandumsCount },
               { label: 'Təcrübə Bazaları', val: metrics.internshipsCount },
-              { label: 'Qəbul İlləri', val: metrics.admissionsCount },
               { label: 'Cəmi Müraciət', val: metrics.totalMessagesCount },
             ].map((stat) => (
               <div
@@ -326,13 +344,21 @@ export function SettingsPage() {
             ))}
           </div>
 
-          <div className="p-3.5 rounded-xl bg-blue-50/70 border border-blue-200/80 text-xs text-[#0D2B58] space-y-1">
-            <p className="font-semibold">SQL Miqrasiya Faylı</p>
-            <p className="text-[11px] text-slate-600">
-              Cədvəlləri, RLS siyasətlərini və <code>bdrnk-images</code> /{' '}
-              <code>bdrnk-documents</code> bucket-lərini yaratmaq üçün{' '}
-              <code>admin-cms/supabase/migrations/001_initial_bdrnk_cms.sql</code> skriptini
-              Supabase SQL Editor-da icra edin.
+          <div className="p-4 rounded-xl bg-blue-50/80 border border-blue-200 text-xs text-[#0D2B58] space-y-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <p className="font-bold">Real-Vaxt, Qalereya və İcazə SQL Skripti</p>
+              <button
+                type="button"
+                onClick={() => void handleCopySql()}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-[#2563EB] hover:bg-blue-700"
+              >
+                <Copy className="w-3.5 h-3.5" /> SQL Skriptini Kopyala
+              </button>
+            </div>
+            <p className="text-[11px] text-slate-600 leading-relaxed">
+              <code>gallery_items</code> cədvəlini yaratmaq, bütün cədvəllərdə Real-Vaxt (Realtime)
+              və ictimai sayt sinxronizasiya icazələrini (<code>GRANT</code>) aktivləşdirmək üçün bu
+              skripti kopyalayıb Supabase <strong>SQL Editor</strong>-da bir dəfə icra edin.
             </p>
           </div>
         </section>

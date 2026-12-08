@@ -5,6 +5,7 @@ import {
   Briefcase,
   FileSignature,
   GraduationCap,
+  Images,
   LayoutDashboard,
   Lock,
   LogOut,
@@ -55,16 +56,33 @@ export function AdminLayout() {
     }
 
     void loadUnreadCount();
+
+    const channel = supabase
+      .channel('bdrnk-rt-layout-messages')
+      .on(
+        'postgres_changes',
+        { event: '*', schema: 'public', table: 'contact_messages' },
+        (payload) => {
+          void loadUnreadCount();
+          if (payload.eventType === 'INSERT') {
+            toast.info('Yeni müraciət daxil oldu!');
+          }
+        }
+      )
+      .subscribe();
+
     const timer = window.setInterval(() => void loadUnreadCount(), 30000);
     return () => {
       active = false;
       window.clearInterval(timer);
+      void supabase.removeChannel(channel);
     };
   }, [location.pathname]);
 
   const navItems: NavItem[] = [
     { to: '/', label: 'İdarəetmə Paneli', icon: LayoutDashboard },
     { to: '/news', label: 'Xəbərlər və Elanlar', icon: Newspaper },
+    { to: '/gallery', label: 'Qalereya (Tədbirlər)', icon: Images },
     { to: '/library', label: 'E-Kitabxana (PDF)', icon: BookOpen },
     { to: '/memorandums', label: 'Memorandumlar', icon: FileSignature },
     { to: '/internships', label: 'İstehsalat Təcrübəsi', icon: Briefcase },
@@ -73,7 +91,11 @@ export function AdminLayout() {
     { to: '/settings', label: 'Sistem Ayarları', icon: Settings },
   ];
 
-  const displayName = profile?.full_name?.trim() || 'Elvin müəllim';
+  const metaName =
+    typeof user?.user_metadata?.full_name === 'string' && user.user_metadata.full_name.trim()
+      ? user.user_metadata.full_name.trim()
+      : '';
+  const displayName = profile?.full_name?.trim() || metaName || 'Elvin müəllim';
   const initials = displayName
     .split(/\s+/)
     .slice(0, 2)
@@ -203,10 +225,10 @@ export function AdminLayout() {
             >
               <span
                 className={`w-1.5 h-1.5 rounded-full ${
-                  isSupabaseConfigured ? 'bg-emerald-500' : 'bg-amber-500'
+                  isSupabaseConfigured ? 'bg-emerald-500 animate-pulse' : 'bg-amber-500'
                 }`}
               />
-              {isSupabaseConfigured ? 'Sistem Aktivdir' : 'Demo / .env Gözlənilir'}
+              {isSupabaseConfigured ? 'Real-Vaxt Aktiv' : 'Demo / .env Gözlənilir'}
             </span>
 
             <div className="flex items-center gap-2.5 pl-2 border-l border-slate-200">

@@ -5,6 +5,7 @@ import { ProtectedRoute } from './components/ProtectedRoute';
 import { AuthProvider } from './context/AuthContext';
 import { AdmissionsPage } from './pages/AdmissionsPage';
 import { DashboardPage } from './pages/DashboardPage';
+import { GalleryPage } from './pages/GalleryPage';
 import { InternshipsPage } from './pages/InternshipsPage';
 import { LibraryPage } from './pages/LibraryPage';
 import { LoginPage } from './pages/LoginPage';
@@ -25,6 +26,7 @@ export default function App() {
             <Route element={<AdminLayout />}>
               <Route path="/" element={<DashboardPage />} />
               <Route path="/news" element={<NewsPage />} />
+              <Route path="/gallery" element={<GalleryPage />} />
               <Route path="/library" element={<LibraryPage />} />
               <Route path="/memorandums" element={<MemorandumsPage />} />
               <Route path="/internships" element={<InternshipsPage />} />

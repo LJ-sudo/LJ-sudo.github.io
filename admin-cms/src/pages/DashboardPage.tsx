@@ -3,6 +3,7 @@ import {
   ArrowRight,
   BookOpen,
   FileSignature,
+  Images,
   Mail,
   Newspaper,
   Plus,
@@ -34,6 +35,14 @@ export function DashboardPage() {
       to: '/library',
     },
     {
+      title: 'Qalereya (Media)',
+      value: metrics.galleryCount,
+      badge: `Tədbirlər & Foto`,
+      badgeTone: 'blue' as const,
+      icon: Images,
+      to: '/gallery',
+    },
+    {
       title: 'Memorandumlar',
       value: metrics.memorandumsCount,
       badge: 'Əməkdaşlıq',
@@ -58,7 +67,7 @@ export function DashboardPage() {
         <div>
           <h2 className="text-lg font-display font-bold text-[#0D2B58]">İdarəetmə Paneli</h2>
           <p className="text-xs text-slate-500">
-            Ümumi göstəricilər, son fəaliyyətlər və sürətli əməliyyatlar
+            Ümumi göstəricilər, real-vaxt fəaliyyətlər və sürətli əməliyyatlar
           </p>
         </div>
 
@@ -69,6 +78,13 @@ export function DashboardPage() {
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors shadow-sm"
           >
             <Plus className="w-3.5 h-3.5" /> Yeni Xəbər
+          </button>
+          <button
+            type="button"
+            onClick={() => navigate('/gallery', { state: { openCreate: true } })}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 transition-colors shadow-sm"
+          >
+            <Plus className="w-3.5 h-3.5" /> Yeni Qalereya
           </button>
           <button
             type="button"
@@ -97,7 +113,7 @@ export function DashboardPage() {
       </div>
 
       {/* Metrics Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
         {cards.map((card) => {
           const Icon = card.icon;
           return (
@@ -107,8 +123,8 @@ export function DashboardPage() {
               onClick={() => navigate(card.to)}
               className="text-left bg-white p-5 rounded-2xl border border-slate-200 shadow-card hover:shadow-elevated hover:border-blue-200 transition-all group"
             >
-              <div className="flex items-start justify-between gap-3">
-                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0D2B58] group-hover:bg-[#2563EB] group-hover:text-white flex items-center justify-center transition-colors">
+              <div className="flex items-start justify-between gap-2">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#0D2B58] group-hover:bg-[#2563EB] group-hover:text-white flex items-center justify-center transition-colors shrink-0">
                   <Icon className="w-5 h-5" />
                 </div>
                 <StatusBadge label={card.badge} tone={card.badgeTone} />
@@ -134,12 +150,11 @@ export function DashboardPage() {
 
       {/* Activity + Quick Inbox Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        {/* Recent Activity Table */}
         <section className="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden flex flex-col">
           <div className="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
             <div>
               <h3 className="text-sm font-display font-bold text-[#0D2B58]">Son Fəaliyyətlər</h3>
-              <p className="text-xs text-slate-500">Modullar üzrə ən son əlavə edilənlər</p>
+              <p className="text-xs text-slate-500">Modullar üzrə real-vaxt əlavələr</p>
             </div>
             <button
               type="button"
@@ -201,7 +216,6 @@ export function DashboardPage() {
           )}
         </section>
 
-        {/* Quick Message Inbox */}
         <section className="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden flex flex-col">
           <div className="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
             <div>
