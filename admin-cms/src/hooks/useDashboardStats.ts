@@ -4,6 +4,7 @@ import type {
   ActivityFeedItem,
   ContactMessage,
   DashboardMetrics,
+  GalleryItem,
   InternshipItem,
   LibraryItem,
   MemorandumItem,
@@ -18,6 +19,7 @@ const EMPTY_METRICS: DashboardMetrics = {
   memorandumsCount: 0,
   internshipsCount: 0,
   admissionsCount: 0,
+  galleryCount: 0,
   unreadMessagesCount: 0,
   totalMessagesCount: 0,
 };
@@ -29,14 +31,16 @@ export function useDashboardStats() {
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchDashboard = useCallback(async () => {
+  const fetchDashboard = useCallback(async (opts?: { silent?: boolean }) => {
     if (!isSupabaseConfigured) {
       setLoading(false);
       setError('Supabase bağlantısı konfiqurasiya edilməyib.');
       return;
     }
 
-    setLoading(true);
+    if (!opts?.silent) {
+      setLoading(true);
+    }
     setError(null);
 
     try {
@@ -50,12 +54,14 @@ export function useDashboardStats() {
         memTotal,
         intTotal,
         admTotal,
+        galTotal,
         msgTotal,
         msgUnread,
         latestNewsRes,
         latestLibRes,
         latestMemRes,
         latestIntRes,
+        latestGalRes,
         latestMsgRes,
       ] = await Promise.all([
         supabase.from('news').select('id', { count: 'exact', head: true }),
@@ -65,12 +71,14 @@ export function useDashboardStats() {
         supabase.from('memorandums').select('id', { count: 'exact', head: true }),
         supabase.from('internships').select('id', { count: 'exact', head: true }),
         supabase.from('admissions').select('id', { count: 'exact', head: true }),
+        supabase.from('gallery_items').select('id', { count: 'exact', head: true }),
         supabase.from('contact_messages').select('id', { count: 'exact', head: true }),
         supabase.from('contact_messages').select('id', { count: 'exact', head: true }).eq('is_read', false),
         supabase.from('news').select('*').order('created_at', { ascending: false }).limit(4),
         supabase.from('library').select('*').order('created_at', { ascending: false }).limit(3),
         supabase.from('memorandums').select('*').order('created_at', { ascending: false }).limit(3),
         supabase.from('internships').select('*').order('created_at', { ascending: false }).limit(2),
+        supabase.from('gallery_items').select('*').order('created_at', { ascending: false }).limit(3),
         supabase.from('contact_messages').select('*').order('created_at', { ascending: false }).limit(5),
       ]);
 
@@ -82,6 +90,7 @@ export function useDashboardStats() {
         memorandumsCount: memTotal.count ?? 0,
         internshipsCount: intTotal.count ?? 0,
         admissionsCount: admTotal.count ?? 0,
+        galleryCount: galTotal.error ? 0 : (galTotal.count ?? 0),
         totalMessagesCount: msgTotal.count ?? 0,
         unreadMessagesCount: msgUnread.count ?? 0,
       });
@@ -136,18 +145,67 @@ export function useDashboardStats() {
         });
       }
 
+      if (!latestGalRes.error) {
+        for (const g of (latestGalRes.data as GalleryItem[] | null) ?? []) {
+          feed.push({
+            id: `gal-${g.id}`,
+            module: 'Qalereya',
+            title: g.title,
+            statusLabel: g.is_published ? 'Yayında' : 'Qaralama',
+            isPublished: g.is_published,
+            createdAt: g.created_at,
+            route: '/gallery',
+          });
+        }
+      }
+
       feed.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
       setActivities(feed.slice(0, 8));
       setRecentMessages((latestMsgRes.data as ContactMessage[] | null) ?? []);
     } catch (err) {
       setError(getFriendlyErrorMessage(err, 'Statistika yüklənmədi.'));
     } finally {
-      setLoading(false);
+      if (!opts?.silent) {
+        setLoading(false);
+      }
     }
   }, []);
 
   useEffect(() => {
     void fetchDashboard();
+  }, [fetchDashboard]);
+
+  useEffect(() => {
+    if (!isSupabaseConfigured) return;
+
+    const channel = supabase
+      .channel('bdrnk-rt-dashboard')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'news' }, () => {
+        void fetchDashboard({ silent: true });
+      })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'library' }, () => {
+        void fetchDashboard({ silent: true });
+      })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'memorandums' }, () => {
+        void fetchDashboard({ silent: true });
+      })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'internships' }, () => {
+        void fetchDashboard({ silent: true });
+      })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'admissions' }, () => {
+        void fetchDashboard({ silent: true });
+      })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'gallery_items' }, () => {
+        void fetchDashboard({ silent: true });
+      })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'contact_messages' }, () => {
+        void fetchDashboard({ silent: true });
+      })
+      .subscribe();
+
+    return () => {
+      void supabase.removeChannel(channel);
+    };
   }, [fetchDashboard]);
 
   return {

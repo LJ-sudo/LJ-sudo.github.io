@@ -35,7 +35,7 @@ const INITIAL_FORM: NewsFormState = {
 
 export function NewsPage() {
   const location = useLocation();
-  const { items, loading, saving, createItem, updateItem, deleteItem } = useCrudTable<NewsItem>(
+  const { items, loading, saving, createItem, updateItem, togglePublished, deleteItem } = useCrudTable<NewsItem>(
     'news',
     { orderBy: 'date', ascending: false }
   );
@@ -246,10 +246,16 @@ export function NewsPage() {
                       {formatDateAz(item.date)}
                     </td>
                     <td className="py-3.5 px-4 whitespace-nowrap">
-                      <StatusBadge
-                        label={item.is_published ? 'Yayında' : 'Qaralama'}
-                        tone={item.is_published ? 'emerald' : 'amber'}
-                      />
+                      <button
+                        type="button"
+                        onClick={() => void togglePublished(item.id, !item.is_published)}
+                        title="Statusu dəyişmək üçün klikləyin"
+                      >
+                        <StatusBadge
+                          label={item.is_published ? 'Yayında' : 'Qaralama'}
+                          tone={item.is_published ? 'emerald' : 'amber'}
+                        />
+                      </button>
                     </td>
                     <td className="py-3.5 px-4 whitespace-nowrap text-right">
                       <div className="inline-flex items-center gap-1.5">

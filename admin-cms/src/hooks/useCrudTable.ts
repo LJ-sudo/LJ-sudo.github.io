@@ -18,35 +18,64 @@ export function useCrudTable<T extends { id: string }>(
   const [saving, setSaving] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchAll = useCallback(async () => {
-    if (!isSupabaseConfigured) {
-      setLoading(false);
-      setError('Supabase bağlantı açarları (.env) tənzimlənməyib.');
-      return;
-    }
+  const fetchAll = useCallback(
+    async (fetchOpts?: { silent?: boolean }) => {
+      if (!isSupabaseConfigured) {
+        setLoading(false);
+        setError('Supabase bağlantı açarları (.env) tənzimlənməyib.');
+        return;
+      }
 
-    setLoading(true);
-    setError(null);
-    try {
-      const { data, error: queryError } = await supabase
-        .from(tableName)
-        .select('*')
-        .order(orderBy, { ascending });
+      if (!fetchOpts?.silent) {
+        setLoading(true);
+      }
+      setError(null);
 
-      if (queryError) throw queryError;
-      setItems((data as T[]) ?? []);
-    } catch (err) {
-      const msg = getFriendlyErrorMessage(err, 'Məlumatlar yüklənərkən xəta baş verdi.');
-      setError(msg);
-      toast.error(msg);
-    } finally {
-      setLoading(false);
-    }
-  }, [ascending, orderBy, tableName]);
+      try {
+        const { data, error: queryError } = await supabase
+          .from(tableName)
+          .select('*')
+          .order(orderBy, { ascending });
+
+        if (queryError) throw queryError;
+        setItems((data as T[]) ?? []);
+      } catch (err) {
+        const msg = getFriendlyErrorMessage(err, 'Məlumatlar yüklənərkən xəta baş verdi.');
+        setError(msg);
+        if (!fetchOpts?.silent) {
+          toast.error(msg);
+        }
+      } finally {
+        if (!fetchOpts?.silent) {
+          setLoading(false);
+        }
+      }
+    },
+    [ascending, orderBy, tableName]
+  );
 
   useEffect(() => {
     void fetchAll();
   }, [fetchAll]);
+
+  useEffect(() => {
+    if (!isSupabaseConfigured) return;
+
+    const channel = supabase
+      .channel(`bdrnk-rt-${tableName}`)
+      .on(
+        'postgres_changes',
+        { event: '*', schema: 'public', table: tableName },
+        () => {
+          void fetchAll({ silent: true });
+        }
+      )
+      .subscribe();
+
+    return () => {
+      void supabase.removeChannel(channel);
+    };
+  }, [fetchAll, tableName]);
 
   const createItem = useCallback(
     async (payload: Omit<T, 'id' | 'created_at' | 'updated_at'>): Promise<T | null> => {
@@ -60,7 +89,7 @@ export function useCrudTable<T extends { id: string }>(
 
         if (insertError) throw insertError;
         const created = data as T;
-        setItems((prev) => [created, ...prev]);
+        setItems((prev) => [created, ...prev.filter((row) => row.id !== created.id)]);
         toast.success('Məlumat uğurla əlavə edildi.');
         return created;
       } catch (err) {
@@ -101,6 +130,16 @@ export function useCrudTable<T extends { id: string }>(
     [tableName]
   );
 
+  const togglePublished = useCallback(
+    async (id: string, nextValue: boolean): Promise<boolean> => {
+      const res = await updateItem(id, { is_published: nextValue } as unknown as Partial<
+        Omit<T, 'id' | 'created_at'>
+      >);
+      return Boolean(res);
+    },
+    [updateItem]
+  );
+
   const deleteItem = useCallback(
     async (id: string): Promise<boolean> => {
       setSaving(true);
@@ -129,6 +168,7 @@ export function useCrudTable<T extends { id: string }>(
     fetchAll,
     createItem,
     updateItem,
+    togglePublished,
     deleteItem,
   };
 }

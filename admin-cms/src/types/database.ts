@@ -2,6 +2,8 @@ export type LanguageCode = 'AZ' | 'RU' | 'EN';
 export type NewsCategory = 'Xəbər' | 'Elan' | 'Tədbir';
 export type AdmissionStatus = 'Aktiv' | 'Arxiv' | 'Qaralama';
 export type UserRole = 'superadmin' | 'editor';
+export type GalleryCategory = 'events' | 'exam' | 'rooms' | 'study';
+export type GalleryMediaType = 'image' | 'video';
 
 export interface Profile {
   id: string;
@@ -80,6 +82,21 @@ export interface AdmissionItem {
   updated_at?: string;
 }
 
+export interface GalleryItem {
+  id: string;
+  title: string;
+  category: GalleryCategory;
+  media_type: GalleryMediaType;
+  media_url: string;
+  poster_url: string | null;
+  badge: string | null;
+  language: LanguageCode;
+  event_date: string;
+  is_published: boolean;
+  created_at: string;
+  updated_at?: string;
+}
+
 export interface ContactMessage {
   id: string;
   sender_name: string;
@@ -97,6 +114,7 @@ export type CmsTableName =
   | 'memorandums'
   | 'internships'
   | 'admissions'
+  | 'gallery_items'
   | 'contact_messages';
 
 export interface ConnectionHealthResult {
@@ -104,6 +122,8 @@ export interface ConnectionHealthResult {
   authOk: boolean;
   dbOk: boolean;
   dbLatencyMs: number | null;
+  galleryTableOk: boolean;
+  realtimeReady: boolean;
   imagesBucketOk: boolean;
   documentsBucketOk: boolean;
   checkedAt: string;
@@ -118,13 +138,14 @@ export interface DashboardMetrics {
   memorandumsCount: number;
   internshipsCount: number;
   admissionsCount: number;
+  galleryCount: number;
   unreadMessagesCount: number;
   totalMessagesCount: number;
 }
 
 export interface ActivityFeedItem {
   id: string;
-  module: 'Xəbərlər' | 'Kitabxana' | 'Memorandumlar' | 'Təcrübə';
+  module: 'Xəbərlər' | 'Kitabxana' | 'Memorandumlar' | 'Təcrübə' | 'Qalereya';
   title: string;
   statusLabel: string;
   isPublished: boolean;

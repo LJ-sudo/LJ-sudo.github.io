@@ -57,10 +57,10 @@ const i18n = {
     science_stat_indexed: "Xarici & Respublika",
     science_tab_all: "Bütün Nəşrlər (26)",
     dept_neqliyyat: "Nəqliyyat və rabitə",
-    science_tab_textbooks: "📚 Dərslik və Dərs Vəsaitləri (8)",
-    science_tb_kicker: "🏛️ RƏSMİ QEYDİYYAT REYESTRİ · 2025/2026 – 2026/2027",
+    science_tab_textbooks: "📚 Dərslik və Dərs Vəsaitləri (13)",
+    science_tb_kicker: "🏛️ RƏSMİ QEYDİYYAT REYESTRİ · 2022 – 2026",
     science_tb_title: "Kollec Əməkdaşlarının Nəşr Olunan Dərslik və Dərs Vəsaitləri",
-    science_tb_desc: "Azərbaycan Respublikası Elm və Təhsil Nazirliyinin müvafiq qrifləri ilə təsdiq olunmuş və Bakı Dövlət Rabitə və Nəqliyyat Kolleci əməkdaşları tərəfindən 2025/2026 və 2026/2027-ci tədris illərində nəşr edilmiş rəsmi dərsliklər və tədris vəsaitlərinin tam dövlət reyestri.",
+    science_tb_desc: "Azərbaycan Respublikası Elm və Təhsil Nazirliyinin müvafiq qrifləri ilə təsdiq olunmuş və Bakı Dövlət Rabitə və Nəqliyyat Kolleci əməkdaşları tərəfindən 2022–2026-cı illərdə nəşr edilmiş rəsmi dərsliklər və tədris vəsaitlərinin tam dövlət reyestri.",
     science_tb_view_cards: "Kartlar",
     science_tb_view_table: "Rəsmi Cədvəl",
     science_tb_filter_derslik: "Qrifli Dərsliklər",
@@ -1264,7 +1264,7 @@ const i18n = {
     sub_sci_open: "👩‍🏫 Açıq dərslər",
     sub_lib_books: "📘 Dərsliklər və Dərs Vəsaitləri (51)",
     sub_lib_lectures: "📖 Metodiki Materiallar & Mühazirələr (48)",
-    sub_lib_textbooks: "🔬 Qrifli Dərslik Reyestri (8) →",
+    sub_lib_textbooks: "🔬 Qrifli Dərslik Reyestri (13) →",
     sub_lec_open: "✨ Rəsmi Açıq Dərslər (8 Dərs)",
     sub_lec_studio: "🎬 Video Mühazirələr Studiyası",
     sub_lec_depts: "👩‍🏫 Fənn Bölmələri (18)",
@@ -1480,9 +1480,9 @@ const i18n = {
     edu_hub3_t: "Video Dərslər və Açıq Dərs Studiyası",
     edu_hub3_d: "Fənn birləşmələri üzrə 18 rəsmi video mühazirə, açıq dərs nümunələri və interaktiv təlim materialları.",
     edu_hub3_a: "Video Dərslərə Keç →",
-    science_tb_val1: "4 Dərslik",
+    science_tb_val1: "9 Dərslik",
     science_tb_val2: "4 Dərs Vəsaiti",
-    science_tb_val3: "11 Müəllif",
+    science_tb_val3: "17 Müəllif",
     science_tb_entity: "🏛️ BDRNK Publik hüquqi şəxs",
     sci_conf_cta: "💼 Sənaye Tərəfdaşlığı Konfransı →",
     sci_open_cta: "🎬 Video Dərslər Studiyasına Keç →",
@@ -1496,7 +1496,7 @@ const i18n = {
     lib_badge_40_lec: "48 Mühazirə",
     lib_badge_80_books: "51 Kitab",
     lib_switch_science_reg: "Elm və Nəşrlər Reyestri",
-    lib_badge_8_approved: "8 Qrifli Nəşr",
+    lib_badge_8_approved: "13 Rəsmi Nəşr",
     lib_fbk_all: "Bütün İstiqamətlər",
     lib_fbk_4: "Elektronika, Rabitə və Metrologiya",
     lib_fbk_5: "Nəqliyyat və Materialşünaslıq",
@@ -1690,10 +1690,10 @@ const i18n = {
     science_stat_indexed: "International & National",
     science_tab_all: "All Publications (26)",
     dept_neqliyyat: "Transport & Communications",
-    science_tab_textbooks: "📚 Textbooks & Study Guides (8)",
-    science_tb_kicker: "🏛️ OFFICIAL REGISTRY · 2025/2026 – 2026/2027",
+    science_tab_textbooks: "📚 Textbooks & Study Guides (13)",
+    science_tb_kicker: "🏛️ OFFICIAL REGISTRY · 2022 – 2026",
     science_tb_title: "Textbooks and Study Guides Published by College Faculty",
-    science_tb_desc: "Official state register of textbooks and study guides approved by the Ministry of Science and Education of the Republic of Azerbaijan and published by the faculty of Baku State College of Communications and Transport for the 2025/2026 and 2026/2027 academic years.",
+    science_tb_desc: "Official state register of textbooks and study guides approved by the Ministry of Science and Education of the Republic of Azerbaijan and published by the faculty of Baku State College of Communications and Transport (2022–2026).",
     science_tb_view_cards: "Cards",
     science_tb_view_table: "Official Table",
     science_tb_filter_derslik: "Approved Textbooks",
@@ -2890,7 +2890,7 @@ const i18n = {
     sub_sci_open: "👩‍🏫 Open Lessons",
     sub_lib_books: "📘 Textbooks & Manuals (51)",
     sub_lib_lectures: "📖 Methodical Guides & Lectures (48)",
-    sub_lib_textbooks: "🔬 Approved Textbooks Registry (8) →",
+    sub_lib_textbooks: "🔬 Approved Textbooks Registry (13) →",
     sub_lec_open: "✨ Official Open Lessons (8 Lessons)",
     sub_lec_studio: "🎬 Video Lecture Studio",
     sub_lec_depts: "👩‍🏫 Subject Divisions (18)",
@@ -3106,9 +3106,9 @@ const i18n = {
     edu_hub3_t: "Video Lessons & Open Class Studio",
     edu_hub3_d: "18 official video lectures, open lesson demonstrations, and interactive learning materials across subject commissions.",
     edu_hub3_a: "Go to Video Lessons →",
-    science_tb_val1: "4 Textbooks",
+    science_tb_val1: "9 Textbooks",
     science_tb_val2: "4 Study Guides",
-    science_tb_val3: "11 Authors",
+    science_tb_val3: "17 Authors",
     science_tb_entity: "🏛️ BDRNK Public Legal Entity",
     sci_conf_cta: "💼 Industry Partnership Conference →",
     sci_open_cta: "🎬 Go to Video Lessons Studio →",
@@ -3122,7 +3122,7 @@ const i18n = {
     lib_badge_40_lec: "48 Lectures",
     lib_badge_80_books: "51 Books",
     lib_switch_science_reg: "Science & Publications Registry",
-    lib_badge_8_approved: "8 Approved Editions",
+    lib_badge_8_approved: "13 Approved Editions",
     lib_fbk_all: "All Disciplines",
     lib_fbk_4: "Electronics, Telecom & Metrology",
     lib_fbk_5: "Transport & Materials Science",
@@ -3311,10 +3311,10 @@ const i18n = {
     science_stat_indexed: "Международные и Респ.",
     science_tab_all: "Все публикации (26)",
     dept_neqliyyat: "Транспорт и связь",
-    science_tab_textbooks: "📚 Учебники и Учебные Пособия (8)",
-    science_tb_kicker: "🏛️ ОФИЦИАЛЬНЫЙ РЕЕСТР · 2025/2026 – 2026/2027",
+    science_tab_textbooks: "📚 Учебники и Учебные Пособия (13)",
+    science_tb_kicker: "🏛️ ОФИЦИАЛЬНЫЙ РЕЕСТР · 2022 – 2026",
     science_tb_title: "Учебники и учебные пособия, изданные сотрудниками колледжа",
-    science_tb_desc: "Официальный государственный реестр учебников и учебных пособий, утвержденных соответствующими грифами Министерства науки и образования Азербайджанской Республики и изданных сотрудниками Бакинского государственного колледжа связи и транспорта в 2025/2026 и 2026/2027 учебных годах.",
+    science_tb_desc: "Официальный государственный реестр учебников и учебных пособий, утвержденных соответствующими грифами Министерства науки и образования Азербайджанской Республики и изданных сотрудниками Бакинского государственного колледжа связи и транспорта (2022–2026).",
     science_tb_view_cards: "Карточки",
     science_tb_view_table: "Официальная Таблица",
     science_tb_filter_derslik: "Учебники с грифом",
@@ -4515,7 +4515,7 @@ const i18n = {
     sub_sci_open: "👩‍🏫 Открытые уроки",
     sub_lib_books: "📘 Учебники и пособия (51)",
     sub_lib_lectures: "📖 Методические материалы и лекции (48)",
-    sub_lib_textbooks: "🔬 Реестр грифованных учебников (8) →",
+    sub_lib_textbooks: "🔬 Реестр грифованных учебников (13) →",
     sub_lec_open: "✨ Официальные открытые уроки (8)",
     sub_lec_studio: "🎬 Студия видеолекций",
     sub_lec_depts: "👩‍🏫 Предметные отделения (18)",
@@ -4731,9 +4731,9 @@ const i18n = {
     edu_hub3_t: "Студия видеоуроков и открытых уроков",
     edu_hub3_d: "18 официальных видеолекций по предметам, открытые уроки и интерактивные учебные материалы.",
     edu_hub3_a: "Перейти к видеоурокам →",
-    science_tb_val1: "4 учебника",
+    science_tb_val1: "9 учебников",
     science_tb_val2: "4 пособия",
-    science_tb_val3: "11 авторов",
+    science_tb_val3: "17 авторов",
     science_tb_entity: "🏛️ БГКСТ ЮЛПП",
     sci_conf_cta: "💼 Конференция индустриального партнёрства →",
     sci_open_cta: "🎬 В студию видеоуроков →",
@@ -4747,7 +4747,7 @@ const i18n = {
     lib_badge_40_lec: "48 лекций",
     lib_badge_80_books: "51 книга",
     lib_switch_science_reg: "Реестр науки и изданий",
-    lib_badge_8_approved: "8 изданий с грифом",
+    lib_badge_8_approved: "13 официальных изданий",
     lib_fbk_all: "Все направления",
     lib_fbk_4: "Электроника, связь и метрология",
     lib_fbk_5: "Транспорт и материаловедение",
@@ -11862,6 +11862,8 @@ function initLibraryModule() {
   });
 
   renderBooks(libraryData);
+  window.__bdrnkLibraryData = libraryData;
+  window.__bdrnkRefreshLibrary = applyFilter;
 
   document.addEventListener("languageChanged", applyFilter);
 
@@ -13701,6 +13703,15 @@ function initForm() {
 
     const trackingId = generateTrackingId();
 
+    if (typeof window.__bdrnkSendContactToCms === "function") {
+      window.__bdrnkSendContactToCms({
+        sender_name: nameVal,
+        email: emailVal,
+        phone: phoneVal || null,
+        message: `[${trackingId} · ${roleVal} · ${deptVal}] ${messageVal}`,
+      });
+    }
+
     const submitViaHiddenIframe = () => {
       try {
         form.target = "cf_hidden_iframe";
@@ -14280,6 +14291,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     renderNews();
     window.openNewsReader = openNewsReader;
+    window.__bdrnkNewsData = newsData;
+    window.__bdrnkRefreshNews = renderNews;
 
     // Re-render on language and theme change
     document.addEventListener("themeChanged", renderNews);
@@ -15094,6 +15107,7 @@ function initGalleryModule() {
 
   // ─── Open / Close Panel ──────────────────────────────────────────────
   function openPanel(cat) {
+    window.__bdrnkActiveGalleryCat = cat;
     const meta = catMeta[cat] || {};
     const items = galleryData[cat] || [];
 
@@ -15322,6 +15336,7 @@ function initGalleryModule() {
   }
 
   function closePanel() {
+    window.__bdrnkActiveGalleryCat = null;
     const ox = overlay._irisX ?? window.innerWidth / 2;
     const oy = overlay._irisY ?? window.innerHeight / 2;
     const r = Math.hypot(
@@ -15680,6 +15695,8 @@ function initGalleryModule() {
   // Expose Cinema Lightbox for universal high-res modal view
   window.openCinemaLightbox = openCinemaLightbox;
   window.galleryData = galleryData;
+  window.__bdrnkRefreshGalleryCounts = updateGalleryCounts;
+  window.__bdrnkOpenGalleryPanel = openPanel;
 }
 
 function initTicker() {
@@ -28466,7 +28483,7 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
       title_az: "Riyaziyyat",
       title_en: "Mathematics",
       title_ru: "Математика",
-      authors_az: "Suzanna Alıyeva Mirzalı",
+      authors_az: "Susanna Alıyeva Mirzalı",
       authors_en: "Susanna Aliyeva Mirzali",
       authors_ru: "Сусанна Алиева Мирзалы гызы",
       roles_az: "Müəllim / Ümumtəhsil fənn birləşməsi",
@@ -28621,6 +28638,121 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
       dept_ru: "ФБК информатики",
       icon: "💻",
       year: "2026"
+    },
+    {
+      no: 9,
+      title_az: "Kompüter şəbəkələri",
+      title_en: "Computer Networks",
+      title_ru: "Компьютерные сети",
+      authors_az: "S.U. İbrahimova",
+      authors_en: "S.U. Ibrahimova",
+      authors_ru: "С.У. Ибрагимова",
+      roles_az: "Müəllim / İnformatika və kompüter sistemləri",
+      roles_en: "Teacher / Informatics & Computer Systems",
+      roles_ru: "Преподаватель / Информатика и компьютерные системы",
+      type_az: "Dərslik",
+      type_en: "Textbook",
+      type_ru: "Учебник",
+      type_code: "derslik",
+      qrif: "3-29/3-2-701F/2025",
+      qrif_badge: "Qrifli Rəsmi Dərslik",
+      dept_az: "İnformatika və kompüter sistemləri",
+      dept_en: "Informatics & Computer Systems",
+      dept_ru: "Информатика и компьютерные системы",
+      icon: "🌐",
+      year: "2026"
+    },
+    {
+      no: 10,
+      title_az: "Azərbaycan tarixi",
+      title_en: "History of Azerbaijan",
+      title_ru: "История Азербайджана",
+      authors_az: "Səidə Quliyeva Novruz qızı",
+      authors_en: "Saida Guliyeva Novruz",
+      authors_ru: "Саида Гулиева Новруз гызы",
+      roles_az: "Şöbə müdiri · Müəllim / Tarix və humanitar fənlər",
+      roles_en: "Department Head · Teacher / History & Humanities",
+      roles_ru: "Зав. отделом · Преподаватель / История и гуманитарные науки",
+      type_az: "Dərslik",
+      type_en: "Textbook",
+      type_ru: "Учебник",
+      type_code: "derslik",
+      qrif: "3-29/3-2-586 F/2024",
+      qrif_badge: "Qrifli Rəsmi Dərslik",
+      dept_az: "Tarix və humanitar fənlər",
+      dept_en: "History & Humanities",
+      dept_ru: "История и гуманитарные науки",
+      icon: "🏛️",
+      year: "2024"
+    },
+    {
+      no: 11,
+      title_az: "Texniki mexanikanın əsasları",
+      title_en: "Fundamentals of Technical Mechanics",
+      title_ru: "Основы технической механики",
+      authors_az: "Bəxtiyar Bəxtiyarov, Yeganə Əliyeva",
+      authors_en: "Bakhtiyar Bakhtiyarov, Yegana Aliyeva",
+      authors_ru: "Бахтияр Бахтияров, Егана Алиева",
+      roles_az: "1. BDRNK əməkdaşı · 2. Nəqliyyat şöbəsinin müdiri",
+      roles_en: "1. BDRNK Faculty · 2. Head of Transport Department",
+      roles_ru: "1. Сотрудник БГКСТ · 2. Зав. отделом транспорта",
+      type_az: "Dərslik",
+      type_en: "Textbook",
+      type_ru: "Учебник",
+      type_code: "derslik",
+      qrif: "3-29/3-2-22F/2023/6",
+      qrif_badge: "Qrifli Rəsmi Dərslik",
+      dept_az: "Ümumtexniki və nəqliyyat",
+      dept_en: "General Engineering & Transport",
+      dept_ru: "Общая техника и транспорт",
+      icon: "⚙️",
+      year: "2023"
+    },
+    {
+      no: 12,
+      title_az: "Kompüter şəbəkələri",
+      title_en: "Computer Networks",
+      title_ru: "Компьютерные сети",
+      authors_az: "Gülnarə Əliyeva",
+      authors_en: "Gulnara Aliyeva",
+      authors_ru: "Гюльнара Алиева",
+      roles_az: "Müəllim / İnformatika və kompüter sistemləri",
+      roles_en: "Teacher / Informatics & Computer Systems",
+      roles_ru: "Преподаватель / Информатика и компьютерные системы",
+      type_az: "Dərslik",
+      type_en: "Textbook",
+      type_ru: "Учебник",
+      type_code: "derslik",
+      qrif: "F-697 (08.12.2022)",
+      qrif_badge: "Qrifli Rəsmi Dərslik",
+      dept_az: "İnformatika və kompüter sistemləri",
+      dept_en: "Informatics & Computer Systems",
+      dept_ru: "Информатика и компьютерные системы",
+      icon: "🖥️",
+      year: "2022"
+    },
+    {
+      no: 13,
+      title_az: "İnformasiya texnologiyaları",
+      title_en: "Information Technologies",
+      title_ru: "Информационные технологии",
+      authors_az: "Leyla Mahmudbəyli, Nərmin Mustafayeva",
+      authors_en: "Leyla Mahmudbayli, Narmin Mustafayeva",
+      authors_ru: "Лейла Махмудбейли, Нармин Мустафаева",
+      roles_az: "Müəllimlər / İnformatika və kompüter sistemləri",
+      roles_en: "Teachers / Informatics & Computer Systems",
+      roles_ru: "Преподаватели / Информатика и компьютерные системы",
+      type_az: "Dərslik",
+      type_en: "Textbook",
+      type_ru: "Учебник",
+      type_code: "derslik",
+      qrif: "F-623 (26.10.2022)",
+      qrif_badge: "Qrifli Rəsmi Dərslik",
+      dept_az: "İnformatika və kompüter sistemləri",
+      dept_en: "Informatics & Computer Systems",
+      dept_ru: "Информатика и компьютерные системы",
+      icon: "💾",
+      year: "2022"
     }
   ];
 

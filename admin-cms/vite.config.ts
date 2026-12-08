@@ -6,6 +6,7 @@ import { resolve } from 'node:path';
 const SUB_ROUTES = [
   'login',
   'news',
+  'gallery',
   'library',
   'memorandums',
   'internships',
