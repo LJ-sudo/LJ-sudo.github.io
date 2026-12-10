@@ -332,28 +332,233 @@
       if (memRows) syncMemorandums(memRows);
       if (intRows) syncInternships(intRows);
       if (admRows) syncAdmissions(admRows);
+      if (typeof window.__bdrnkSyncLocalRequestStatuses === "function") {
+        void window.__bdrnkSyncLocalRequestStatuses();
+      }
     } finally {
       isSyncing = false;
     }
   }
 
-  window.__bdrnkSendContactToCms = async function (payload) {
+  function getCurrentUiLang() {
+    return (typeof window.currentLang === "string" && window.currentLang) ||
+      document.documentElement.getAttribute("lang") ||
+      "az";
+  }
+
+  window.__bdrnkFormatContactStatus = function (status, lang) {
+    const l = lang || getCurrentUiLang();
+    const st = String(status || "pending").toLowerCase();
+    const map = {
+      accepted: {
+        az: "Müraciətiniz qəbul edildi",
+        en: "Your request has been accepted",
+        ru: "Ваше обращение принято",
+        color: "#2563eb",
+      },
+      replied: {
+        az: "Müraciətiniz cavablandırıldı",
+        en: "Your request has been answered",
+        ru: "Получен ответ на ваше обращение",
+        color: "#10b981",
+      },
+      rejected: {
+        az: "Müraciətiniz rədd edildi",
+        en: "Your request was declined",
+        ru: "Ваше обращение отклонено",
+        color: "#e11d48",
+      },
+      pending: {
+        az: "Qeydiyyata alındı · Baxılma mərhələsində",
+        en: "Registered · Under departmental review",
+        ru: "Зарегистрировано · На рассмотрении",
+        color: "#d97706",
+      },
+    };
+    const entry = map[st] || map.pending;
+    return {
+      status: st,
+      label: entry[l] || entry.az,
+      color: entry.color,
+    };
+  };
+
+  window.__bdrnkCheckContactStatus = async function (code) {
+    const normalized = String(code || "").trim().toUpperCase();
+    if (!normalized) return null;
     try {
-      await fetch(`${REST_BASE}/contact_messages`, {
+      const res = await fetch(`${REST_BASE}/rpc/get_contact_status`, {
+        method: "POST",
+        headers: {
+          apikey: SUPABASE_KEY,
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        cache: "no-store",
+        body: JSON.stringify({ p_tracking_code: normalized }),
+      });
+      if (!res.ok) return null;
+      const data = await res.json();
+      if (!Array.isArray(data)) return null;
+      if (data.length === 0) return { found: false };
+      return { found: true, ...data[0] };
+    } catch {
+      return null;
+    }
+  };
+
+  function showStatusNotificationToast(rec) {
+    const lang = getCurrentUiLang();
+    const fmt = window.__bdrnkFormatContactStatus(rec.status, lang);
+    const existing = document.getElementById("bdrnk-status-toast");
+    if (existing) existing.remove();
+
+    const titleText =
+      lang === "en"
+        ? "Request Status Updated"
+        : lang === "ru"
+          ? "Статус обращения обновлён"
+          : "Müraciətiniz üzrə yenilik";
+    const viewBtnText =
+      lang === "en" ? "View Status" : lang === "ru" ? "Открыть статус" : "Statusa bax";
+
+    const toast = document.createElement("div");
+    toast.id = "bdrnk-status-toast";
+    toast.setAttribute("role", "status");
+    toast.style.cssText =
+      "position:fixed;bottom:22px;right:22px;z-index:99999;max-width:360px;width:calc(100vw - 32px);background:#0a1d37;color:#ffffff;border:1px solid rgba(207,169,94,0.45);border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px rgba(4,12,24,0.45);font-family:inherit;font-size:13px;line-height:1.45;";
+
+    const replyPreview = rec.admin_reply
+      ? `<div style="margin-top:6px;padding:7px 9px;border-radius:8px;background:rgba(255,255,255,0.07);color:#e2e8f0;font-size:12px;max-height:72px;overflow:hidden;">${escapeHtml(
+          String(rec.admin_reply).slice(0, 140)
+        )}${String(rec.admin_reply).length > 140 ? "..." : ""}</div>`
+      : "";
+
+    toast.innerHTML = `
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;">
+        <div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:#f3d284;">🔔 ${escapeHtml(titleText)}</div>
+          <div style="font-weight:700;margin-top:2px;">${escapeHtml(rec.id)}</div>
+          <div style="margin-top:4px;font-weight:700;color:${fmt.color};">● ${escapeHtml(fmt.label)}</div>
+        </div>
+        <button type="button" data-toast-close style="background:transparent;border:none;color:#94a3b8;font-size:18px;line-height:1;cursor:pointer;padding:2px 4px;" aria-label="Bağla">×</button>
+      </div>
+      ${replyPreview}
+      <div style="margin-top:10px;display:flex;justify-content:flex-end;">
+        <button type="button" data-toast-view style="background:#cfa95e;color:#08182e;border:none;border-radius:8px;padding:6px 12px;font-size:12px;font-weight:700;cursor:pointer;">${escapeHtml(viewBtnText)} →</button>
+      </div>
+    `;
+
+    toast.querySelector("[data-toast-close]")?.addEventListener("click", () => toast.remove());
+    toast.querySelector("[data-toast-view]")?.addEventListener("click", () => {
+      toast.remove();
+      if (typeof window.switchWorkspaceTab === "function") {
+        window.switchWorkspaceTab("contact", { scrollToTop: false, updateUrl: true, focusAnchor: "request-tracker-form" });
+      }
+      setTimeout(() => {
+        const inp = document.getElementById("request-tracker-input");
+        const frm = document.getElementById("request-tracker-form");
+        if (inp) inp.value = rec.id;
+        if (frm) frm.dispatchEvent(new Event("submit", { cancelable: true }));
+      }, 220);
+    });
+
+    document.body.appendChild(toast);
+  }
+
+  window.__bdrnkSyncLocalRequestStatuses = async function () {
+    let list = [];
+    try {
+      list = JSON.parse(localStorage.getItem("bdrnk_requests_v1") || "[]");
+    } catch {
+      return;
+    }
+    if (!Array.isArray(list) || list.length === 0) return;
+
+    let changed = false;
+    let notifyTarget = null;
+    const checkCount = Math.min(list.length, 5);
+
+    for (let i = 0; i < checkCount; i++) {
+      const rec = list[i];
+      if (!rec || !rec.id) continue;
+      const remote = await window.__bdrnkCheckContactStatus(rec.id);
+      if (!remote || !remote.found) continue;
+
+      const nextStatus = remote.status || "pending";
+      const nextReply = remote.admin_reply || "";
+      const nextKey = `${nextStatus}|${nextReply}`;
+      const prevKey = rec.__lastNotifiedKey || "pending|";
+
+      if (rec.status !== nextStatus || (rec.admin_reply || "") !== nextReply || rec.__lastNotifiedKey !== nextKey) {
+        changed = true;
+      }
+
+      rec.status = nextStatus;
+      rec.admin_reply = nextReply;
+      rec.replied_at = remote.replied_at || rec.replied_at || null;
+      if (remote.department) rec.dept = remote.department;
+      rec.status_az = window.__bdrnkFormatContactStatus(nextStatus, "az").label;
+      rec.status_en = window.__bdrnkFormatContactStatus(nextStatus, "en").label;
+      rec.status_ru = window.__bdrnkFormatContactStatus(nextStatus, "ru").label;
+
+      if (nextKey !== prevKey && (nextStatus !== "pending" || Boolean(nextReply))) {
+        notifyTarget = rec;
+      }
+      rec.__lastNotifiedKey = nextKey;
+    }
+
+    if (changed) {
+      try {
+        localStorage.setItem("bdrnk_requests_v1", JSON.stringify(list.slice(0, 20)));
+      } catch {}
+      if (typeof window.__bdrnkRenderEcabinetRequests === "function") {
+        window.__bdrnkRenderEcabinetRequests();
+      }
+    }
+    if (notifyTarget) {
+      showStatusNotificationToast(notifyTarget);
+    }
+  };
+
+  window.__bdrnkSendContactToCms = async function (payload) {
+    const fullBody = {
+      sender_name: payload.sender_name,
+      email: payload.email,
+      phone: payload.phone || null,
+      message: payload.message,
+      tracking_code: payload.tracking_code || null,
+      department: payload.department || null,
+      is_read: false,
+    };
+    try {
+      const res = await fetch(`${REST_BASE}/contact_messages`, {
         method: "POST",
         headers: {
           apikey: SUPABASE_KEY,
           "Content-Type": "application/json",
           Prefer: "return=minimal",
         },
-        body: JSON.stringify({
-          sender_name: payload.sender_name,
-          email: payload.email,
-          phone: payload.phone || null,
-          message: payload.message,
-          is_read: false,
-        }),
+        body: JSON.stringify(fullBody),
       });
+      if (!res.ok) {
+        // Fallback if migration 003 columns are not applied yet
+        await fetch(`${REST_BASE}/contact_messages`, {
+          method: "POST",
+          headers: {
+            apikey: SUPABASE_KEY,
+            "Content-Type": "application/json",
+            Prefer: "return=minimal",
+          },
+          body: JSON.stringify({
+            sender_name: payload.sender_name,
+            email: payload.email,
+            phone: payload.phone || null,
+            message: payload.message,
+            is_read: false,
+          }),
+        });
+      }
     } catch {
       // Non-fatal fallback: FormSubmit still delivers email
     }

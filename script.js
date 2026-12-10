@@ -1282,7 +1282,7 @@ const i18n = {
     sub_cert_t: "🎖️ Beynəlxalq sertifikatlar (Fəxri əməkdaşlar)",
     sub_cert_award: "🏆 Mükafatlar və diplomlar (24 Sənəd)",
     sub_cert_pdf: "📥 PDF Arxiv",
-    sub_news_list: "📰 Rəsmi xəbərlər və elanlar (118)",
+    sub_news_list: "📰 Rəsmi xəbərlər və elanlar (119)",
     sub_news_gal: "📸 Tədbirlər · Foto & Video Qalereya",
     sub_cnt_form: "📩 Elektron müraciət",
     sub_cnt_map: "📞 Əlaqə və xəritə",
@@ -2908,7 +2908,7 @@ const i18n = {
     sub_cert_t: "🎖️ International Certificates (Honored Staff)",
     sub_cert_award: "🏆 Awards & Diplomas (24 Documents)",
     sub_cert_pdf: "📥 PDF Archive",
-    sub_news_list: "📰 Official News & Announcements (118)",
+    sub_news_list: "📰 Official News & Announcements (119)",
     sub_news_gal: "📸 Events · Photo & Video Gallery",
     sub_cnt_form: "📩 Online Application",
     sub_cnt_map: "📞 Contact & Map",
@@ -4533,7 +4533,7 @@ const i18n = {
     sub_cert_t: "🎖️ Международные сертификаты (Почетные педагоги)",
     sub_cert_award: "🏆 Награды и дипломы (24 документа)",
     sub_cert_pdf: "📥 PDF Архив",
-    sub_news_list: "📰 Официальные новости и объявления (118)",
+    sub_news_list: "📰 Официальные новости и объявления (119)",
     sub_news_gal: "📸 Мероприятия · Фото и Видео галерея",
     sub_cnt_form: "📩 Электронное обращение",
     sub_cnt_map: "📞 Контакты и карта",
@@ -5828,6 +5828,28 @@ const openLessonsData = [
 ];
 
 const newsData = [
+  {
+    "id": 126,
+    "official_id": "suni_intellekt_reqemsal_innovasiyalar_gun2_2026",
+    "title_az": "Süni intellekt və rəqəmsal innovasiyalar | II gün",
+    "title_en": "Artificial Intelligence and Digital Innovations | Day II",
+    "title_ru": "Искусственный интеллект и цифровые инновации | День II",
+    "desc_az": "Bakı Dövlət Rabitə və Nəqliyyat Kollecində əməkdaşlar üçün təşkil olunan “Süni intellekt və rəqəmsal innovasiyalar” mövzusunda təlim proqramının ikinci günündə müəllimlər müasir Sİ alətlərinin tədrisə inteqrasiyası üzrə praktiki bacarıqlar qazanıblar...",
+    "desc_en": "On the second day of the “Artificial Intelligence and Digital Innovations” training program held for staff at Baku State Communications and Transport College, instructors gained practical skills in integrating modern AI tools into teaching...",
+    "desc_ru": "Во второй день тренинговой программы «Искусственный интеллект и цифровые инновации», организованной для сотрудников Бакинского государственного колледжа связи и транспорта, преподаватели освоили практические навыки интеграции современных ИИ-инструментов в учебный процесс...",
+    "full_az": "SÜNİ İNTELLEKT VƏ RƏQƏMSAL İNNOVASİYALAR | II GÜN\n\nBakı Dövlət Rabitə və Nəqliyyat Kollecində əməkdaşlarımız üçün təşkil olunan “Süni intellekt və rəqəmsal innovasiyalar” mövzusunda təlim proqramı uğurla davam edir.\n\nTəlimin ikinci günündə müəllimlərimiz süni intellekt texnologiyalarının imkanları, müasir rəqəmsal alətlərdən istifadə yolları və bu texnologiyaların tədris prosesinə inteqrasiyası istiqamətində yeni bilik və bacarıqlar əldə ediblər.\n\nİnteraktiv müzakirələr, praktiki tapşırıqlar və real nümunələr əsasında keçirilən məşğələlər iştirakçılara süni intellekt alətlərindən daha səmərəli istifadə etməyi, tədris materiallarının hazırlanmasında innovativ yanaşmaları tətbiq etməyi, məlumatların emalını və gündəlik pedaqoji fəaliyyətin optimallaşdırılmasını öyrənmək imkanı yaradıb.\n\nXüsusilə, süni intellektin müəllimin fəaliyyətini əvəz edən deyil, onun peşəkar imkanlarını genişləndirən, yaradıcılığını stimullaşdıran və tədrisin keyfiyyətini artıran mühüm köməkçi vasitə olduğu diqqətə çatdırılıb.\n\nBu təlimlərin əsas məqsədi kollecin pedaqoji və inzibati heyətinin rəqəmsal səriştələrini artırmaq, müasir texnologiyalardan istifadə mədəniyyətini formalaşdırmaq və təhsil müəssisəmizdə innovativ düşüncə tərzini təşviq etməkdir.\n\nİnanırıq ki, əldə olunan bilik və praktiki təcrübə əməkdaşlarımızın gündəlik fəaliyyətində öz əksini tapacaq, tədris prosesinin daha müasir, çevik və yaradıcı təşkilinə töhfə verəcəkdir.\n\nÖyrənirik, yenilənirik, inkişaf edirik! Gələcəyin təhsilini bu gündən birlikdə qururuq! 🚀\n\n#Süniİntellekt #Rəqəmsalİnnovasiyalar #MüəllimTəlimi #Təhsildəİnnovasiya #RəqəmsalTəhsil #ArtificialIntelligence #AIinEducation #ChatGPT #InnovativeEducation #DigitalTransformation #Peşəkarİnkişaf #BakıDövlətRabitəVəNəqliyyatKolleci #Birlikdəİnkişaf",
+    "full_en": "ARTIFICIAL INTELLIGENCE AND DIGITAL INNOVATIONS | DAY II\n\nThe training program on “Artificial Intelligence and Digital Innovations” organized for our staff at Baku State Communications and Transport College continues successfully.\n\nOn the second day of the training, our teachers acquired new knowledge and skills regarding the capabilities of artificial intelligence technologies, ways to utilize modern digital tools, and integrating these technologies into the teaching process.\n\nSessions based on interactive discussions, practical assignments, and real-world examples enabled participants to learn how to use AI tools more effectively, apply innovative approaches in preparing teaching materials, process data, and optimize daily pedagogical activities.\n\nIt was especially emphasized that artificial intelligence does not replace the teacher’s work, but serves as an important assisting tool that expands professional capabilities, stimulates creativity, and enhances education quality.\n\nThe main objective of these trainings is to increase the digital competencies of the college’s pedagogical and administrative staff, foster a culture of utilizing modern technologies, and promote innovative thinking across our institution.\n\nWe believe that the acquired knowledge and practical experience will be reflected in our staff’s daily work and contribute to a more modern, flexible, and creative organization of the educational process.\n\nWe learn, renew, and grow! We build the education of the future together starting today! 🚀",
+    "full_ru": "ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ И ЦИФРОВЫЕ ИННОВАЦИИ | ДЕНЬ II\n\nВ Бакинском государственном колледже связи и транспорта успешно продолжается программа тренингов для наших сотрудников на тему «Искусственный интеллект и цифровые инновации».\n\nВо второй день тренинга наши преподаватели получили новые знания и навыки о возможностях технологий искусственного интеллекта, способах использования современных цифровых инструментов и их интеграции в учебный процесс.\n\nЗанятия, построенные на интерактивных дискуссиях, практических заданиях и реальных примерах, позволили участникам научиться эффективнее применять ИИ-инструменты, внедрять инновационные подходы при подготовке учебных материалов, обрабатывать данные и оптимизировать повседневную педагогическую деятельность.\n\nОсобо было подчеркнуто, что искусственный интеллект не заменяет труд преподавателя, а выступает важным вспомогательным средством, расширяющим профессиональные возможности, стимулирующим творческий потенциал и повышающим качество обучения.\n\nОсновная цель данных тренингов — повышение цифровых компетенций педагогического и административного персонала колледжа, формирование культуры использования современных технологий и развитие инновационного мышления в нашем учебном заведении.\n\nМы уверены, что полученные знания и практический опыт найдут отражение в ежедневной работе наших сотрудников и внесут вклад в более современную, гибкую и творческую организацию учебного процесса.\n\nУчимся, обновляемся, развиваемся! Создаём образование будущего вместе уже сегодня! 🚀",
+    "date": "10 Dekabr 2026",
+    "date_az": "10 Dekabr 2026",
+    "date_en": "10 December 2026",
+    "date_ru": "10 Декабря 2026",
+    "image": "suni_intellekt_telim_gun2_2026.mp4",
+    "extra_image": "suni_intellekt_telim_gun2_2026_poster.jpg",
+    "tag_az": "Təlim / Süni İntellekt",
+    "tag_en": "Training / AI",
+    "tag_ru": "Тренинг / ИИ"
+  },
   {
     "id": 125,
     "official_id": "xumar_imranli_mma_dunya_cempionati_2026",
@@ -13671,6 +13693,9 @@ function initForm() {
         role: roleVal,
         dept: deptVal,
         name: nameVal,
+        status: "pending",
+        admin_reply: "",
+        __lastNotifiedKey: "pending|",
         status_az: "Qeydiyyata alındı · Baxılma mərhələsində",
         status_en: "Registered · Under departmental review",
         status_ru: "Зарегистрировано · На рассмотрении",
@@ -13686,6 +13711,8 @@ function initForm() {
         sender_name: nameVal,
         email: emailVal,
         phone: phoneVal || null,
+        tracking_code: trackingId,
+        department: deptVal,
         message: `[${trackingId} · ${roleVal} · ${deptVal}] ${messageVal}`,
       });
     }
@@ -13825,25 +13852,79 @@ function initForm() {
   });
 
   // Tracker Form & E-Cabinet Modal
+  function escapeTrackHtml(val) {
+    return String(val ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/\x27/g, "&#39;");
+  }
+
+  function getTrackStatusStyle(status) {
+    if (typeof window.__bdrnkFormatContactStatus === "function") {
+      return window.__bdrnkFormatContactStatus(status, currentLang);
+    }
+    const st = String(status || "pending").toLowerCase();
+    if (st === "accepted") return { label: "Müraciətiniz qəbul edildi", color: "#2563eb" };
+    if (st === "replied") return { label: "Müraciətiniz cavablandırıldı", color: "#10b981" };
+    if (st === "rejected") return { label: "Müraciətiniz rədd edildi", color: "#e11d48" };
+    return { label: "Qeydiyyata alındı · Baxılma mərhələsində", color: "#10b981" };
+  }
+
+  function renderReplyHtml(replyText, repliedAt) {
+    if (!replyText) return "";
+    const replyTitle = currentLang === "en" ? "Official Reply" : currentLang === "ru" ? "Официальный ответ" : "Rəsmi Cavab";
+    const dateStr = repliedAt ? ` · ${new Date(repliedAt).toLocaleDateString("az-AZ")}` : "";
+    return `<div style="margin-top:8px;padding:10px 12px;border-radius:10px;background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.35);font-size:0.86rem;line-height:1.5;white-space:pre-wrap;"><strong style="color:#10b981;">💬 ${replyTitle}${escapeTrackHtml(dateStr)}:</strong><div style="margin-top:4px;">${escapeTrackHtml(replyText)}</div></div>`;
+  }
+
   const trackerForm = document.getElementById("request-tracker-form");
   const trackerInput = document.getElementById("request-tracker-input");
   const trackerResult = document.getElementById("request-tracker-result");
   if (trackerForm && trackerInput && trackerResult) {
-    trackerForm.addEventListener("submit", (e) => {
+    trackerForm.addEventListener("submit", async (e) => {
       e.preventDefault();
       const q = trackerInput.value.trim().toUpperCase();
       let list = [];
       try { list = JSON.parse(localStorage.getItem("bdrnk_requests_v1") || "[]"); } catch (_e) {}
       const found = Array.isArray(list) ? list.find((r) => (r.id || "").toUpperCase() === q) : null;
       trackerResult.classList.add("visible");
-      if (found) {
-        const statusTxt = currentLang === "en" ? found.status_en : currentLang === "ru" ? found.status_ru : found.status_az;
-        trackerResult.innerHTML = `<strong>${found.id}</strong> · ${found.dept} · <em>${found.date}</em> — <span style="color:#10b981;font-weight:700;">● ${statusTxt}</span>`;
+      trackerResult.textContent = currentLang === "en" ? "Checking..." : currentLang === "ru" ? "Проверка..." : "Yoxlanılır...";
+
+      const remote = typeof window.__bdrnkCheckContactStatus === "function"
+        ? await window.__bdrnkCheckContactStatus(q)
+        : null;
+
+      if (remote && remote.found) {
+        const stInfo = getTrackStatusStyle(remote.status);
+        const deptTxt = remote.department || (found && found.dept) || "BDRNK";
+        const dateTxt = remote.created_at
+          ? new Date(remote.created_at).toLocaleDateString("az-AZ")
+          : (found && found.date) || "";
+        if (found) {
+          found.status = remote.status || "pending";
+          found.admin_reply = remote.admin_reply || "";
+          found.replied_at = remote.replied_at || null;
+          found.dept = deptTxt;
+          found.status_az = typeof window.__bdrnkFormatContactStatus === "function" ? window.__bdrnkFormatContactStatus(found.status, "az").label : found.status_az;
+          found.status_en = typeof window.__bdrnkFormatContactStatus === "function" ? window.__bdrnkFormatContactStatus(found.status, "en").label : found.status_en;
+          found.status_ru = typeof window.__bdrnkFormatContactStatus === "function" ? window.__bdrnkFormatContactStatus(found.status, "ru").label : found.status_ru;
+          found.__lastNotifiedKey = `${found.status}|${found.admin_reply}`;
+          try { localStorage.setItem("bdrnk_requests_v1", JSON.stringify(list.slice(0, 20))); } catch (_e) {}
+        }
+        trackerResult.innerHTML = `<strong>${escapeTrackHtml(remote.tracking_code || q)}</strong> · ${escapeTrackHtml(deptTxt)}${dateTxt ? ` · <em>${escapeTrackHtml(dateTxt)}</em>` : ""} — <span style="color:${stInfo.color};font-weight:700;">● ${escapeTrackHtml(stInfo.label)}</span>${renderReplyHtml(remote.admin_reply, remote.replied_at)}`;
+      } else if (found) {
+        const stInfo = getTrackStatusStyle(found.status || "pending");
+        const statusTxt = (found.status && found.status !== "pending")
+          ? stInfo.label
+          : (currentLang === "en" ? found.status_en : currentLang === "ru" ? found.status_ru : found.status_az);
+        trackerResult.innerHTML = `<strong>${escapeTrackHtml(found.id)}</strong> · ${escapeTrackHtml(found.dept)} · <em>${escapeTrackHtml(found.date)}</em> — <span style="color:${stInfo.color};font-weight:700;">● ${escapeTrackHtml(statusTxt)}</span>${renderReplyHtml(found.admin_reply, found.replied_at)}`;
       } else if (/^BDRNK-2026-\d{4,6}$/.test(q)) {
         const st = currentLang === "en" ? "Registered in central archive · Standard 1–3 business days processing"
           : currentLang === "ru" ? "Зарегистрировано в архиве · Срок рассмотрения 1–3 рабочих дня"
           : "Müraciət mərkəzi reyestrdədir · Cavablandırma müddəti 1–3 iş günüdür";
-        trackerResult.innerHTML = `<strong>${q}</strong> — <span style="color:#b8934a;font-weight:700;">● ${st}</span>`;
+        trackerResult.innerHTML = `<strong>${escapeTrackHtml(q)}</strong> — <span style="color:#b8934a;font-weight:700;">● ${escapeTrackHtml(st)}</span>`;
       } else {
         const err = currentLang === "en" ? "Code not found. Format: BDRNK-2026-XXXXX"
           : currentLang === "ru" ? "Код не найден. Формат: BDRNK-2026-XXXXX"
@@ -13857,23 +13938,34 @@ function initForm() {
   const openCabBtn = document.getElementById("open-ecabinet-btn");
   const closeCabBtn = document.getElementById("ecabinet-close-btn");
   const cabReqList = document.getElementById("ecabinet-requests-list");
+
+  function renderEcabinetRequests() {
+    if (!cabReqList) return;
+    let list = [];
+    try { list = JSON.parse(localStorage.getItem("bdrnk_requests_v1") || "[]"); } catch (_e) {}
+    if (!Array.isArray(list) || list.length === 0) {
+      cabReqList.textContent = currentLang === "en"
+        ? "No electronic requests submitted yet in this browser."
+        : currentLang === "ru"
+          ? "В этом браузере пока нет отправленных заявок."
+          : "Bu brauzerdə hələ elektron müraciət qeydə alınmayıb.";
+    } else {
+      cabReqList.innerHTML = list.slice(0, 5).map((r) => {
+        const stInfo = getTrackStatusStyle(r.status || "pending");
+        const st = (r.status && r.status !== "pending")
+          ? stInfo.label
+          : (currentLang === "en" ? r.status_en : currentLang === "ru" ? r.status_ru : r.status_az);
+        return `<div style="padding:8px 10px;border-radius:10px;border:1px solid rgba(184,147,74,0.28);"><strong>${escapeTrackHtml(r.id)}</strong> · ${escapeTrackHtml(r.dept)} (${escapeTrackHtml(r.date)}) — <span style="color:${stInfo.color};font-weight:700;">${escapeTrackHtml(st)}</span>${renderReplyHtml(r.admin_reply, r.replied_at)}</div>`;
+      }).join("");
+    }
+  }
+  window.__bdrnkRenderEcabinetRequests = renderEcabinetRequests;
+
   window.openEcabinetModal = function () {
     if (!ecabModal) return;
-    if (cabReqList) {
-      let list = [];
-      try { list = JSON.parse(localStorage.getItem("bdrnk_requests_v1") || "[]"); } catch (_e) {}
-      if (!Array.isArray(list) || list.length === 0) {
-        cabReqList.textContent = currentLang === "en"
-          ? "No electronic requests submitted yet in this browser."
-          : currentLang === "ru"
-            ? "В этом браузере пока нет отправленных заявок."
-            : "Bu brauzerdə hələ elektron müraciət qeydə alınmayıb.";
-      } else {
-        cabReqList.innerHTML = list.slice(0, 5).map((r) => {
-          const st = currentLang === "en" ? r.status_en : currentLang === "ru" ? r.status_ru : r.status_az;
-          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid rgba(184,147,74,0.28);"><strong>${r.id}</strong> · ${r.dept} (${r.date}) — <span style="color:#10b981;font-weight:700;">${st}</span></div>`;
-        }).join("");
-      }
+    renderEcabinetRequests();
+    if (typeof window.__bdrnkSyncLocalRequestStatuses === "function") {
+      void window.__bdrnkSyncLocalRequestStatuses();
     }
     ecabModal.classList.add("active");
     ecabModal.setAttribute("aria-hidden", "false");
