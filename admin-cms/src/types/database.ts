@@ -1,6 +1,7 @@
 export type LanguageCode = 'AZ' | 'RU' | 'EN';
 export type NewsCategory = 'Xəbər' | 'Elan' | 'Tədbir';
 export type AdmissionStatus = 'Aktiv' | 'Arxiv' | 'Qaralama';
+export type ContactStatus = 'pending' | 'accepted' | 'replied' | 'rejected';
 export type UserRole = 'superadmin' | 'editor';
 export type GalleryCategory = 'events' | 'exam' | 'rooms' | 'study';
 export type GalleryMediaType = 'image' | 'video';
@@ -104,6 +105,12 @@ export interface ContactMessage {
   phone: string | null;
   message: string;
   is_read: boolean;
+  tracking_code?: string | null;
+  department?: string | null;
+  status?: ContactStatus;
+  admin_reply?: string | null;
+  replied_at?: string | null;
+  updated_at?: string;
   created_at: string;
 }
 
