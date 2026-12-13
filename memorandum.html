@@ -171,6 +171,17 @@
             flex-shrink: 0;
         }
 
+        .memo-lang-switcher {
+            display: inline-flex;
+            gap: 4px;
+        }
+
+        .memo-lang-btn.active {
+            background: var(--memo-navy);
+            color: #ffffff;
+            border-color: var(--memo-navy);
+        }
+
         .theme-toggle-btn {
             width: 40px;
             height: 40px;
@@ -1085,6 +1096,11 @@
             </a>
 
             <div class="doc-top-actions">
+                <div class="memo-lang-switcher" role="group" aria-label="Dil seçimi">
+                    <button type="button" class="top-btn memo-lang-btn active" data-lang="az">AZ</button>
+                    <button type="button" class="top-btn memo-lang-btn" data-lang="en">EN</button>
+                    <button type="button" class="top-btn memo-lang-btn" data-lang="ru">RU</button>
+                </div>
                 <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Rejimi dəyişdir" title="Gündüz / Gecə rejimi">
                     <span id="theme-icon">🌙</span>
                 </button>
@@ -1649,6 +1665,484 @@
 
     <!-- ═══════════════ INTERACTIVE LOGIC SCRIPT ═══════════════ -->
     <script>
+        const memorandumTranslations = {
+            en: {
+                "BDRNK Loqo": "BDRNK logo",
+                "Dil seçimi": "Language selection",
+                "Rejimi dəyişdir": "Change theme",
+                "Gündüz / Gecə rejimi": "Light / dark mode",
+                "Sənədi Çap et və ya PDF kimi saxla": "Print or save the document as a PDF",
+                "Memorandum Göstəriciləri": "Memorandum Overview",
+                "Sənəd Bölmələri": "Document Sections",
+                "Cədvəllərdə və mətndə axtarış...": "Search tables and text...",
+                "Axtarış": "Search",
+                "Axtarışı təmizlə": "Clear search",
+                "Beynəlxalq Əməkdaşlıq Memorandumları — Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi": "International Cooperation Memoranda — Baku State College of Communications and Transport Public Legal Entity",
+                "AzTU-nun nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi — Beynəlxalq əməkdaşlıq memorandumları, birgə tədbirlər planı və təhsil əlaqələri arxivi.": "Baku State College of Communications and Transport Public Legal Entity under AzTU — archive of international cooperation memoranda, joint action plans and educational partnerships.",
+                "AzTU nəzdində BDRNK Publik hüquqi şəxsi": "BDRNK Public Legal Entity under AzTU",
+                "Beynəlxalq Əməkdaşlıq Memorandumları": "International Cooperation Memoranda",
+                "Çap Et / PDF": "Print / PDF",
+                "← Əsas Səhifə": "← Home page",
+                "Rəsmi Akademik Əməkdaşlıq Sənədləri": "Official Academic Cooperation Documents",
+                "Əməkdaşlıq Memorandumları və Tədbirlər Planı": "Cooperation Memoranda and Action Plan",
+                "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin beynəlxalq tərəfdaşlıq əlaqələri, Qazaxıstan və Özbəkistanın qabaqcıl nəqliyyat təhsili müəssisələri ilə birgə fəaliyyət proqramları və strateji tədbirlər planı.": "International partnerships of Baku State College of Communications and Transport under Azerbaijan Technical University, joint programmes with leading transport education institutions in Kazakhstan and Uzbekistan, and a strategic action plan.",
+                "3 Ölkə": "3 Countries",
+                "Regional Tərəfdaşlıq": "Regional Partnership",
+                "3 Sənəd": "3 Documents",
+                "Rəsmi Arxiv": "Official Archive",
+                "Saziş və Planlar": "Agreements and Plans",
+                "21 Bənd": "21 Items",
+                "Tədbir & İstiqamət": "Activities & Areas",
+                "Tədris · İT · Mobillik": "Education · IT · Mobility",
+                "Strateji Dövr": "Strategic Period",
+                "Aktiv Yol Xəritəsi": "Active Roadmap",
+                "Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi": "Baku State College of Communications and Transport Public Legal Entity",
+                "Azərbaycan Respublikası · Bakı şəhəri": "Baku, Republic of Azerbaijan",
+                "Təşkilatçı və Əlaqələndirici Tərəf": "Organising and Coordinating Party",
+                "ALT Aktau adına M. Tınışpayev Nəqliyyat Kolleci": "M. Tynyshpayev Transport College, ALT Aktau",
+                "Qazaxıstan Respublikası · Aktau şəhəri": "Aktau, Republic of Kazakhstan",
+                "Tərəfdaş Təhsil Müəssisəsi": "Partner Educational Institution",
+                "Daşkənd Nəqliyyat Texnikumu": "Tashkent Transport Technical School",
+                "Özbəkistan Respublikası · Daşkənd şəhəri": "Tashkent, Republic of Uzbekistan",
+                "İnstitusional Əməkdaş Tərəf": "Institutional Cooperation Partner",
+                "📑 Bütün Sənədlər": "📑 All Documents",
+                "📋 Məlumat Cədvəli": "📋 Information Table",
+                "🤝 Üçtərəfli Tədbirlər Planı": "🤝 Trilateral Action Plan",
+                "🇺🇿 Daşkənd Memorandumu": "🇺🇿 Tashkent Memorandum",
+                "Uyğun nəticə tapılmadı": "No matching results found",
+                "Axtarış sorğunuza uyğun heç bir məlumat aşkar edilmədi. Zəhmət olmasa başqa açar söz daxil edin.": "No information matched your search. Please try another keyword.",
+                "Məlumat Cədvəli": "Information Table",
+                "AZƏRBAYCAN TEXNİKİ UNİVERSİTETİNİN NƏZDİNDƏ": "UNDER AZERBAIJAN TECHNICAL UNIVERSITY",
+                "BAKI DÖVLƏT RABİTƏ VƏ NƏQLİYYAT KOLLECİ": "BAKU STATE COLLEGE OF COMMUNICATIONS AND TRANSPORT",
+                "ƏMƏKDAŞLIQ MEMORANDUMLARI ÜZRƏ MƏLUMAT CƏDVƏLİ": "INFORMATION TABLE OF COOPERATION MEMORANDA",
+                "· Kollecin beynəlxalq əməkdaşlıq əlaqələri": "· The college’s international partnerships",
+                "SƏNƏD 01 · 2 SAZİŞ": "DOCUMENT 01 · 2 AGREEMENTS",
+                "Memorandum və tərəflər": "Memorandum and parties",
+                "Ölkə / şəhər": "Country / city",
+                "Məqsəd": "Purpose",
+                "Əsas əməkdaşlıq istiqamətləri": "Main areas of cooperation",
+                "Tarix / müddət": "Date / term",
+                "Status / qeyd": "Status / note",
+                "“ALT Aktau adına M. Tınışpayev Nəqliyyat Kolleci” ilə Bakı Dövlət Rabitə və Nəqliyyat Kolleci arasında tərəfdaşlıq memorandumu": "Partnership memorandum between M. Tynyshpayev Transport College, ALT Aktau, and Baku State College of Communications and Transport",
+                "Qazaxıstan, Aktau": "Aktau, Kazakhstan",
+                "Azərbaycan, Bakı": "Baku, Azerbaijan",
+                "Peşə və orta ixtisas təhsili sahəsində əməkdaşlıq, təhsilin keyfiyyətinin yüksəldilməsi, rəqabətqabiliyyətli mütəxəssislərin hazırlanması və təcrübə mübadiləsi.": "Cooperation in vocational and secondary specialised education, improving education quality, training competitive specialists, and exchanging experience.",
+                "Texniki və peşə təhsilinin modernləşdirilməsi üzrə əməkdaşlıq;": "Cooperation to modernise technical and vocational education;",
+                "Açıq dərslər və ustad dərsləri;": "Open classes and masterclasses;",
+                "Birgə tədqiqatlar, elmi görüşlər və səfərlər;": "Joint research, academic meetings and visits;",
+                "Elmi işlərin, tədris materiallarının və nəşrlərin mübadiləsi;": "Exchange of research, teaching materials and publications;",
+                "Rəqəmsal təhsil məzmunu və süni intellektdən istifadə;": "Digital learning content and the use of artificial intelligence;",
+                "Tələbələrin akademik mobilliyi və praktiki bacarıqların inkişafı;": "Student academic mobility and practical skills development;",
+                "WorldSkills çempionatına hazırlıq üzrə müəllim təcrübəsinin bölüşülməsi.": "Sharing teaching experience in preparing students for WorldSkills competitions.",
+                "Mənbə sənəd rus dilindədir.": "The source document is in Russian.",
+                "Memorandum əməkdaşlıq niyyətlərini ifadə edir; birgə fəaliyyətin konkret qrafiki ayrıca razılaşdırılır.": "The memorandum expresses an intention to cooperate; the schedule for joint activities will be agreed separately.",
+                "Daşkənd Nəqliyyat Texnikumu ilə Bakı Dövlət Rabitə və Nəqliyyat Kolleci arasında əməkdaşlıq memorandumu": "Cooperation memorandum between Tashkent Transport Technical School and Baku State College of Communications and Transport",
+                "Özbəkistan, Daşkənd": "Tashkent, Uzbekistan",
+                "Peşə və orta ixtisas təhsili, nəqliyyat, logistika, rabitə və texnologiyalar sahələrində uzunmüddətli institusional əməkdaşlığın inkişafı.": "Developing long-term institutional cooperation in vocational and secondary specialised education, transport, logistics, communications and technology.",
+                "Tədris proqramlarının, peşə səriştələrinin və metodiki materialların müqayisəli öyrənilməsi;": "Comparative study of curricula, professional competencies and teaching materials;",
+                "Nəqliyyat, logistika, avtomatika, telemexanika, rabitə, İT, kibertəhlükəsizlik, elektrotexnika və rəqəmsal bacarıqlar üzrə təcrübə mübadiləsi;": "Exchange of experience in transport, logistics, automation, telemechanics, communications, IT, cybersecurity, electrical engineering and digital skills;",
+                "Müəllim və tələbələrin mübadiləsi, təcrübə və birgə təlimlər;": "Exchange visits for teachers and students, placements and joint training;",
+                "Birgə layihələr, tədbirlər və tədris təşəbbüsləri.": "Joint projects, events and educational initiatives.",
+                "Layihə sənədidir.": "This is a draft document.",
+                "İmzalanmazdan əvvəl tərəflərin səlahiyyətləri, rekvizitləri və tələb olunan razılıqlar təsdiqlənməlidir.": "Before signing, the parties’ authority, official details and required approvals must be confirmed.",
+                "Tədbirlər Planı (Hissə 1)": "Action Plan (Part 1)",
+                "2026–2027-Cİ TƏDRİS İLİ ÜZRƏ": "FOR THE 2026–2027 ACADEMIC YEAR",
+                "MEMORANDUM ÇƏRÇİVƏSİNDƏ ƏMƏKDAŞLIQ TƏDBİRLƏRİ PLANI": "ACTION PLAN FOR COOPERATION UNDER THE MEMORANDUM",
+                "Bakı Dövlət Rabitə və Nəqliyyat Kolleci – ALT Aktau M. Tınışpayev adına Nəqliyyat Kolleci – Daşkənd Nəqliyyat Texnikumu": "Baku State College of Communications and Transport – M. Tynyshpayev Transport College, ALT Aktau – Tashkent Transport Technical School",
+                "SƏNƏD 02 · 12 BƏND": "DOCUMENT 02 · 12 ITEMS",
+                "Əməkdaşlıq istiqaməti": "Area of cooperation",
+                "Görüləcək işlər və tədbirlər": "Planned work and activities",
+                "Gözlənilən nəticə": "Expected outcome",
+                "İcra müddəti": "Implementation period",
+                "Təcrübə mübadiləsi": "Exchange of experience",
+                "Hər iki kollecin müəllim və tələbələri arasında təcrübə mübadiləsinin təşkili": "Organising exchanges of experience between teachers and students of both colleges",
+                "Peşəkar bilik və bacarıqların artırılması": "Improved professional knowledge and skills",
+                "İl ərzində": "Throughout the year",
+                "Birgə dərslər": "Joint classes",
+                "Xüsusi fənlər üzrə açıq dərslərin və ustad dərslərinin keçirilməsi": "Holding open classes and masterclasses in specialist subjects",
+                "Müasir tədris metodlarının tətbiqi": "Use of modern teaching methods",
+                "Semestr ərzində": "During the semester",
+                "Tələbələrin akademik mobilliyi": "Student academic mobility",
+                "Tədris, təcrübə və dərsdənkənar fəaliyyətlər üzrə qarşılıqlı iştirakın təşkili": "Organising reciprocal participation in classes, placements and extracurricular activities",
+                "Tələbələrin praktiki bacarıqlarının inkişafı": "Developing students’ practical skills",
+                "Razılaşdırılmış qrafik üzrə": "According to an agreed schedule",
+                "Elmi əməkdaşlıq": "Academic cooperation",
+                "Birgə tədqiqatların, elmi görüşlərin və seminarların təşkili": "Organising joint research, academic meetings and seminars",
+                "Elmi əlaqələrin genişləndirilməsi": "Expanding academic ties",
+                "Tədris materiallarının mübadiləsi": "Exchange of teaching materials",
+                "Tədris resurslarının, elmi işlərin, metodik vəsaitlərin və nəşrlərin paylaşılması": "Sharing educational resources, research, teaching guides and publications",
+                "Tədris keyfiyyətinin yüksəldilməsi": "Improving the quality of education",
+                "Davamlı": "Ongoing",
+                "Rəqəmsal təhsil və süni intellekt": "Digital education and artificial intelligence",
+                "Rəqəmsal təhsil resurslarının və süni intellekt imkanlarının tədrisdə tətbiqi üzrə təcrübə mübadiləsi": "Exchanging experience in applying digital learning resources and artificial intelligence in teaching",
+                "İnnovativ tədris yanaşmalarının inkişafı": "Developing innovative teaching approaches",
+                "Birgə layihələr": "Joint projects",
+                "Texniki və peşə təhsilinin modernləşdirilməsinə yönəlmiş birgə layihələrin hazırlanması": "Preparing joint projects to modernise technical and vocational education",
+                "Yeni təhsil təşəbbüslərinin reallaşdırılması": "Delivering new educational initiatives",
+                "WorldSkills hazırlığı": "WorldSkills preparation",
+                "Müəllimlər arasında peşə bacarıqları üzrə yarışlara hazırlıq təcrübəsinin bölüşülməsi": "Sharing teachers’ experience in preparing students for professional skills competitions",
+                "Tələbələrin peşə müsabiqələrinə hazırlığının gücləndirilməsi": "Strengthening students’ preparation for vocational competitions",
+                "Müsabiqə qrafikinə uyğun": "According to the competition schedule",
+                "Peşə bacarıqlarının inkişafı": "Professional skills development",
+                "Tələbələr üçün praktiki məşğələlərin və peşəyönümlü təlimlərin təşkili": "Organising practical sessions and career-oriented training for students",
+                "Əmək bazarının tələblərinə uyğun mütəxəssis hazırlığı": "Training specialists to meet labour-market needs",
+                "Qarşılıqlı səfərlər": "Reciprocal visits",
+                "Müəllim və rəhbər heyətinin işgüzar səfərlərinin və görüşlərinin təşkili": "Organising working visits and meetings for teaching and management staff",
+                "Tərəfdaşlıq əlaqələrinin möhkəmləndirilməsi": "Strengthening partnership ties",
+                "Elmi nəşrlər və konfranslar": "Academic publications and conferences",
+                "Müəllimlərin elmi konfranslarda, seminarlarda və nəşr layihələrində iştirakının təşviqi": "Encouraging teachers to participate in academic conferences, seminars and publication projects",
+                "Elmi fəaliyyətin və beynəlxalq əməkdaşlığın genişləndirilməsi": "Expanding academic activity and international cooperation",
+                "Monitorinq və qiymətləndirmə": "Monitoring and evaluation",
+                "Görülmüş işlərin nəticələrinin təhlili və növbəti dövr üçün tədbirlər planının hazırlanması": "Reviewing completed work and preparing an action plan for the next period",
+                "Əməkdaşlığın səmərəliliyinin artırılması": "Improving the effectiveness of cooperation",
+                "Hər semestrin sonunda": "At the end of each semester",
+                "İCRA VƏ NƏZARƏT": "IMPLEMENTATION AND OVERSIGHT",
+                "Məsul tərəf": "Responsible party",
+                "Vəzifə": "Responsibility",
+                "Bakı Dövlət Rabitə və Nəqliyyat Kolleci": "Baku State College of Communications and Transport",
+                "Tədbirlərin təşkili və əlaqələndirilməsi": "Organising and coordinating activities",
+                "ALT Aktau Nəqliyyat Kolleci": "ALT Aktau Transport College",
+                "Qarşılıqlı iştirakın və təcrübə mübadiləsinin təmin edilməsi": "Ensuring reciprocal participation and exchange of experience",
+                "Hər iki kollecin rəhbərliyi": "Management of both colleges",
+                "Tədbirlərin qrafikinin razılaşdırılması və təsdiqi": "Agreeing on and approving the activity schedule",
+                "Müvafiq struktur bölmələr və müəllimlər": "Relevant departments and teachers",
+                "Tədbirlərin icrası və nəticələrin təqdim edilməsi": "Carrying out activities and presenting outcomes",
+                "Birgə tədris təşəbbüsləri, nəqliyyat və logistika üzrə təcrübə mübadiləsi, akademik mobillik və layihələrin əlaqələndirilməsi": "Coordinating joint educational initiatives, exchange of experience in transport and logistics, academic mobility and projects",
+                "İkitərəfli Memorandum (Hissə 2)": "Bilateral Memorandum (Part 2)",
+                "Özbəkistan – Azərbaycan: Daşkənd Nəqliyyat Texnikumu ilə əməkdaşlıq haqqında memorandum": "Uzbekistan – Azerbaijan: Memorandum of Cooperation with Tashkent Transport Technical School",
+                "Tərəflər:": "Parties:",
+                "Daşkənd Nəqliyyat Texnikumu və Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kolleci.": "Tashkent Transport Technical School and Baku State College of Communications and Transport under Azerbaijan Technical University.",
+                "SƏNƏD 03 · 🇺🇿 🇦🇿": "DOCUMENT 03 · 🇺🇿 🇦🇿",
+                "MEMORANDUM ÜZRƏ ƏSAS MÜDDƏALAR": "KEY PROVISIONS OF THE MEMORANDUM",
+                "İstiqamət": "Area",
+                "Memorandum üzrə əsas müddəalar": "Key provisions of the memorandum",
+                "Əməkdaşlığın məqsədi": "Purpose of cooperation",
+                "Peşə və orta ixtisas təhsili, nəqliyyat, logistika, rabitə və texnologiyalar sahələrində uzunmüddətli institusional əməkdaşlığın inkişafı.": "Developing long-term institutional cooperation in vocational and secondary specialised education, transport, logistics, communications and technology.",
+                "Tədris proqramları və metodika": "Curricula and methodology",
+                "Tədris proqramlarının, peşə səriştələrinin və metodiki materialların müqayisəli öyrənilməsi.": "Comparative study of curricula, professional competencies and teaching materials.",
+                "Texniki istiqamətlər": "Technical areas",
+                "Dəmir yolu və digər nəqliyyat növləri, logistika, nəqliyyat infrastrukturu, avtomatika, telemexanika, rabitə, informasiya texnologiyaları, kibertəhlükəsizlik, elektrotexnika və rəqəmsal bacarıqlar üzrə təcrübə mübadiləsi.": "Exchanging experience in rail and other transport modes, logistics, transport infrastructure, automation, telemechanics, communications, information technology, cybersecurity, electrical engineering and digital skills.",
+                "Müəllim və tələbə mobilliyi": "Teacher and student mobility",
+                "Müəllimlərin və mütəxəssislərin qısamüddətli təcrübə proqramları, təhsilalanların qarşılıqlı səfərləri və akademik mobilliyi.": "Short-term placements for teachers and specialists, reciprocal student visits and academic mobility.",
+                "Birgə tədbirlər": "Joint activities",
+                "Onlayn dərslər, seminarlar, konfranslar, müsabiqələr, sərgilər və praktiki layihələrin təşkili.": "Organising online classes, seminars, conferences, competitions, exhibitions and practical projects.",
+                "İstehsalat təcrübəsi": "Work placements",
+                "İşəgötürənlərlə əməkdaşlıq və istehsalat təcrübəsinin təşkili üzrə təcrübənin öyrənilməsi.": "Sharing experience in employer cooperation and organising work placements.",
+                "Dil və mədəni əlaqələr": "Language and cultural ties",
+                "Azərbaycan və özbək dillərinin, mədəni irsin və gənclər arasında dostluq əlaqələrinin inkişafı.": "Promoting the Azerbaijani and Uzbek languages, cultural heritage and friendship among young people.",
+                "Birgə təhsil proqramları": "Joint education programmes",
+                "Qanunvericiliyə və tələb olunan icazələrə uyğun olaraq birgə, o cümlədən ikili diplom proqramlarının hazırlanması imkanlarının araşdırılması.": "Exploring joint programmes, including dual-degree programmes, subject to applicable law and required approvals.",
+                "İcra mexanizmi": "Implementation mechanism",
+                "Hər tərəfin məsul əlaqələndirici və işçi qrup müəyyən etməsi; 2026–2028-ci illər üçün yol xəritəsi layihəsinin hazırlanması və ehtiyac olduqda yenilənməsi.": "Each party will appoint a responsible coordinator and working group; a 2026–2028 roadmap will be prepared and updated as needed.",
+                "Maliyyə şərtləri": "Financial terms",
+                "Memorandum özlüyündə tərəflər üçün maliyyə öhdəliyi yaratmır. Hər bir layihənin xərcləri və maliyyələşmə şərtləri ayrıca yazılı razılaşma ilə müəyyən edilir.": "The memorandum does not itself create financial obligations for either party. Costs and funding terms for each project will be set out in a separate written agreement.",
+                "Hüquqi və təşkilati şərtlər": "Legal and organisational terms",
+                "Səfərlər, təcrübə proqramları və digər fəaliyyətlər tərəflərin yazılı razılığı, müvafiq qanunvericilik və təhlükəsizlik tələbləri əsasında təşkil olunur.": "Visits, placements and other activities will be arranged with the parties’ written consent and in accordance with applicable law and safety requirements.",
+                "MEMORANDUM ÜZRƏ ƏMƏKDAŞLIQ TƏDBİRLƏRİ CƏDVƏLİ": "COOPERATION ACTIVITIES UNDER THE MEMORANDUM",
+                "Tədris proqramlarını, peşə səriştələrini və metodiki materialları müqayisəli öyrənmək.": "Compare curricula, professional competencies and teaching materials.",
+                "Tədris yanaşmalarının təkmilləşdirilməsi": "Improved teaching approaches",
+                "Tərəflərin razılığı ilə": "By agreement of the parties",
+                "Nəqliyyat və texniki sahələr": "Transport and technical fields",
+                "Dəmir yolu və digər nəqliyyat növləri, logistika, infrastruktur, avtomatika, telemexanika, rabitə, İT, kibertəhlükəsizlik və elektrotexnika üzrə təcrübə mübadiləsi aparmaq.": "Exchange experience in rail and other transport modes, logistics, infrastructure, automation, telemechanics, communications, IT, cybersecurity and electrical engineering.",
+                "Texniki bilik və bacarıqların inkişafı": "Development of technical knowledge and skills",
+                "İl ərzində, razılaşdırılmış qrafiklə": "Throughout the year, according to an agreed schedule",
+                "Müəllim və mütəxəssislərin qısamüddətli təcrübə proqramlarını, təhsilalanların qarşılıqlı səfərlərini və akademik mobilliyini təşkil etmək.": "Arrange short-term placements for teachers and specialists, reciprocal student visits and academic mobility.",
+                "Peşəkar və akademik təcrübənin genişlənməsi": "Expanded professional and academic experience",
+                "Ayrıca razılaşdırılmalıdır": "To be agreed separately",
+                "Birgə tədris və tədbirlər": "Joint teaching and activities",
+                "Onlayn dərslər, seminarlar, konfranslar, müsabiqələr, sərgilər və praktiki layihələr keçirmək.": "Hold online classes, seminars, conferences, competitions, exhibitions and practical projects.",
+                "Birgə tədris və layihə fəaliyyətinin güclənməsi": "Stronger joint teaching and project activity",
+                "İstehsalat təcrübəsi və işəgötürənlərlə əməkdaşlıq": "Work placements and employer cooperation",
+                "İşəgötürənlərlə əməkdaşlıq və istehsalat təcrübəsinin təşkili üzrə təcrübəni öyrənmək.": "Share experience in working with employers and organising work placements.",
+                "Əmək bazarının tələblərinə uyğun hazırlığın dəstəklənməsi": "Supporting training aligned with labour-market needs",
+                "Dil və mədəni əlaqələr": "Language and cultural ties",
+                "Azərbaycan və özbək dillərinin, mədəni irsin və gənclər arasında dostluq əlaqələrinin inkişafına yönəlmiş tədbirlər təşkil etmək.": "Organise activities promoting the Azerbaijani and Uzbek languages, cultural heritage and friendship among young people.",
+                "Mədəni əlaqələrin möhkəmlənməsi": "Strengthened cultural ties",
+                "Qanunvericiliyə və tələb olunan icazələrə uyğun olaraq birgə, o cümlədən ikili diplom proqramlarının hazırlanması imkanlarını araşdırmaq.": "Explore joint programmes, including dual-degree programmes, in accordance with applicable law and required approvals.",
+                "Gələcək birgə proqramlar üçün imkanların qiymətləndirilməsi": "Assessing options for future joint programmes",
+                "İcazə və ayrıca yazılı razılaşmalardan sonra": "After approvals and a separate written agreement",
+                "İcra və monitorinq": "Implementation and monitoring",
+                "Məsul əlaqələndiricilər və işçi qruplar müəyyən etmək; 2026–2028-ci illər üçün yol xəritəsi layihəsini hazırlamaq və ehtiyac olduqda yeniləmək.": "Appoint responsible coordinators and working groups; prepare a 2026–2028 roadmap and update it as needed.",
+                "İcra prosesinin əlaqələndirilməsi və nəticələrin izlənməsi": "Coordinating implementation and tracking results",
+                "2026–2028; qrafik ayrıca razılaşdırılır": "2026–2028; schedule to be agreed separately",
+                "Maliyyə və təhlükəsizlik şərtləri": "Financial and safety terms",
+                "Hər bir layihənin xərclərini ayrıca yazılı razılaşma ilə müəyyən etmək; səfərləri və proqramları qanunvericilik, yazılı razılıq və təhlükəsizlik tələblərinə uyğun təşkil etmək.": "Set each project’s costs in a separate written agreement; arrange visits and programmes in accordance with the law, written consent and safety requirements.",
+                "Hüquqi və təşkilati tələblərə riayət olunması": "Compliance with legal and organisational requirements",
+                "Hər tədbirdən əvvəl": "Before each activity",
+                "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi": "Baku State College of Communications and Transport Public Legal Entity under Azerbaijan Technical University",
+                "Beynəlxalq Əməkdaşlıq və Akademik Tərəfdaşlıq Departamenti · Rəsmi Sənədlər Arxivi 2026": "Department of International Cooperation and Academic Partnerships · Official Document Archive 2026"
+            },
+            ru: {
+                "BDRNK Loqo": "Логотип БГКСТ",
+                "Dil seçimi": "Выбор языка",
+                "Rejimi dəyişdir": "Сменить тему",
+                "Gündüz / Gecə rejimi": "Светлая / тёмная тема",
+                "Sənədi Çap et və ya PDF kimi saxla": "Распечатать документ или сохранить в формате PDF",
+                "Memorandum Göstəriciləri": "Сведения о меморандуме",
+                "Sənəd Bölmələri": "Разделы документа",
+                "Cədvəllərdə və mətndə axtarış...": "Поиск в таблицах и тексте...",
+                "Axtarış": "Поиск",
+                "Axtarışı təmizlə": "Очистить поиск",
+                "Beynəlxalq Əməkdaşlıq Memorandumları — Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi": "Меморандумы о международном сотрудничестве — Бакинский государственный колледж связи и транспорта",
+                "AzTU-nun nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi — Beynəlxalq əməkdaşlıq memorandumları, birgə tədbirlər planı və təhsil əlaqələri arxivi.": "Бакинский государственный колледж связи и транспорта — публичное юридическое лицо при АзТУ; архив меморандумов о международном сотрудничестве, совместных планов мероприятий и образовательных связей.",
+                "AzTU nəzdində BDRNK Publik hüquqi şəxsi": "БГКСТ — публичное юридическое лицо при АзТУ",
+                "Beynəlxalq Əməkdaşlıq Memorandumları": "Меморандумы о международном сотрудничестве",
+                "Çap Et / PDF": "Печать / PDF",
+                "← Əsas Səhifə": "← Главная страница",
+                "Rəsmi Akademik Əməkdaşlıq Sənədləri": "Официальные документы об академическом сотрудничестве",
+                "Əməkdaşlıq Memorandumları və Tədbirlər Planı": "Меморандумы о сотрудничестве и план мероприятий",
+                "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin beynəlxalq tərəfdaşlıq əlaqələri, Qazaxıstan və Özbəkistanın qabaqcıl nəqliyyat təhsili müəssisələri ilə birgə fəaliyyət proqramları və strateji tədbirlər planı.": "Международные партнёрские связи Бакинского государственного колледжа связи и транспорта при Азербайджанском техническом университете, совместные программы с ведущими транспортными учебными заведениями Казахстана и Узбекистана и стратегический план мероприятий.",
+                "3 Ölkə": "3 страны",
+                "Regional Tərəfdaşlıq": "Региональное партнёрство",
+                "3 Sənəd": "3 документа",
+                "Rəsmi Arxiv": "Официальный архив",
+                "Saziş və Planlar": "Соглашения и планы",
+                "21 Bənd": "21 пункт",
+                "Tədbir & İstiqamət": "Мероприятия и направления",
+                "Tədris · İT · Mobillik": "Обучение · ИТ · Мобильность",
+                "Strateji Dövr": "Стратегический период",
+                "Aktiv Yol Xəritəsi": "Действующая дорожная карта",
+                "Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi": "Бакинский государственный колледж связи и транспорта — публичное юридическое лицо",
+                "Azərbaycan Respublikası · Bakı şəhəri": "Баку, Азербайджанская Республика",
+                "Təşkilatçı və Əlaqələndirici Tərəf": "Организующая и координирующая сторона",
+                "ALT Aktau adına M. Tınışpayev Nəqliyyat Kolleci": "Транспортный колледж имени М. Тынышпаева ALT Aktau",
+                "Qazaxıstan Respublikası · Aktau şəhəri": "Актау, Республика Казахстан",
+                "Tərəfdaş Təhsil Müəssisəsi": "Учебное заведение-партнёр",
+                "Daşkənd Nəqliyyat Texnikumu": "Ташкентский транспортный техникум",
+                "Özbəkistan Respublikası · Daşkənd şəhəri": "Ташкент, Республика Узбекистан",
+                "İnstitusional Əməkdaş Tərəf": "Институциональный партнёр",
+                "📑 Bütün Sənədlər": "📑 Все документы",
+                "📋 Məlumat Cədvəli": "📋 Информационная таблица",
+                "🤝 Üçtərəfli Tədbirlər Planı": "🤝 Трёхсторонний план мероприятий",
+                "🇺🇿 Daşkənd Memorandumu": "🇺🇿 Ташкентский меморандум",
+                "Uyğun nəticə tapılmadı": "Подходящих результатов не найдено",
+                "Axtarış sorğunuza uyğun heç bir məlumat aşkar edilmədi. Zəhmət olmasa başqa açar söz daxil edin.": "По вашему запросу ничего не найдено. Попробуйте другое ключевое слово.",
+                "Məlumat Cədvəli": "Информационная таблица",
+                "AZƏRBAYCAN TEXNİKİ UNİVERSİTETİNİN NƏZDİNDƏ": "ПРИ АЗЕРБАЙДЖАНСКОМ ТЕХНИЧЕСКОМ УНИВЕРСИТЕТЕ",
+                "BAKI DÖVLƏT RABİTƏ VƏ NƏQLİYYAT KOLLECİ": "БАКИНСКИЙ ГОСУДАРСТВЕННЫЙ КОЛЛЕДЖ СВЯЗИ И ТРАНСПОРТА",
+                "ƏMƏKDAŞLIQ MEMORANDUMLARI ÜZRƏ MƏLUMAT CƏDVƏLİ": "ИНФОРМАЦИОННАЯ ТАБЛИЦА МЕМОРАНДУМОВ О СОТРУДНИЧЕСТВЕ",
+                "· Kollecin beynəlxalq əməkdaşlıq əlaqələri": "· Международные связи колледжа",
+                "SƏNƏD 01 · 2 SAZİŞ": "ДОКУМЕНТ 01 · 2 СОГЛАШЕНИЯ",
+                "Memorandum və tərəflər": "Меморандум и стороны",
+                "Ölkə / şəhər": "Страна / город",
+                "Məqsəd": "Цель",
+                "Əsas əməkdaşlıq istiqamətləri": "Основные направления сотрудничества",
+                "Tarix / müddət": "Дата / срок",
+                "Status / qeyd": "Статус / примечание",
+                "“ALT Aktau adına M. Tınışpayev Nəqliyyat Kolleci” ilə Bakı Dövlət Rabitə və Nəqliyyat Kolleci arasında tərəfdaşlıq memorandumu": "Меморандум о партнёрстве между транспортным колледжем имени М. Тынышпаева ALT Aktau и Бакинским государственным колледжем связи и транспорта",
+                "Qazaxıstan, Aktau": "Актау, Казахстан",
+                "Azərbaycan, Bakı": "Баку, Азербайджан",
+                "Peşə və orta ixtisas təhsili sahəsində əməkdaşlıq, təhsilin keyfiyyətinin yüksəldilməsi, rəqabətqabiliyyətli mütəxəssislərin hazırlanması və təcrübə mübadiləsi.": "Сотрудничество в сфере профессионального и среднего специального образования, повышение его качества, подготовка конкурентоспособных специалистов и обмен опытом.",
+                "Texniki və peşə təhsilinin modernləşdirilməsi üzrə əməkdaşlıq;": "Сотрудничество по модернизации технического и профессионального образования;",
+                "Açıq dərslər və ustad dərsləri;": "Открытые занятия и мастер-классы;",
+                "Birgə tədqiqatlar, elmi görüşlər və səfərlər;": "Совместные исследования, научные встречи и визиты;",
+                "Elmi işlərin, tədris materiallarının və nəşrlərin mübadiləsi;": "Обмен научными работами, учебными материалами и публикациями;",
+                "Rəqəmsal təhsil məzmunu və süni intellektdən istifadə;": "Цифровые учебные материалы и использование искусственного интеллекта;",
+                "Tələbələrin akademik mobilliyi və praktiki bacarıqların inkişafı;": "Академическая мобильность студентов и развитие практических навыков;",
+                "WorldSkills çempionatına hazırlıq üzrə müəllim təcrübəsinin bölüşülməsi.": "Обмен опытом преподавателей по подготовке к чемпионатам WorldSkills.",
+                "Mənbə sənəd rus dilindədir.": "Исходный документ составлен на русском языке.",
+                "Memorandum əməkdaşlıq niyyətlərini ifadə edir; birgə fəaliyyətin konkret qrafiki ayrıca razılaşdırılır.": "Меморандум выражает намерение сотрудничать; конкретный график совместной деятельности согласовывается отдельно.",
+                "Daşkənd Nəqliyyat Texnikumu ilə Bakı Dövlət Rabitə və Nəqliyyat Kolleci arasında əməkdaşlıq memorandumu": "Меморандум о сотрудничестве между Ташкентским транспортным техникумом и Бакинским государственным колледжем связи и транспорта",
+                "Özbəkistan, Daşkənd": "Ташкент, Узбекистан",
+                "Peşə və orta ixtisas təhsili, nəqliyyat, logistika, rabitə və texnologiyalar sahələrində uzunmüddətli institusional əməkdaşlığın inkişafı.": "Развитие долгосрочного институционального сотрудничества в сфере профессионального и среднего специального образования, транспорта, логистики, связи и технологий.",
+                "Tədris proqramlarının, peşə səriştələrinin və metodiki materialların müqayisəli öyrənilməsi;": "Сравнительное изучение учебных программ, профессиональных компетенций и методических материалов;",
+                "Nəqliyyat, logistika, avtomatika, telemexanika, rabitə, İT, kibertəhlükəsizlik, elektrotexnika və rəqəmsal bacarıqlar üzrə təcrübə mübadiləsi;": "Обмен опытом в области транспорта, логистики, автоматики, телемеханики, связи, ИТ, кибербезопасности, электротехники и цифровых навыков;",
+                "Müəllim və tələbələrin mübadiləsi, təcrübə və birgə təlimlər;": "Обмен преподавателями и студентами, практика и совместное обучение;",
+                "Birgə layihələr, tədbirlər və tədris təşəbbüsləri.": "Совместные проекты, мероприятия и образовательные инициативы.",
+                "Layihə sənədidir.": "Это проект документа.",
+                "İmzalanmazdan əvvəl tərəflərin səlahiyyətləri, rekvizitləri və tələb olunan razılıqlar təsdiqlənməlidir.": "До подписания необходимо подтвердить полномочия сторон, реквизиты и необходимые согласования.",
+                "Tədbirlər Planı (Hissə 1)": "План мероприятий (часть 1)",
+                "2026–2027-Cİ TƏDRİS İLİ ÜZRƏ": "НА 2026–2027 УЧЕБНЫЙ ГОД",
+                "MEMORANDUM ÇƏRÇİVƏSİNDƏ ƏMƏKDAŞLIQ TƏDBİRLƏRİ PLANI": "ПЛАН МЕРОПРИЯТИЙ ПО СОТРУДНИЧЕСТВУ В РАМКАХ МЕМОРАНДУМА",
+                "Bakı Dövlət Rabitə və Nəqliyyat Kolleci – ALT Aktau M. Tınışpayev adına Nəqliyyat Kolleci – Daşkənd Nəqliyyat Texnikumu": "Бакинский государственный колледж связи и транспорта – транспортный колледж имени М. Тынышпаева ALT Aktau – Ташкентский транспортный техникум",
+                "SƏNƏD 02 · 12 BƏND": "ДОКУМЕНТ 02 · 12 ПУНКТОВ",
+                "Əməkdaşlıq istiqaməti": "Направление сотрудничества",
+                "Görüləcək işlər və tədbirlər": "Планируемая работа и мероприятия",
+                "Gözlənilən nəticə": "Ожидаемый результат",
+                "İcra müddəti": "Срок исполнения",
+                "Təcrübə mübadiləsi": "Обмен опытом",
+                "Hər iki kollecin müəllim və tələbələri arasında təcrübə mübadiləsinin təşkili": "Организация обмена опытом между преподавателями и студентами обоих колледжей",
+                "Peşəkar bilik və bacarıqların artırılması": "Повышение профессиональных знаний и навыков",
+                "İl ərzində": "В течение года",
+                "Birgə dərslər": "Совместные занятия",
+                "Xüsusi fənlər üzrə açıq dərslərin və ustad dərslərinin keçirilməsi": "Проведение открытых занятий и мастер-классов по специальным дисциплинам",
+                "Müasir tədris metodlarının tətbiqi": "Применение современных методов обучения",
+                "Semestr ərzində": "В течение семестра",
+                "Tələbələrin akademik mobilliyi": "Академическая мобильность студентов",
+                "Tədris, təcrübə və dərsdənkənar fəaliyyətlər üzrə qarşılıqlı iştirakın təşkili": "Организация взаимного участия в занятиях, практике и внеучебной деятельности",
+                "Tələbələrin praktiki bacarıqlarının inkişafı": "Развитие практических навыков студентов",
+                "Razılaşdırılmış qrafik üzrə": "По согласованному графику",
+                "Elmi əməkdaşlıq": "Научное сотрудничество",
+                "Birgə tədqiqatların, elmi görüşlərin və seminarların təşkili": "Организация совместных исследований, научных встреч и семинаров",
+                "Elmi əlaqələrin genişləndirilməsi": "Расширение научных связей",
+                "Tədris materiallarının mübadiləsi": "Обмен учебными материалами",
+                "Tədris resurslarının, elmi işlərin, metodik vəsaitlərin və nəşrlərin paylaşılması": "Обмен учебными ресурсами, научными работами, методическими пособиями и публикациями",
+                "Tədris keyfiyyətinin yüksəldilməsi": "Повышение качества обучения",
+                "Davamlı": "Постоянно",
+                "Rəqəmsal təhsil və süni intellekt": "Цифровое образование и искусственный интеллект",
+                "Rəqəmsal təhsil resurslarının və süni intellekt imkanlarının tədrisdə tətbiqi üzrə təcrübə mübadiləsi": "Обмен опытом применения цифровых образовательных ресурсов и возможностей искусственного интеллекта в обучении",
+                "İnnovativ tədris yanaşmalarının inkişafı": "Развитие инновационных подходов к обучению",
+                "Birgə layihələr": "Совместные проекты",
+                "Texniki və peşə təhsilinin modernləşdirilməsinə yönəlmiş birgə layihələrin hazırlanması": "Подготовка совместных проектов по модернизации технического и профессионального образования",
+                "Yeni təhsil təşəbbüslərinin reallaşdırılması": "Реализация новых образовательных инициатив",
+                "WorldSkills hazırlığı": "Подготовка к WorldSkills",
+                "Müəllimlər arasında peşə bacarıqları üzrə yarışlara hazırlıq təcrübəsinin bölüşülməsi": "Обмен опытом преподавателей по подготовке к соревнованиям профессионального мастерства",
+                "Tələbələrin peşə müsabiqələrinə hazırlığının gücləndirilməsi": "Усиление подготовки студентов к профессиональным конкурсам",
+                "Müsabiqə qrafikinə uyğun": "По графику конкурса",
+                "Peşə bacarıqlarının inkişafı": "Развитие профессиональных навыков",
+                "Tələbələr üçün praktiki məşğələlərin və peşəyönümlü təlimlərin təşkili": "Организация практических занятий и профессионально ориентированного обучения студентов",
+                "Əmək bazarının tələblərinə uyğun mütəxəssis hazırlığı": "Подготовка специалистов с учётом требований рынка труда",
+                "Qarşılıqlı səfərlər": "Взаимные визиты",
+                "Müəllim və rəhbər heyətinin işgüzar səfərlərinin və görüşlərinin təşkili": "Организация рабочих поездок и встреч преподавателей и руководства",
+                "Tərəfdaşlıq əlaqələrinin möhkəmləndirilməsi": "Укрепление партнёрских связей",
+                "Elmi nəşrlər və konfranslar": "Научные публикации и конференции",
+                "Müəllimlərin elmi konfranslarda, seminarlarda və nəşr layihələrində iştirakının təşviqi": "Содействие участию преподавателей в научных конференциях, семинарах и издательских проектах",
+                "Elmi fəaliyyətin və beynəlxalq əməkdaşlığın genişləndirilməsi": "Расширение научной деятельности и международного сотрудничества",
+                "Monitorinq və qiymətləndirmə": "Мониторинг и оценка",
+                "Görülmüş işlərin nəticələrinin təhlili və növbəti dövr üçün tədbirlər planının hazırlanması": "Анализ результатов проделанной работы и подготовка плана мероприятий на следующий период",
+                "Əməkdaşlığın səmərəliliyinin artırılması": "Повышение эффективности сотрудничества",
+                "Hər semestrin sonunda": "В конце каждого семестра",
+                "İCRA VƏ NƏZARƏT": "ИСПОЛНЕНИЕ И КОНТРОЛЬ",
+                "Məsul tərəf": "Ответственная сторона",
+                "Vəzifə": "Обязанность",
+                "Bakı Dövlət Rabitə və Nəqliyyat Kolleci": "Бакинский государственный колледж связи и транспорта",
+                "Tədbirlərin təşkili və əlaqələndirilməsi": "Организация и координация мероприятий",
+                "ALT Aktau Nəqliyyat Kolleci": "Транспортный колледж ALT Aktau",
+                "Qarşılıqlı iştirakın və təcrübə mübadiləsinin təmin edilməsi": "Обеспечение взаимного участия и обмена опытом",
+                "Hər iki kollecin rəhbərliyi": "Руководство обоих колледжей",
+                "Tədbirlərin qrafikinin razılaşdırılması və təsdiqi": "Согласование и утверждение графика мероприятий",
+                "Müvafiq struktur bölmələr və müəllimlər": "Соответствующие структурные подразделения и преподаватели",
+                "Tədbirlərin icrası və nəticələrin təqdim edilməsi": "Проведение мероприятий и представление результатов",
+                "Birgə tədris təşəbbüsləri, nəqliyyat və logistika üzrə təcrübə mübadiləsi, akademik mobillik və layihələrin əlaqələndirilməsi": "Координация совместных образовательных инициатив, обмена опытом в сфере транспорта и логистики, академической мобильности и проектов",
+                "İkitərəfli Memorandum (Hissə 2)": "Двусторонний меморандум (часть 2)",
+                "Özbəkistan – Azərbaycan: Daşkənd Nəqliyyat Texnikumu ilə əməkdaşlıq haqqında memorandum": "Узбекистан – Азербайджан: меморандум о сотрудничестве с Ташкентским транспортным техникумом",
+                "Tərəflər:": "Стороны:",
+                "Daşkənd Nəqliyyat Texnikumu və Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kolleci.": "Ташкентский транспортный техникум и Бакинский государственный колледж связи и транспорта при Азербайджанском техническом университете.",
+                "SƏNƏD 03 · 🇺🇿 🇦🇿": "ДОКУМЕНТ 03 · 🇺🇿 🇦🇿",
+                "MEMORANDUM ÜZRƏ ƏSAS MÜDDƏALAR": "ОСНОВНЫЕ ПОЛОЖЕНИЯ МЕМОРАНДУМА",
+                "İstiqamət": "Направление",
+                "Memorandum üzrə əsas müddəalar": "Основные положения меморандума",
+                "Əməkdaşlığın məqsədi": "Цель сотрудничества",
+                "Peşə və orta ixtisas təhsili, nəqliyyat, logistika, rabitə və texnologiyalar sahələrində uzunmüddətli institusional əməkdaşlığın inkişafı.": "Развитие долгосрочного институционального сотрудничества в сфере профессионального и среднего специального образования, транспорта, логистики, связи и технологий.",
+                "Tədris proqramları və metodika": "Учебные программы и методика",
+                "Tədris proqramlarının, peşə səriştələrinin və metodiki materialların müqayisəli öyrənilməsi.": "Сравнительное изучение учебных программ, профессиональных компетенций и методических материалов.",
+                "Texniki istiqamətlər": "Технические направления",
+                "Dəmir yolu və digər nəqliyyat növləri, logistika, nəqliyyat infrastrukturu, avtomatika, telemexanika, rabitə, informasiya texnologiyaları, kibertəhlükəsizlik, elektrotexnika və rəqəmsal bacarıqlar üzrə təcrübə mübadiləsi.": "Обмен опытом в области железнодорожного и других видов транспорта, логистики, транспортной инфраструктуры, автоматики, телемеханики, связи, информационных технологий, кибербезопасности, электротехники и цифровых навыков.",
+                "Müəllim və tələbə mobilliyi": "Мобильность преподавателей и студентов",
+                "Müəllimlərin və mütəxəssislərin qısamüddətli təcrübə proqramları, təhsilalanların qarşılıqlı səfərləri və akademik mobilliyi.": "Краткосрочные программы практики для преподавателей и специалистов, взаимные поездки обучающихся и академическая мобильность.",
+                "Birgə tədbirlər": "Совместные мероприятия",
+                "Onlayn dərslər, seminarlar, konfranslar, müsabiqələr, sərgilər və praktiki layihələrin təşkili.": "Организация онлайн-занятий, семинаров, конференций, конкурсов, выставок и практических проектов.",
+                "İstehsalat təcrübəsi": "Производственная практика",
+                "İşəgötürənlərlə əməkdaşlıq və istehsalat təcrübəsinin təşkili üzrə təcrübənin öyrənilməsi.": "Обмен опытом сотрудничества с работодателями и организации производственной практики.",
+                "Dil və mədəni əlaqələr": "Языковые и культурные связи",
+                "Azərbaycan və özbək dillərinin, mədəni irsin və gənclər arasında dostluq əlaqələrinin inkişafı.": "Развитие азербайджанского и узбекского языков, культурного наследия и дружеских связей между молодёжью.",
+                "Birgə təhsil proqramları": "Совместные образовательные программы",
+                "Qanunvericiliyə və tələb olunan icazələrə uyğun olaraq birgə, o cümlədən ikili diplom proqramlarının hazırlanması imkanlarının araşdırılması.": "Изучение возможности разработки совместных программ, включая программы двойных дипломов, в соответствии с законодательством и необходимыми разрешениями.",
+                "İcra mexanizmi": "Механизм реализации",
+                "Hər tərəfin məsul əlaqələndirici və işçi qrup müəyyən etməsi; 2026–2028-ci illər üçün yol xəritəsi layihəsinin hazırlanması və ehtiyac olduqda yenilənməsi.": "Назначение каждой стороной ответственного координатора и рабочей группы; подготовка проекта дорожной карты на 2026–2028 годы и её обновление при необходимости.",
+                "Maliyyə şərtləri": "Финансовые условия",
+                "Memorandum özlüyündə tərəflər üçün maliyyə öhdəliyi yaratmır. Hər bir layihənin xərcləri və maliyyələşmə şərtləri ayrıca yazılı razılaşma ilə müəyyən edilir.": "Меморандум сам по себе не создаёт финансовых обязательств для сторон. Расходы и условия финансирования каждого проекта определяются отдельным письменным соглашением.",
+                "Hüquqi və təşkilati şərtlər": "Правовые и организационные условия",
+                "Səfərlər, təcrübə proqramları və digər fəaliyyətlər tərəflərin yazılı razılığı, müvafiq qanunvericilik və təhlükəsizlik tələbləri əsasında təşkil olunur.": "Поездки, программы практики и другие мероприятия организуются с письменного согласия сторон и с соблюдением законодательства и требований безопасности.",
+                "MEMORANDUM ÜZRƏ ƏMƏKDAŞLIQ TƏDBİRLƏRİ CƏDVƏLİ": "ПЛАН МЕРОПРИЯТИЙ ПО СОТРУДНИЧЕСТВУ В РАМКАХ МЕМОРАНДУМА",
+                "Tədris proqramlarını, peşə səriştələrini və metodiki materialları müqayisəli öyrənmək.": "Сравнительно изучать учебные программы, профессиональные компетенции и методические материалы.",
+                "Tədris yanaşmalarının təkmilləşdirilməsi": "Совершенствование подходов к обучению",
+                "Tərəflərin razılığı ilə": "По согласованию сторон",
+                "Nəqliyyat və texniki sahələr": "Транспорт и технические направления",
+                "Dəmir yolu və digər nəqliyyat növləri, logistika, infrastruktur, avtomatika, telemexanika, rabitə, İT, kibertəhlükəsizlik və elektrotexnika üzrə təcrübə mübadiləsi aparmaq.": "Обмениваться опытом в сфере железнодорожного и других видов транспорта, логистики, инфраструктуры, автоматики, телемеханики, связи, ИТ, кибербезопасности и электротехники.",
+                "Texniki bilik və bacarıqların inkişafı": "Развитие технических знаний и навыков",
+                "İl ərzində, razılaşdırılmış qrafiklə": "В течение года по согласованному графику",
+                "Müəllim və mütəxəssislərin qısamüddətli təcrübə proqramlarını, təhsilalanların qarşılıqlı səfərlərini və akademik mobilliyini təşkil etmək.": "Организовывать краткосрочные программы практики для преподавателей и специалистов, взаимные поездки обучающихся и академическую мобильность.",
+                "Peşəkar və akademik təcrübənin genişlənməsi": "Расширение профессионального и академического опыта",
+                "Ayrıca razılaşdırılmalıdır": "Подлежит отдельному согласованию",
+                "Birgə tədris və tədbirlər": "Совместное обучение и мероприятия",
+                "Onlayn dərslər, seminarlar, konfranslar, müsabiqələr, sərgilər və praktiki layihələr keçirmək.": "Проводить онлайн-занятия, семинары, конференции, конкурсы, выставки и практические проекты.",
+                "Birgə tədris və layihə fəaliyyətinin güclənməsi": "Укрепление совместной учебной и проектной деятельности",
+                "İstehsalat təcrübəsi və işəgötürənlərlə əməkdaşlıq": "Производственная практика и сотрудничество с работодателями",
+                "İşəgötürənlərlə əməkdaşlıq və istehsalat təcrübəsinin təşkili üzrə təcrübəni öyrənmək.": "Обмениваться опытом сотрудничества с работодателями и организации производственной практики.",
+                "Əmək bazarının tələblərinə uyğun hazırlığın dəstəklənməsi": "Поддержка подготовки специалистов с учётом потребностей рынка труда",
+                "Azərbaycan və özbək dillərinin, mədəni irsin və gənclər arasında dostluq əlaqələrinin inkişafına yönəlmiş tədbirlər təşkil etmək.": "Проводить мероприятия для развития азербайджанского и узбекского языков, культурного наследия и дружеских связей между молодёжью.",
+                "Mədəni əlaqələrin möhkəmlənməsi": "Укрепление культурных связей",
+                "Qanunvericiliyə və tələb olunan icazələrə uyğun olaraq birgə, o cümlədən ikili diplom proqramlarının hazırlanması imkanlarını araşdırmaq.": "Изучить возможность разработки совместных программ, включая программы двойных дипломов, с соблюдением законодательства и необходимых разрешений.",
+                "Gələcək birgə proqramlar üçün imkanların qiymətləndirilməsi": "Оценка возможностей будущих совместных программ",
+                "İcazə və ayrıca yazılı razılaşmalardan sonra": "После получения разрешений и заключения отдельного письменного соглашения",
+                "İcra və monitorinq": "Реализация и мониторинг",
+                "Məsul əlaqələndiricilər və işçi qruplar müəyyən etmək; 2026–2028-ci illər üçün yol xəritəsi layihəsini hazırlamaq və ehtiyac olduqda yeniləmək.": "Назначить ответственных координаторов и рабочие группы; подготовить проект дорожной карты на 2026–2028 годы и при необходимости обновлять его.",
+                "İcra prosesinin əlaqələndirilməsi və nəticələrin izlənməsi": "Координация реализации и отслеживание результатов",
+                "2026–2028; qrafik ayrıca razılaşdırılır": "2026–2028 годы; график согласуется отдельно",
+                "Maliyyə və təhlükəsizlik şərtləri": "Финансовые условия и безопасность",
+                "Hər bir layihənin xərclərini ayrıca yazılı razılaşma ilə müəyyən etmək; səfərləri və proqramları qanunvericilik, yazılı razılıq və təhlükəsizlik tələblərinə uyğun təşkil etmək.": "Определять расходы каждого проекта отдельным письменным соглашением; организовывать поездки и программы в соответствии с законодательством, письменным согласием и требованиями безопасности.",
+                "Hüquqi və təşkilati tələblərə riayət olunması": "Соблюдение правовых и организационных требований",
+                "Hər tədbirdən əvvəl": "До начала каждого мероприятия",
+                "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kolleci Publik hüquqi şəxsi": "Бакинский государственный колледж связи и транспорта — публичное юридическое лицо при Азербайджанском техническом университете",
+                "Beynəlxalq Əməkdaşlıq və Akademik Tərəfdaşlıq Departamenti · Rəsmi Sənədlər Arxivi 2026": "Департамент международного сотрудничества и академического партнёрства · Архив официальных документов, 2026"
+            }
+        };
+
+        const memoOriginalTextNodes = new WeakMap();
+        const memoOriginalAttributes = new WeakMap();
+        const memoPageTitle = document.title;
+        const memoPageTitles = {
+            en: "International Cooperation Memoranda — Baku State College of Communications and Transport Public Legal Entity",
+            ru: "Меморандумы о международном сотрудничестве — Бакинский государственный колледж связи и транспорта"
+        };
+
+        function applyMemorandumLanguage(lang) {
+            if (!memorandumTranslations[lang] && lang !== "az") return;
+            const translations = memorandumTranslations[lang] || {};
+            const normalize = (value) => value.replace(/\s+/g, " ").trim();
+            const preserveWhitespace = (original, translated) => `${original.match(/^\s*/)[0]}${translated}${original.match(/\s*$/)[0]}`;
+            const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            let node;
+
+            while ((node = walker.nextNode())) {
+                const parent = node.parentElement;
+                if (!parent || parent.closest("script, style, svg, textarea")) continue;
+                if (!memoOriginalTextNodes.has(node)) memoOriginalTextNodes.set(node, node.nodeValue);
+                const original = memoOriginalTextNodes.get(node);
+                const translated = translations[normalize(original)];
+                if (translated) node.nodeValue = preserveWhitespace(original, translated);
+                else if (lang === "az") node.nodeValue = original;
+            }
+
+            const attributes = ["title", "aria-label", "placeholder", "alt", "data-label", "content"];
+            document.querySelectorAll("*").forEach((element) => {
+                let originals = memoOriginalAttributes.get(element);
+                if (!originals) {
+                    originals = new Map();
+                    memoOriginalAttributes.set(element, originals);
+                }
+                attributes.forEach((attribute) => {
+                    if (!element.hasAttribute(attribute)) return;
+                    if (!originals.has(attribute)) originals.set(attribute, element.getAttribute(attribute));
+                    const original = originals.get(attribute);
+                    const translated = translations[normalize(original)];
+                    if (translated) element.setAttribute(attribute, translated);
+                    else if (lang === "az") element.setAttribute(attribute, original);
+                });
+            });
+
+            document.documentElement.lang = lang;
+            document.title = memoPageTitles[lang] || memoPageTitle;
+            document.querySelectorAll(".memo-lang-btn").forEach((button) => {
+                button.classList.toggle("active", button.getAttribute("data-lang") === lang);
+            });
+            try {
+                localStorage.setItem("bdrnk-lang", lang);
+                localStorage.setItem("bdrnk_lang", lang);
+            } catch (e) {}
+        }
+
+        document.querySelectorAll(".memo-lang-btn").forEach((button) => {
+            button.addEventListener("click", () => applyMemorandumLanguage(button.getAttribute("data-lang")));
+        });
+
+        let savedLanguage = "az";
+        try {
+            savedLanguage = localStorage.getItem("bdrnk-lang") || localStorage.getItem("bdrnk_lang") || "az";
+        } catch (e) {}
+        applyMemorandumLanguage(savedLanguage);
+
         (function() {
             const themeToggle = document.getElementById('theme-toggle');
             const themeIcon = document.getElementById('theme-icon');
