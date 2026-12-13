@@ -401,6 +401,7 @@ const i18n = {
     trophy_cabinet_badge: "RƏQƏMSAL KUBOK VİTRİNİ VƏ İDMAN ŞƏRƏF LÖVHƏSİ",
     trophy_cabinet_title: "Kollecimizin İdman Qələbələri və Çempionluq Zirvəsi",
     trophy_cabinet_desc: "«Sağlam bədəndə sağlam ruh!» devizi ilə Respublika birinciliklərində və şəhər spartakiadalarında fəxri kürsüyə yüksələn komandalarımız.",
+    sport_tab_alpagut: "Alpaqut · Dünya Çempionatı",
     sport_tab_football: "Minifutbol (Qızlar)",
     sport_tab_chess: "Şahmat (Qızlar)",
     sport_tab_volleyball: "Voleybol (Oğlanlar)",
@@ -1274,7 +1275,7 @@ const i18n = {
     sub_intl_conf: "🏛️ Beynəlxalq konfranslar",
     sub_intl_cert: "🎖️ Beynəlxalq sertifikatlar",
     sub_intl_portal: "Tam Memorandum Portalı ↗",
-    sub_stu_honor: "🌟 Fəxri tələbələr (19)",
+    sub_stu_honor: "🌟 Fəxri tələbələr (20)",
     sub_stu_cert: "🎖️ Tələbə sertifikatları (42)",
     sub_stu_proj: "🚀 Tələbə layihələri",
     sub_stu_ach: "🏆 Tələbə nailiyyətləri",
@@ -1550,7 +1551,7 @@ const i18n = {
     grad_career_badge: "💼 KARYERA VƏ ƏMƏK BAZARI İNTEQRASİYASI",
     grad_career_title: "Məzunlarımızın Karyera İmkanları və Tərəfdaş Qurumlar",
     grad_career_intern_cta: "🚆 İstehsalat Təcrübəsi Portalı ↗",
-    grad_career_honor_cta: "🌟 Fəxri Tələbələr (19) →",
+    grad_career_honor_cta: "🌟 Fəxri Tələbələr (20) →",
     grad_c1_t: "🏛️ Dövlət və Strateji Sektor",
     grad_c1_d: "Telekommunikasiya qovşaqları, poçt rabitəsi şəbəkələri və dəmiryolu-nəqliyyat infrastrukturunda mütəxəssis təyinatları.",
     grad_c2_t: "🚀 İT, Şəbəkə və Özəl Sektor",
@@ -2028,6 +2029,7 @@ const i18n = {
     trophy_cabinet_badge: "DIGITAL TROPHY CABINET & SPORTS HALL OF FAME",
     trophy_cabinet_title: "College Sports Championship & Hall of Fame",
     trophy_cabinet_desc: "Teams that rose to the podium in national championships and city spartakiades under the motto 'A Healthy Mind in a Healthy Body!'.",
+    sport_tab_alpagut: "Alpagut · World Championship",
     sport_tab_football: "Mini-football (Girls)",
     sport_tab_chess: "Chess (Girls)",
     sport_tab_volleyball: "Volleyball (Boys)",
@@ -2900,7 +2902,7 @@ const i18n = {
     sub_intl_conf: "🏛️ International Conferences",
     sub_intl_cert: "🎖️ International Certificates",
     sub_intl_portal: "Full Memorandum Portal ↗",
-    sub_stu_honor: "🌟 Honor Students (19)",
+    sub_stu_honor: "🌟 Honor Students (20)",
     sub_stu_cert: "🎖️ Student Certificates (42)",
     sub_stu_proj: "🚀 Student Projects",
     sub_stu_ach: "🏆 Student Achievements",
@@ -3176,7 +3178,7 @@ const i18n = {
     grad_career_badge: "💼 CAREERS & LABOR MARKET INTEGRATION",
     grad_career_title: "Graduate Career Pathways & Partner Employers",
     grad_career_intern_cta: "🚆 Internship Portal ↗",
-    grad_career_honor_cta: "🌟 Honor Students (19) →",
+    grad_career_honor_cta: "🌟 Honor Students (20) →",
     grad_c1_t: "🏛️ Public & Strategic Sector",
     grad_c1_d: "Specialist placements across telecommunications hubs, postal networks, and national railway infrastructure.",
     grad_c2_t: "🚀 IT, Networking & Private Industry",
@@ -3653,6 +3655,7 @@ const i18n = {
     trophy_cabinet_badge: "ЦИФРОВАЯ ВИТРИНА КУБКОВ И СПОРТИВНАЯ ДОСКА ПОЧЕТА",
     trophy_cabinet_title: "Спортивные Триумфы и Чемпионские Высоты Колледжа",
     trophy_cabinet_desc: "Команды, поднявшиеся на пьедестал почета республиканских первенств и спартакиад под девизом «В здоровом теле — здоровый дух!».",
+    sport_tab_alpagut: "Алпагут · Чемпионат мира",
     sport_tab_football: "Мини-футбол (девушки)",
     sport_tab_chess: "Шахматы (девушки)",
     sport_tab_volleyball: "Волейбол (юноши)",
@@ -4525,7 +4528,7 @@ const i18n = {
     sub_intl_conf: "🏛️ Международные конференции",
     sub_intl_cert: "🎖️ Международные сертификаты",
     sub_intl_portal: "Полный портал меморандумов ↗",
-    sub_stu_honor: "🌟 Почетные студенты (19)",
+    sub_stu_honor: "🌟 Почетные студенты (20)",
     sub_stu_cert: "🎖️ Сертификаты студентов (42)",
     sub_stu_proj: "🚀 Студенческие проекты",
     sub_stu_ach: "🏆 Достижения студентов",
@@ -4801,7 +4804,7 @@ const i18n = {
     grad_career_badge: "💼 КАРЬЕРА И ИНТЕГРАЦИЯ С РЫНКОМ ТРУДА",
     grad_career_title: "Карьерные перспективы выпускников и партнёры",
     grad_career_intern_cta: "🚆 Портал практики ↗",
-    grad_career_honor_cta: "🌟 Почётные студенты (19) →",
+    grad_career_honor_cta: "🌟 Почётные студенты (20) →",
     grad_c1_t: "🏛️ Государственный и стратегический сектор",
     grad_c1_d: "Трудоустройство специалистов в узлах связи, почтовых сетях и железнодорожно-транспортной инфраструктуре.",
     grad_c2_t: "🚀 ИТ, сети и частный сектор",
@@ -5828,6 +5831,34 @@ const openLessonsData = [
 ];
 
 const newsData = [
+  {
+    "id": 130,
+    "official_id": "rahile_ismayilova_alpagut_birincilik_2026",
+    "title_az": "🏆 Növbəti qürurverici uğurumuz: Rahilə İsmayılova Alpaqut Dünya Çempionatında birincilik qazandı!",
+    "title_en": "🏆 Our Next Proud Victory: Rahila Ismayilova Wins 1st Place at the Alpagut World Championship!",
+    "title_ru": "🏆 Наша очередная гордая победа: Рахиля Исмаилова заняла 1-е место на Чемпионате мира по Алпагут!",
+    "desc_az": "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında (VI Dünya Çempionatı, 55 kq) birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır...",
+    "desc_en": "Rahila Ismayilova, a student of Baku State Communications and Transport College, won 1st place at the 6th Alpagut World Championship (55 kg), bringing immense joy and pride to our college community...",
+    "desc_ru": "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут (55 кг), подарив коллективу огромную радость и гордость...",
+    "full_az": "🏆 NÖVBƏTİ QÜRURVERİCİ UĞURUMUZ!\n\nBakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.\n\nRahiləni bu möhtəşəm nailiyyəti münasibətilə səmimi-qəlbdən təbrik edir, ona möhkəm iradə, yeni-yeni qələbələr, böyük uğurlar və qarşısına qoyduğu bütün hədəflərə çatmağı arzulayıram!\n\nİnanıram ki, bu qələbə onun uğurlarla dolu yolunda daha bir gözəl başlanğıc olacaq!\n\nUğurların bol, qələbələrin davamlı olsun, Rahilə! 🇦🇿🏆",
+    "full_en": "🏆 OUR NEXT PROUD ACHIEVEMENT!\n\nRahila Ismayilova, a student of Baku State Communications and Transport College, won 1st place at the 6th Alpagut World Championship (55 kg), bringing immense joy and pride to our entire college community.\n\nWe sincerely congratulate Rahila on this remarkable achievement and wish her unwavering determination, new victories, great success, and the fulfillment of all her goals!\n\nWe believe this triumph will be another bright beginning along her path filled with accomplishments!\n\nMay your successes be abundant and your victories continuous, Rahila! 🇦🇿🏆",
+    "full_ru": "🏆 НАШЕ ОЧЕРЕДНОЕ ГОРДОЕ ДОСТИЖЕНИЕ!\n\nСтудентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут (55 кг), подарив нашему коллективу огромную радость и гордость.\n\nОт всей души поздравляем Рахилю с этим великолепным достижением и желаем ей крепкой воли, новых побед, больших успехов и достижения всех поставленных целей!\n\nУверены, что эта победа станет ещё одним прекрасным началом на её пути, полном успехов!\n\nПусть твоих успехов будет много, а победы — постоянными, Рахиля! 🇦🇿🏆",
+    "date": "13 Dekabr 2026",
+    "date_az": "13 Dekabr 2026",
+    "date_en": "13 December 2026",
+    "date_ru": "13 Декабря 2026",
+    "image": "rahile_ismayilova_alpagut_1ci_yer_2026.jpg",
+    "extra_images": [
+      "rahile_ismayilova_alpagut_1ci_yer_2026.jpg",
+      "rahile_ismayilova_alpagut_podium_wide_2026.jpg",
+      "rahile_ismayilova_alpagut_poster_55kg_2026.jpg",
+      "rahile_ismayilova_alpagut_yigma_komanda_2026.jpg",
+      "rahile_ismayilova_alpagut_komanda_bayraq_2026.jpg"
+    ],
+    "tag_az": "İdman / Dünya Çempionatı",
+    "tag_en": "Sports / World Championship",
+    "tag_ru": "Спорт / Чемпионат мира"
+  },
   {
     "id": 129,
     "official_id": "ingilis_dili_kursu_gunel_memmedova_2026",
@@ -14224,7 +14255,7 @@ document.addEventListener("DOMContentLoaded", () => {
           : "";
 
         const extraGalleryHtml = Array.isArray(item.extra_images) && item.extra_images.length
-          ? `<div class="nr-gallery-title" style="font-weight:700;font-size:0.92rem;color:var(--text,#0a2240);">📸 ${currentLang === "en" ? "Photo Gallery from the Meeting" : currentLang === "ru" ? "Фотогалерея встречи" : "Görüşdən Fotoqalereya"} (${item.extra_images.length})</div>
+          ? `<div class="nr-gallery-title" style="font-weight:700;font-size:0.92rem;color:var(--text,#0a2240);">📸 ${currentLang === "en" ? "Photo Gallery" : currentLang === "ru" ? "Фотогалерея" : "Fotoqalereya"} (${item.extra_images.length})</div>
              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;">
                ${item.extra_images.map((imgSrc, idx) => `<a href="${imgSrc}" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(184,147,74,0.35);box-shadow:0 6px 16px rgba(10,34,64,0.08);"><img src="${imgSrc}" alt="${title} - ${idx + 1}" style="width:100%;height:190px;object-fit:cover;display:block;transition:transform 0.3s ease;" loading="lazy" /></a>`).join("")}
              </div>`
@@ -16750,6 +16781,251 @@ function initSceneTransition() {
 /* ═══════════════ HONORARY STUDENTS / FƏXRİ TƏLƏBƏLƏR MODULE ═══════════════ */
 (function initHonorStudentsModule() {
   const honorStudentsData = window.__bdrnkHonorStudents = [
+    {
+      "id": "rahile-ismayilova",
+      "fullName": "Rahilə İsmayılova",
+      "fullName_az": "Rahilə İsmayılova",
+      "fullName_en": "Rahila Ismayilova",
+      "fullName_ru": "Рахиля Исмаилова",
+      "photo": "rahile_ismayilova_alpagut_1ci_yer_2026.jpg",
+      "fallbackPhoto": "logo.jpg",
+      "kickerIcon": "🥇",
+      "kicker": "Alpaqut · VI Dünya Çempionatı Çempionu (55 kq)",
+      "kicker_az": "Alpaqut · VI Dünya Çempionatı Çempionu (55 kq)",
+      "kicker_en": "Alpagut · 6th World Championship Gold Medalist (55 kg)",
+      "kicker_ru": "Алпагут · Чемпионка VI Чемпионата мира (55 кг)",
+      "highlightsHeading": "BEYNƏLXALQ İDMAN ZƏFƏRİ",
+      "highlightsHeading_az": "BEYNƏLXALQ İDMAN ZƏFƏRİ",
+      "highlightsHeading_en": "INTERNATIONAL SPORTS TRIUMPH",
+      "highlightsHeading_ru": "МЕЖДУНАРОДНЫЙ СПОРТИВНЫЙ ТРИУМФ",
+      "avatarYearTag": "🥇 ANKARA '26 · ALPAQUT",
+      "titleBadge": "🥇 VI Alpaqut Dünya Çempionatı — I Yer (Qızıl Medal, 55 kq)",
+      "titleBadge_az": "🥇 VI Alpaqut Dünya Çempionatı — I Yer (Qızıl Medal, 55 kq)",
+      "titleBadge_en": "🥇 6th Alpagut World Championship — 1st Place (Gold Medal, 55 kg)",
+      "titleBadge_ru": "🥇 VI Чемпионат мира по Алпагут — I место (Золото, 55 кг)",
+      "role": "Bakı Dövlət Rabitə və Nəqliyyat Kolleci tələbəsi · Dünya Çempionu (Alpaqut, 55 kq)",
+      "role_az": "Bakı Dövlət Rabitə və Nəqliyyat Kolleci tələbəsi · Dünya Çempionu (Alpaqut, 55 kq)",
+      "role_en": "Baku State Communications & Transport College Student · World Champion (Alpagut, 55 kg)",
+      "role_ru": "Студентка Бакинского гос. колледжа связи и транспорта · Чемпионка мира (Алпагут, 55 кг)",
+      "categories": [
+        "sports",
+        "international"
+      ],
+      "statusText": "Alpaqut VI Dünya Çempionatı · I Yer (Qızıl)",
+      "statusText_az": "Alpaqut VI Dünya Çempionatı · I Yer (Qızıl)",
+      "statusText_en": "6th Alpagut World Championship · 1st Place (Gold)",
+      "statusText_ru": "VI Чемпионат мира по Алпагут · I место (Золото)",
+      "quote": "Alpaqut üzrə VI Dünya Çempionatının fəxri kürsüsündə Azərbaycan bayrağını ucaldaraq birincilik qazanmaq kollecimiz və ölkəmiz adına böyük qürurdur!",
+      "quote_az": "Alpaqut üzrə VI Dünya Çempionatının fəxri kürsüsündə Azərbaycan bayrağını ucaldaraq birincilik qazanmaq kollecimiz və ölkəmiz adına böyük qürurdur!",
+      "quote_en": "Winning 1st place and raising the flag of Azerbaijan atop the podium at the 6th Alpagut World Championship is a tremendous honor for our college and nation!",
+      "quote_ru": "Завоевать 1-е место и поднять флаг Азербайджана на высшей ступени пьедестала VI Чемпионата мира по Алпагут — огромная гордость для нашего колледжа и страны!",
+      "flags": [
+        {
+          "emoji": "🇦🇿",
+          "name": "Azərbaycan",
+          "name_az": "Azərbaycan",
+          "name_en": "Azerbaijan",
+          "name_ru": "Азербайджан",
+          "note": "Azərbaycan Yığma Komandası · 55 kq",
+          "note_az": "Azərbaycan Yığma Komandası · 55 kq",
+          "note_en": "Azerbaijan National Team · 55 kg",
+          "note_ru": "Сборная Азербайджана · 55 кг"
+        },
+        {
+          "emoji": "🇹🇷",
+          "name": "Türkiyə",
+          "name_az": "Türkiyə",
+          "name_en": "Türkiye",
+          "name_ru": "Турция",
+          "note": "VI Alpaqut Dünya Çempionatı · Ankara 2026",
+          "note_az": "VI Alpaqut Dünya Çempionatı · Ankara 2026",
+          "note_en": "6th Alpagut World Championship · Ankara 2026",
+          "note_ru": "VI Чемпионат мира по Алпагут · Анкара 2026"
+        }
+      ],
+      "stats": [
+        {
+          "icon": "🥇",
+          "val": "I YER (QIZIL)",
+          "val_az": "I YER (QIZIL)",
+          "val_en": "1st PLACE (GOLD)",
+          "val_ru": "I МЕСТО (ЗОЛОТО)",
+          "label": "VI Alpaqut Dünya Çempionatı",
+          "label_az": "VI Alpaqut Dünya Çempionatı",
+          "label_en": "6th Alpagut World Championship",
+          "label_ru": "VI Чемпионат мира по Алпагут",
+          "sub": "Dünya Alpaqut Federasiyası · Çempion",
+          "sub_az": "Dünya Alpaqut Federasiyası · Çempion",
+          "sub_en": "World Alpagut Federation · Champion",
+          "sub_ru": "Всемирная федерация Алпагут · Чемпионка"
+        },
+        {
+          "icon": "🥋",
+          "val": "55 KQ · ANKARA 2026",
+          "val_az": "55 KQ · ANKARA 2026",
+          "val_en": "55 KG · ANKARA 2026",
+          "val_ru": "55 КГ · АНКАРА 2026",
+          "label": "Çəki kateqoriyası və Məkan",
+          "label_az": "Çəki kateqoriyası və Məkan",
+          "label_en": "Weight Division & Host City",
+          "label_ru": "Весовая категория и город",
+          "sub": "Bakı Dövlət Rabitə və Nəqliyyat Kolleci",
+          "sub_az": "Bakı Dövlət Rabitə və Nəqliyyat Kolleci",
+          "sub_en": "Baku State Communications & Transport College",
+          "sub_ru": "Бакинский гос. колледж связи и транспорта"
+        }
+      ],
+      "highlights": [
+        {
+          "year": "2026",
+          "flag": "🥇",
+          "country": "Türkiyə / Ankara",
+          "country_az": "Türkiyə / Ankara",
+          "country_en": "Türkiye / Ankara",
+          "country_ru": "Турция / Анкара",
+          "title": "VI Alpaqut Dünya Çempionatı — I Yer (Qızıl Medal, 55 kq)",
+          "title_az": "VI Alpaqut Dünya Çempionatı — I Yer (Qızıl Medal, 55 kq)",
+          "title_en": "6th Alpagut World Championship — 1st Place (Gold Medal, 55 kg)",
+          "title_ru": "VI Чемпионат мира по Алпагут — I место (Золотая медаль, 55 кг)",
+          "text": "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Dünya Alpaqut Federasiyasının Türkiyənin Ankara şəhərində keçirdiyi VI Dünya Çempionatında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
+          "text_az": "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Dünya Alpaqut Federasiyasının Türkiyənin Ankara şəhərində keçirdiyi VI Dünya Çempionatında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
+          "text_en": "Baku State Communications and Transport College student Rahila Ismayilova won 1st place at the 6th World Championship held by the World Alpagut Federation in Ankara, Türkiye, bringing great joy and pride to our college.",
+          "text_ru": "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира Всемирной федерации Алпагут в Анкаре (Турция), подарив коллективу огромную радость и гордость."
+        }
+      ],
+      "tags": [
+        "#Rahiləİsmayılova",
+        "#Alpaqut",
+        "#DünyaÇempionatı",
+        "#BirinciYer",
+        "#55kq",
+        "#Ankara2026",
+        "#BDRNK_FəxriTələbə"
+      ],
+      "tags_az": [
+        "#Rahiləİsmayılova",
+        "#Alpaqut",
+        "#DünyaÇempionatı",
+        "#BirinciYer",
+        "#55kq",
+        "#Ankara2026",
+        "#BDRNK_FəxriTələbə"
+      ],
+      "tags_en": [
+        "#RahilaIsmayilova",
+        "#Alpagut",
+        "#WorldChampionship",
+        "#FirstPlace",
+        "#55kg",
+        "#Ankara2026",
+        "#BDRNK_HonorStudent"
+      ],
+      "tags_ru": [
+        "#РахиляИсмаилова",
+        "#Алпагут",
+        "#ЧемпионатМира",
+        "#ПервоеМесто",
+        "#55кг",
+        "#Анкара2026",
+        "#БГКСТ_ПочетныйСтудент"
+      ],
+      "timeline": [
+        {
+          "year": "2026",
+          "badge": "🥇 Ankara 2026 · VI Alpaqut Dünya Çempionatı",
+          "badge_az": "🥇 Ankara 2026 · VI Alpaqut Dünya Çempionatı",
+          "badge_en": "🥇 Ankara 2026 · 6th Alpagut World Championship",
+          "badge_ru": "🥇 Анкара 2026 · VI Чемпионат мира по Алпагут",
+          "title": "Fəxri kürsünün 1-ci pilləsi — Qızıl Medal & Diplom",
+          "title_az": "Fəxri kürsünün 1-ci pilləsi — Qızıl Medal & Diplom",
+          "title_en": "1st Place Podium Finish — Gold Medal & Official Diploma",
+          "title_ru": "Высшая ступень пьедестала — Золотая медаль и диплом",
+          "desc": "Dünya Alpaqut Federasiyasının VI Dünya Çempionatında (55 kq) bütün rəqiblərini məğlub edərək birincilik qazanmışdır.",
+          "desc_az": "Dünya Alpaqut Federasiyasının VI Dünya Çempionatında (55 kq) bütün rəqiblərini məğlub edərək birincilik qazanmışdır.",
+          "desc_en": "Defeated all opponents in the 55 kg division at the 6th Alpagut World Championship to claim 1st place.",
+          "desc_ru": "Победила всех соперниц в весовой категории 55 кг на VI Чемпионате мира по Алпагут и заняла 1-е место."
+        }
+      ],
+      "fullBio": [
+        "🏆 NÖVBƏTİ QÜRURVERİCİ UĞURUMUZ!",
+        "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
+        "Rahiləni bu möhtəşəm nailiyyəti münasibətilə səmimi-qəlbdən təbrik edir, ona möhkəm iradə, yeni-yeni qələbələr, böyük uğurlar və qarşısına qoyduğu bütün hədəflərə çatmağı arzulayıram!",
+        "İnanıram ki, bu qələbə onun uğurlarla dolu yolunda daha bir gözəl başlanğıc olacaq! Uğurların bol, qələbələrin davamlı olsun, Rahilə! 🇦🇿🏆"
+      ],
+      "fullBio_az": [
+        "🏆 NÖVBƏTİ QÜRURVERİCİ UĞURUMUZ!",
+        "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
+        "Rahiləni bu möhtəşəm nailiyyəti münasibətilə səmimi-qəlbdən təbrik edir, ona möhkəm iradə, yeni-yeni qələbələr, böyük uğurlar və qarşısına qoyduğu bütün hədəflərə çatmağı arzulayıram!",
+        "İnanıram ki, bu qələbə onun uğurlarla dolu yolunda daha bir gözəl başlanğıc olacaq! Uğurların bol, qələbələrin davamlı olsun, Rahilə! 🇦🇿🏆"
+      ],
+      "fullBio_en": [
+        "🏆 OUR NEXT PROUD ACHIEVEMENT!",
+        "Rahila Ismayilova, a student of Baku State Communications and Transport College, won 1st place at the 6th Alpagut World Championship (55 kg), bringing immense joy and pride to our college community.",
+        "We sincerely congratulate Rahila on this remarkable achievement and wish her unwavering willpower, new victories, great success, and the realization of all her goals!",
+        "We believe this triumph marks another bright milestone on her journey filled with achievements! May your successes always be abundant and your victories continuous, Rahila! 🇦🇿🏆"
+      ],
+      "fullBio_ru": [
+        "🏆 НАШЕ ОЧЕРЕДНОЕ ГОРДОЕ ДОСТИЖЕНИЕ!",
+        "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут (55 кг), подарив нашему коллективу огромную радость и гордость.",
+        "От всей души поздравляем Рахилю с этим великолепным достижением и желаем ей крепкой воли, новых побед, больших успехов и достижения всех поставленных целей!",
+        "Верим, что эта победа станет ещё одним прекрасным началом на её пути, полном успехов! Пусть твоих успехов будет много, а победы — постоянными, Рахиля! 🇦🇿🏆"
+      ],
+      "certificates": [
+        {
+          "icon": "🥇",
+          "title": "VI Alpaqut Dünya Çempionatı — I Yer Diplomu və Qızıl Medal (55 kq)",
+          "title_az": "VI Alpaqut Dünya Çempionatı — I Yer Diplomu və Qızıl Medal (55 kq)",
+          "title_en": "6th Alpagut World Championship — 1st Place Diploma & Gold Medal (55 kg)",
+          "title_ru": "VI Чемпионат мира по Алпагут — Диплом I степени и золотая медаль (55 кг)",
+          "sub": "Dünya Alpaqut Federasiyası · Ankara, Türkiyə 2026",
+          "sub_az": "Dünya Alpaqut Federasiyası · Ankara, Türkiyə 2026",
+          "sub_en": "World Alpagut Federation · Ankara, Türkiye 2026",
+          "sub_ru": "Всемирная федерация Алпагут · Анкара, Турция 2026"
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "rahile_ismayilova_alpagut_1ci_yer_2026.jpg",
+          "caption": "Fəxri kürsüdə 1-ci yer: Azərbaycan bayrağı və çempionluq diplomu (Ankara 2026)",
+          "caption_az": "Fəxri kürsüdə 1-ci yer: Azərbaycan bayrağı və çempionluq diplomu (Ankara 2026)",
+          "caption_en": "1st place on the podium: Azerbaijan flag and championship diploma (Ankara 2026)",
+          "caption_ru": "1-е место на пьедестале: флаг Азербайджана и диплом чемпиона (Анкара 2026)"
+        },
+        {
+          "type": "image",
+          "src": "rahile_ismayilova_alpagut_podium_wide_2026.jpg",
+          "caption": "ALPAGUT VI Dünya Çempionatı — Mükafatlandırma mərasimi (Ankara, Türkiyə)",
+          "caption_az": "ALPAGUT VI Dünya Çempionatı — Mükafatlandırma mərasimi (Ankara, Türkiyə)",
+          "caption_en": "ALPAGUT 6th World Championship — Awards ceremony (Ankara, Türkiye)",
+          "caption_ru": "VI Чемпионат мира ALPAGUT — Церемония награждения (Анкара, Турция)"
+        },
+        {
+          "type": "image",
+          "src": "rahile_ismayilova_alpagut_poster_55kg_2026.jpg",
+          "caption": "Dünya Alpaqut Federasiyası — İsmayılova Rahilə (55 kq) rəsmi yarış posteri",
+          "caption_az": "Dünya Alpaqut Federasiyası — İsmayılova Rahilə (55 kq) rəsmi yarış posteri",
+          "caption_en": "World Alpagut Federation — Rahila Ismayilova (55 kg) official championship poster",
+          "caption_ru": "Всемирная федерация Алпагут — официальный постер Рахили Исмаиловой (55 кг)"
+        },
+        {
+          "type": "image",
+          "src": "rahile_ismayilova_alpagut_yigma_komanda_2026.jpg",
+          "caption": "Azərbaycan Alpaqut yığma komandası Heydər Əliyev Beynəlxalq Aeroportunda",
+          "caption_az": "Azərbaycan Alpaqut yığma komandası Heydər Əliyev Beynəlxalq Aeroportunda",
+          "caption_en": "Azerbaijan National Alpagut Team at Heydar Aliyev International Airport",
+          "caption_ru": "Сборная Азербайджана по Алпагут в Международном аэропорту Гейдар Алиев"
+        },
+        {
+          "type": "image",
+          "src": "rahile_ismayilova_alpagut_komanda_bayraq_2026.jpg",
+          "caption": "Rahilə İsmayılova və milli yığma üzvləri üçrəngli Azərbaycan bayrağı ilə",
+          "caption_az": "Rahilə İsmayılova və milli yığma üzvləri üçrəngli Azərbaycan bayrağı ilə",
+          "caption_en": "Rahila Ismayilova and national teammates with the tricolor flag of Azerbaijan",
+          "caption_ru": "Рахиля Исмаилова и члены сборной с государственным флагом Азербайджана"
+        }
+      ]
+    },
     {
       "id": "xumar-imranli",
       "fullName": "İmranlı Xumar",
@@ -23375,6 +23651,43 @@ function initSceneTransition() {
   ];
 
   const sportsTrophyData = {
+    alpagut: {
+      sport_az: "Alpaqut · Dünya Çempionatı",
+      sport_en: "Alpagut · World Championship",
+      sport_ru: "Алпагут · Чемпионат мира",
+      icon: "🥇",
+      trophyIcon: "🥋",
+      tier_az: "🥇 VI Dünya Çempionatı · I YER (QIZIL MEDAL)",
+      tier_en: "🥇 6th World Championship · 1st Place (Gold Medal)",
+      tier_ru: "🥇 VI Чемпионат мира · I Место (Золото)",
+      badgeClass: "medal-gold",
+      title_az: "Rahilə İsmayılova — VI Alpaqut Dünya Çempionatının Qalibi (55 kq)",
+      title_en: "Rahila Ismayilova — 6th Alpagut World Championship Winner (55 kg)",
+      title_ru: "Рахиля Исмаилова — Победительница VI Чемпионата мира по Алпагут (55 кг)",
+      desc_az: "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Türkiyənin Ankara şəhərində keçirilən Alpaqut üzrə VI Dünya Çempionatında birincilik qazanaraq Azərbaycan bayrağını fəxri kürsünün ən yüksək pilləsində dalğalandırmışdır.",
+      desc_en: "Baku State Communications and Transport College student Rahila Ismayilova won 1st place at the 6th Alpagut World Championship in Ankara, Türkiye, raising the Azerbaijani flag atop the championship podium.",
+      desc_ru: "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут в Анкаре (Турция), подняв флаг Азербайджана на высшую ступень пьедестала.",
+      year: "2026",
+      pills_az: [
+        { label: "Tələbə", val: "Rahilə İsmayılova" },
+        { label: "Nəticə", val: "Qızıl Medal & Diplom (I Yer)" },
+        { label: "Çəki", val: "55 kq · Dünya Çempionatı" },
+        { label: "Məkan", val: "Ankara, Türkiyə" }
+      ],
+      pills_en: [
+        { label: "Student", val: "Rahila Ismayilova" },
+        { label: "Result", val: "Gold Medal & Diploma (1st Place)" },
+        { label: "Division", val: "55 kg · World Championship" },
+        { label: "Host City", val: "Ankara, Türkiye" }
+      ],
+      pills_ru: [
+        { label: "Студентка", val: "Рахиля Исмаилова" },
+        { label: "Результат", val: "Золотая медаль и диплом (I место)" },
+        { label: "Категория", val: "55 кг · Чемпионат мира" },
+        { label: "Место", val: "Анкара, Турция" }
+      ],
+      linkedHonorId: "rahile-ismayilova"
+    },
     football: {
       sport_az: "Minifutbol (Qızlar)",
       sport_en: "Mini-football (Girls)",
@@ -23567,7 +23880,7 @@ function initSceneTransition() {
     }
   };
 
-  let activeSportKey = "football";
+  let activeSportKey = "alpagut";
 
   function renderTrophyCabinetStage() {
     const stage = document.getElementById("trophy-stage");
@@ -23581,8 +23894,12 @@ function initSceneTransition() {
     const title = data["title_" + lang] || data.title_az;
     const desc = data["desc_" + lang] || data.desc_az;
     const pills = data["pills_" + lang] || data.pills_az;
-    const ctaDiploma = typeof gT === "function" ? gT("trophy_cta_diploma") : "📜 Rəsmi Diplomuna Bax";
-    const ctaFilter = typeof gT === "function" ? gT("trophy_cta_filter") : "🎯 Bu İdman Üzrə Filtrlə";
+    const ctaDiploma = data.linkedHonorId
+      ? (lang === "en" ? "🏆 Winner File & Photos (5)" : lang === "ru" ? "🏆 Досье и фото (5)" : "🏆 Qalib Dosyesi & Fotolar (5)")
+      : (typeof gT === "function" ? gT("trophy_cta_diploma") : "📜 Rəsmi Diplomuna Bax");
+    const ctaFilter = data.linkedHonorId
+      ? (lang === "en" ? "📸 View Photo Gallery" : lang === "ru" ? "📸 Смотреть фотогалерею" : "📸 Fotoqalereyaya Bax")
+      : (typeof gT === "function" ? gT("trophy_cta_filter") : "🎯 Bu İdman Üzrə Filtrlə");
 
     stage.innerHTML = `
       <div class="trophy-pedestal-wrap">
@@ -23621,6 +23938,10 @@ function initSceneTransition() {
     const viewCertBtn = document.getElementById("trophy-view-cert-btn");
     if (viewCertBtn) {
       viewCertBtn.addEventListener("click", () => {
+        if (data.linkedHonorId && typeof window.openHonorModal === "function") {
+          window.openHonorModal(data.linkedHonorId, "bio");
+          return;
+        }
         const targetId = data.linkedCertId;
         const indexInFiltered = currentFilteredList.findIndex((c) => c.id === targetId);
         if (indexInFiltered !== -1) {
@@ -23639,6 +23960,10 @@ function initSceneTransition() {
     const filterGridBtn = document.getElementById("trophy-filter-grid-btn");
     if (filterGridBtn) {
       filterGridBtn.addEventListener("click", () => {
+        if (data.linkedHonorId && typeof window.openHonorModal === "function") {
+          window.openHonorModal(data.linkedHonorId, "gallery");
+          return;
+        }
         searchQuery = data.searchKeyword;
         const searchInput = document.getElementById("cert-search-input");
         if (searchInput) searchInput.value = data.searchKeyword;
@@ -29280,7 +29605,7 @@ window.switchLaborConfMedia = function (src, caption, badgeText, catTitle, btn) 
         .slice(0, 5);
       renderNewsCardsInto(stuProjGrid, projNews, "Tələbə Layihəsi");
       if (hStudents.length) {
-        const senan = hStudents[0];
+        const senan = hStudents.find((s) => s.id === "senan-mirzezade") || hStudents[0];
         const card = document.createElement("article");
         card.className = "portal-hub-card";
         card.style.cursor = "pointer";
