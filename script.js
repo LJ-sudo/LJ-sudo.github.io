@@ -5837,12 +5837,12 @@ const newsData = [
     "title_az": "🏆 Növbəti qürurverici uğurumuz: Rahilə İsmayılova Alpaqut Dünya Çempionatında birincilik qazandı!",
     "title_en": "🏆 Our Next Proud Victory: Rahila Ismayilova Wins 1st Place at the Alpagut World Championship!",
     "title_ru": "🏆 Наша очередная гордая победа: Рахиля Исмаилова заняла 1-е место на Чемпионате мира по Алпагут!",
-    "desc_az": "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında (VI Dünya Çempionatı, 55 kq) birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır...",
-    "desc_en": "Rahila Ismayilova, a student of Baku State Communications and Transport College, won 1st place at the 6th Alpagut World Championship (55 kg), bringing immense joy and pride to our college community...",
-    "desc_ru": "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут (55 кг), подарив коллективу огромную радость и гордость...",
-    "full_az": "🏆 NÖVBƏTİ QÜRURVERİCİ UĞURUMUZ!\n\nBakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.\n\nRahiləni bu möhtəşəm nailiyyəti münasibətilə səmimi-qəlbdən təbrik edir, ona möhkəm iradə, yeni-yeni qələbələr, böyük uğurlar və qarşısına qoyduğu bütün hədəflərə çatmağı arzulayıram!\n\nİnanıram ki, bu qələbə onun uğurlarla dolu yolunda daha bir gözəl başlanğıc olacaq!\n\nUğurların bol, qələbələrin davamlı olsun, Rahilə! 🇦🇿🏆",
-    "full_en": "🏆 OUR NEXT PROUD ACHIEVEMENT!\n\nRahila Ismayilova, a student of Baku State Communications and Transport College, won 1st place at the 6th Alpagut World Championship (55 kg), bringing immense joy and pride to our entire college community.\n\nWe sincerely congratulate Rahila on this remarkable achievement and wish her unwavering determination, new victories, great success, and the fulfillment of all her goals!\n\nWe believe this triumph will be another bright beginning along her path filled with accomplishments!\n\nMay your successes be abundant and your victories continuous, Rahila! 🇦🇿🏆",
-    "full_ru": "🏆 НАШЕ ОЧЕРЕДНОЕ ГОРДОЕ ДОСТИЖЕНИЕ!\n\nСтудентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут (55 кг), подарив нашему коллективу огромную радость и гордость.\n\nОт всей души поздравляем Рахилю с этим великолепным достижением и желаем ей крепкой воли, новых побед, больших успехов и достижения всех поставленных целей!\n\nУверены, что эта победа станет ещё одним прекрасным началом на её пути, полном успехов!\n\nПусть твоих успехов будет много, а победы — постоянными, Рахиля! 🇦🇿🏆",
+    "desc_az": "11–14 dekabr tarixlərində Türkiyənin Ankara şəhərində keçirilən VI Alpaqut Dünya Çempionatında Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova birincilik qazanmış və qızıl medalla mükafatlandırılmışdır...",
+    "desc_en": "At the 6th Alpagut World Championship held on 11–14 December in Ankara, Türkiye, Baku State Communications and Transport College student Rahila Ismayilova won 1st place and was awarded the gold medal...",
+    "desc_ru": "На VI Чемпионате мира по Алпагут, прошедшем 11–14 декабря в Анкаре (Турция), студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место и была награждена золотой медалью...",
+    "full_az": "🏆 NÖVBƏTİ QÜRURVERİCİ UĞURUMUZ!\n\n11–14 dekabr tarixlərində Türkiyənin Ankara şəhərində keçirilən VI Alpaqut Dünya Çempionatında Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova böyük uğura imza ataraq birincilik qazanmış və qızıl medalla mükafatlandırılmışdır! 🇦🇿🏆\n\nRahilə qızımızın bu möhtəşəm nailiyyəti bizi sonsuz sevindirir və qürurlandırır. Onu qazandığı dünya çempionluğu münasibətilə səmimi-qəlbdən təbrik edir, möhkəm iradə, tükənməz enerji, yeni-yeni qələbələr və daha böyük zirvələr arzulayıram.\n\nƏminik ki, bu uğur onun idman həyatında yeni nailiyyətlərə aparan yolun başlanğıcıdır.\n\nUğurların bol, qələbələrin davamlı olsun, Rahilə! Səninlə fəxr edirik! 🇦🇿❤️",
+    "full_en": "🏆 OUR NEXT PROUD ACHIEVEMENT!\n\nAt the 6th Alpagut World Championship held on 11–14 December in Ankara, Türkiye, Baku State Communications and Transport College student Rahila Ismayilova achieved a great triumph, winning 1st place and being awarded the gold medal! 🇦🇿🏆\n\nThis magnificent achievement of our student Rahila fills us with boundless joy and pride. We sincerely congratulate her on becoming World Champion and wish her strong willpower, endless energy, new victories, and even greater heights.\n\nWe are confident that this success is the beginning of a journey leading to new achievements in her sporting career.\n\nMay your successes be abundant and your victories continuous, Rahila! We are proud of you! 🇦🇿❤️",
+    "full_ru": "🏆 НАШЕ ОЧЕРЕДНОЕ ГОРДОЕ ДОСТИЖЕНИЕ!\n\nНа VI Чемпионате мира по Алпагут, проходившем 11–14 декабря в Анкаре (Турция), студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова добилась большого успеха, заняла 1-е место и была награждена золотой медалью! 🇦🇿🏆\n\nЭто великолепное достижение нашей студентки Рахили безмерно радует нас и наполняет гордостью. От всей души поздравляем её с титулом чемпионки мира, желаем крепкой воли, неиссякаемой энергии, новых побед и ещё более высоких вершин.\n\nМы уверены, что этот успех — начало пути к новым достижениям в её спортивной жизни.\n\nПусть твоих успехов будет много, а победы — постоянными, Рахиля! Мы гордимся тобой! 🇦🇿❤️",
     "date": "13 Dekabr 2026",
     "date_az": "13 Dekabr 2026",
     "date_en": "13 December 2026",
@@ -16887,10 +16887,10 @@ function initSceneTransition() {
           "title_az": "VI Alpaqut Dünya Çempionatı — I Yer (Qızıl Medal, 55 kq)",
           "title_en": "6th Alpagut World Championship — 1st Place (Gold Medal, 55 kg)",
           "title_ru": "VI Чемпионат мира по Алпагут — I место (Золотая медаль, 55 кг)",
-          "text": "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Dünya Alpaqut Federasiyasının Türkiyənin Ankara şəhərində keçirdiyi VI Dünya Çempionatında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
-          "text_az": "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Dünya Alpaqut Federasiyasının Türkiyənin Ankara şəhərində keçirdiyi VI Dünya Çempionatında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
-          "text_en": "Baku State Communications and Transport College student Rahila Ismayilova won 1st place at the 6th World Championship held by the World Alpagut Federation in Ankara, Türkiye, bringing great joy and pride to our college.",
-          "text_ru": "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира Всемирной федерации Алпагут в Анкаре (Турция), подарив коллективу огромную радость и гордость."
+          "text": "11–14 dekabr tarixlərində Türkiyənin Ankara şəhərində keçirilən VI Alpaqut Dünya Çempionatında Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova birincilik qazanmış və qızıl medalla mükafatlandırılmışdır.",
+          "text_az": "11–14 dekabr tarixlərində Türkiyənin Ankara şəhərində keçirilən VI Alpaqut Dünya Çempionatında Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova birincilik qazanmış və qızıl medalla mükafatlandırılmışdır.",
+          "text_en": "At the 6th Alpagut World Championship held on 11–14 December in Ankara, Türkiye, Baku State Communications and Transport College student Rahila Ismayilova won 1st place and was awarded the gold medal.",
+          "text_ru": "На VI Чемпионате мира по Алпагут, проходившем 11–14 декабря в Анкаре (Турция), студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место и была награждена золотой медалью."
         }
       ],
       "tags": [
@@ -16948,27 +16948,31 @@ function initSceneTransition() {
       ],
       "fullBio": [
         "🏆 NÖVBƏTİ QÜRURVERİCİ UĞURUMUZ!",
-        "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
-        "Rahiləni bu möhtəşəm nailiyyəti münasibətilə səmimi-qəlbdən təbrik edir, ona möhkəm iradə, yeni-yeni qələbələr, böyük uğurlar və qarşısına qoyduğu bütün hədəflərə çatmağı arzulayıram!",
-        "İnanıram ki, bu qələbə onun uğurlarla dolu yolunda daha bir gözəl başlanğıc olacaq! Uğurların bol, qələbələrin davamlı olsun, Rahilə! 🇦🇿🏆"
+        "11–14 dekabr tarixlərində Türkiyənin Ankara şəhərində keçirilən VI Alpaqut Dünya Çempionatında Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova böyük uğura imza ataraq birincilik qazanmış və qızıl medalla mükafatlandırılmışdır! 🇦🇿🏆",
+        "Rahilə qızımızın bu möhtəşəm nailiyyəti bizi sonsuz sevindirir və qürurlandırır. Onu qazandığı dünya çempionluğu münasibətilə səmimi-qəlbdən təbrik edir, möhkəm iradə, tükənməz enerji, yeni-yeni qələbələr və daha böyük zirvələr arzulayıram.",
+        "Əminik ki, bu uğur onun idman həyatında yeni nailiyyətlərə aparan yolun başlanğıcıdır.",
+        "Uğurların bol, qələbələrin davamlı olsun, Rahilə! Səninlə fəxr edirik! 🇦🇿❤️"
       ],
       "fullBio_az": [
         "🏆 NÖVBƏTİ QÜRURVERİCİ UĞURUMUZ!",
-        "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Alpaqut idman yarışlarında birincilik qazanaraq kollektivimizə böyük sevinc və qürur yaşatmışdır.",
-        "Rahiləni bu möhtəşəm nailiyyəti münasibətilə səmimi-qəlbdən təbrik edir, ona möhkəm iradə, yeni-yeni qələbələr, böyük uğurlar və qarşısına qoyduğu bütün hədəflərə çatmağı arzulayıram!",
-        "İnanıram ki, bu qələbə onun uğurlarla dolu yolunda daha bir gözəl başlanğıc olacaq! Uğurların bol, qələbələrin davamlı olsun, Rahilə! 🇦🇿🏆"
+        "11–14 dekabr tarixlərində Türkiyənin Ankara şəhərində keçirilən VI Alpaqut Dünya Çempionatında Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova böyük uğura imza ataraq birincilik qazanmış və qızıl medalla mükafatlandırılmışdır! 🇦🇿🏆",
+        "Rahilə qızımızın bu möhtəşəm nailiyyəti bizi sonsuz sevindirir və qürurlandırır. Onu qazandığı dünya çempionluğu münasibətilə səmimi-qəlbdən təbrik edir, möhkəm iradə, tükənməz enerji, yeni-yeni qələbələr və daha böyük zirvələr arzulayıram.",
+        "Əminik ki, bu uğur onun idman həyatında yeni nailiyyətlərə aparan yolun başlanğıcıdır.",
+        "Uğurların bol, qələbələrin davamlı olsun, Rahilə! Səninlə fəxr edirik! 🇦🇿❤️"
       ],
       "fullBio_en": [
         "🏆 OUR NEXT PROUD ACHIEVEMENT!",
-        "Rahila Ismayilova, a student of Baku State Communications and Transport College, won 1st place at the 6th Alpagut World Championship (55 kg), bringing immense joy and pride to our college community.",
-        "We sincerely congratulate Rahila on this remarkable achievement and wish her unwavering willpower, new victories, great success, and the realization of all her goals!",
-        "We believe this triumph marks another bright milestone on her journey filled with achievements! May your successes always be abundant and your victories continuous, Rahila! 🇦🇿🏆"
+        "At the 6th Alpagut World Championship held on 11–14 December in Ankara, Türkiye, Baku State Communications and Transport College student Rahila Ismayilova achieved a great triumph, winning 1st place and being awarded the gold medal! 🇦🇿🏆",
+        "This magnificent achievement of our student Rahila fills us with boundless joy and pride. We sincerely congratulate her on becoming World Champion and wish her strong willpower, endless energy, new victories, and even greater heights.",
+        "We are confident that this success is the beginning of a journey leading to new achievements in her sporting career.",
+        "May your successes be abundant and your victories continuous, Rahila! We are proud of you! 🇦🇿❤️"
       ],
       "fullBio_ru": [
         "🏆 НАШЕ ОЧЕРЕДНОЕ ГОРДОЕ ДОСТИЖЕНИЕ!",
-        "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут (55 кг), подарив нашему коллективу огромную радость и гордость.",
-        "От всей души поздравляем Рахилю с этим великолепным достижением и желаем ей крепкой воли, новых побед, больших успехов и достижения всех поставленных целей!",
-        "Верим, что эта победа станет ещё одним прекрасным началом на её пути, полном успехов! Пусть твоих успехов будет много, а победы — постоянными, Рахиля! 🇦🇿🏆"
+        "На VI Чемпионате мира по Алпагут, проходившем 11–14 декабря в Анкаре (Турция), студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова добилась большого успеха, заняла 1-е место и была награждена золотой медалью! 🇦🇿🏆",
+        "Это великолепное достижение нашей студентки Рахили безмерно радует нас и наполняет гордостью. От всей души поздравляем её с титулом чемпионки мира, желаем крепкой воли, неиссякаемой энергии, новых побед и ещё более высоких вершин.",
+        "Мы уверены, что этот успех — начало пути к новым достижениям в её спортивной жизни.",
+        "Пусть твоих успехов будет много, а победы — постоянными, Рахиля! Мы гордимся тобой! 🇦🇿❤️"
       ],
       "certificates": [
         {
@@ -23664,9 +23668,9 @@ function initSceneTransition() {
       title_az: "Rahilə İsmayılova — VI Alpaqut Dünya Çempionatının Qalibi (55 kq)",
       title_en: "Rahila Ismayilova — 6th Alpagut World Championship Winner (55 kg)",
       title_ru: "Рахиля Исмаилова — Победительница VI Чемпионата мира по Алпагут (55 кг)",
-      desc_az: "Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova Türkiyənin Ankara şəhərində keçirilən Alpaqut üzrə VI Dünya Çempionatında birincilik qazanaraq Azərbaycan bayrağını fəxri kürsünün ən yüksək pilləsində dalğalandırmışdır.",
-      desc_en: "Baku State Communications and Transport College student Rahila Ismayilova won 1st place at the 6th Alpagut World Championship in Ankara, Türkiye, raising the Azerbaijani flag atop the championship podium.",
-      desc_ru: "Студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место на VI Чемпионате мира по Алпагут в Анкаре (Турция), подняв флаг Азербайджана на высшую ступень пьедестала.",
+      desc_az: "11–14 dekabr tarixlərində Türkiyənin Ankara şəhərində keçirilən VI Alpaqut Dünya Çempionatında Bakı Dövlət Rabitə və Nəqliyyat Kollecinin tələbəsi Rahilə İsmayılova birincilik qazanmış və qızıl medalla mükafatlandırılmışdır.",
+      desc_en: "At the 6th Alpagut World Championship held on 11–14 December in Ankara, Türkiye, Baku State Communications and Transport College student Rahila Ismayilova won 1st place and was awarded the gold medal.",
+      desc_ru: "На VI Чемпионате мира по Алпагут, проходившем 11–14 декабря в Анкаре (Турция), студентка Бакинского государственного колледжа связи и транспорта Рахиля Исмаилова заняла 1-е место и была награждена золотой медалью.",
       year: "2026",
       pills_az: [
         { label: "Tələbə", val: "Rahilə İsmayılova" },
