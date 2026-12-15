@@ -544,7 +544,7 @@ const i18n = {
     why_struct_title: "Struktur və Müasir İxtisaslar",
     why_struct_desc: "Rəhbərlik, İnzibati İdarə Heyəti, Şöbələr və rabitə-nəqliyyat sektorunun ən tələbatlı ixtisas proqramları.",
     why_struct_cta: "Strukturla tanış ol →",
-    why_news_title: "Tələbə Həyatı və 99+ Rəsmi Xəbər",
+    why_news_title: "Tələbə Həyatı və 100+ Rəsmi Xəbər",
     why_news_desc: "Kollecdə keçirilən bütün elmi konfranslar, idman qələbələri, maarifləndirici tədbirlər və rəsmi xronika.",
     why_news_cta: "Xəbərləri oxu →",
     nr_press_center: "BDRNK RƏSMİ MƏTBUAT MƏRKƏZİ",
@@ -2172,7 +2172,7 @@ const i18n = {
     why_struct_title: "Structure & Modern Majors",
     why_struct_desc: "Leadership, Administrative Board, Departments, and the most in-demand programs in telecom and transport.",
     why_struct_cta: "Explore Structure →",
-    why_news_title: "Campus Life & 99+ Official News",
+    why_news_title: "Campus Life & 100+ Official News",
     why_news_desc: "All scientific conferences, sports victories, educational seminars, and official college chronicles.",
     why_news_cta: "Read News →",
     nr_press_center: "BDRNK OFFICIAL PRESS CENTER",
@@ -3798,7 +3798,7 @@ const i18n = {
     why_struct_title: "Структура и специальности",
     why_struct_desc: "Руководство, административный совет, отделения и самые востребованные специальности связи и транспорта.",
     why_struct_cta: "Ознакомиться со структурой →",
-    why_news_title: "Студенческая жизнь и 99+ новостей",
+    why_news_title: "Студенческая жизнь и 100+ новостей",
     why_news_desc: "Все научные конференции, спортивные победы, просветительские мероприятия и официальная хроника.",
     why_news_cta: "Читать новости →",
     nr_press_center: "ОФИЦИАЛЬНЫЙ ПРЕСС-ЦЕНТР БГКСТ",
@@ -13942,7 +13942,7 @@ function initForm() {
       } else if (mode === "library") {
         if (typeof window.switchWorkspaceTab === "function") {
           window.switchWorkspaceTab("library", { scrollToTop: false, updateUrl: true, focusAnchor: "library-books-pane" });
-          setTimeout(() => document.getElementById("lib-books-search")?.focus(), 250);
+          setTimeout(() => document.getElementById("library-search")?.focus(), 250);
         }
       } else if (mode === "cabinet") {
         window.openEcabinetModal?.();
@@ -27491,6 +27491,8 @@ function initGlobalSearchModule() {
       const worksCount = (auth.works || []).length;
       const badgeText = l === "en" ? "Researcher" : l === "ru" ? "Исследователь" : "Tədqiqatçı";
 
+      const worksLabel = l === "en" ? " scientific works)" : l === "ru" ? " научных работ)" : " elmi əsər)";
+
       catalog.push({
         type: "science",
         category: "science",
@@ -27498,7 +27500,7 @@ function initGlobalSearchModule() {
         icon: "🔬",
         badge: badgeText,
         title: authName,
-        desc: authRole + " · " + dept + " (" + worksCount + " elmi əsər)",
+        desc: authRole + " · " + dept + " (" + worksCount + worksLabel,
         tokens: [authName, authRole, dept, "alim", "muellim", "meqale", "elmi", "tedqiqat", "ayten namazova"].join(" ").toLowerCase(),
         action: () => {
           const sec = document.getElementById("science-portal") || document.getElementById("science");
@@ -27512,12 +27514,14 @@ function initGlobalSearchModule() {
         const jTitle = w["journal_" + l] || w.journal_az || w.journal || "";
         const cTitle = w["country_" + l] || w.country_az || "";
 
+        const pubSuffix = l === "en" ? " • Publication" : l === "ru" ? " • Публикация" : " • Nəşr";
+
         catalog.push({
           type: "science",
           category: "science",
           categories: ["science"],
           icon: "📄",
-          badge: (w.country_code || "AZ") + " • Nəşr",
+          badge: (w.country_code || "AZ") + pubSuffix,
           title: artTitle,
           desc: authName + " · " + jTitle + (cTitle ? " (" + cTitle + ")" : ""),
           tokens: [artTitle, authName, jTitle, cTitle, "meqale", "jurnal", "nesr", "konfrans", "beynelxalq"].join(" ").toLowerCase(),
@@ -27624,9 +27628,9 @@ function initGlobalSearchModule() {
         desc: aText.slice(0, 120) + "...",
         tokens: [qText, aText, "qebul", "bal", "dim", "sec", "portal edu az", "imtahan", "teqaud", "subbakalavr", "odenisli", "dovlet sifarisli", "novbe"].join(" ").toLowerCase(),
         action: () => {
-          const sec = document.getElementById("faq");
+          const sec = document.getElementById("faq-accordion") || document.getElementById("admission-faq");
           sec?.scrollIntoView({ behavior: "smooth" });
-          const items = document.querySelectorAll(".faq-item");
+          const items = document.querySelectorAll("#faq-accordion .faq-item");
           if (items[fIdx]) {
             items[fIdx].classList.add("active");
             items[fIdx].querySelector(".faq-answer")?.classList.add("open");
@@ -27635,18 +27639,18 @@ function initGlobalSearchModule() {
       });
     });
 
-    // Admission Calculator
+    // Admission Calculator / Official Admission Table
     catalog.push({
       type: "faq",
       category: "faq",
       categories: ["faq", "majors"],
       icon: "🧮",
-      badge: "İnteraktiv Alət",
-      title: "Qəbul Şansı və Bal Kalkulyatoru",
-      desc: "Topladığınız imtahan balını daxil edərək kollecimizdəki 14 ixtisasa qəbul şansınızı dərhal hesablayın",
-      tokens: "bal kalkulyatoru qebul sansi hesablayici kecid bali ixtisas seximi imtahan neticesi",
+      badge: l === "en" ? "Interactive Table" : l === "ru" ? "Интерактивная таблица" : "İnteraktiv Cədvəl",
+      title: l === "en" ? "Official Admission Indicators & Specialties Table" : l === "ru" ? "Официальная таблица приёма по специальностям" : "İxtisaslar Üzrə Rəsmi Qəbul Cədvəli",
+      desc: l === "en" ? "View official SEC admission quotas and indicators across all 14 specialties (9-year & 11-year basis)" : l === "ru" ? "Официальные квоты и показатели приёма ГЭЦ по всем 14 специальностям (на базе 9 и 11 классов)" : "Dövlət İmtahan Mərkəzinin təsdiqlədiyi 9-illik və 11-illik qəbul göstəriciləri və 14 ixtisas üzrə plan yerləri",
+      tokens: "bal kalkulyatoru qebul sansi hesablayici kecid bali ixtisas seximi imtahan neticesi cedvel kvota",
       action: () => {
-        const sec = document.getElementById("calculator-section") || document.getElementById("calculator") || document.getElementById("faq");
+        const sec = document.getElementById("admission-calculator") || document.getElementById("admission-results");
         sec?.scrollIntoView({ behavior: "smooth" });
       }
     });
@@ -27681,9 +27685,9 @@ function initGlobalSearchModule() {
       category: "news",
       categories: ["news"],
       icon: "🇦🇿",
-      badge: "Zəfər",
-      title: "Qarabağ Zəfər Salnaməsi — Ağdam, Xankəndi və Şuşa",
-      desc: "Kollec müəllim və tələbə heyətinin işğaldan azad edilmiş torpaqlara səfərləri, tarixi videoçarx və xatirələr",
+      badge: l === "en" ? "Victory" : l === "ru" ? "Победа" : "Zəfər",
+      title: l === "en" ? "Karabakh Victory Chronicle — Aghdam, Khankendi & Shusha" : l === "ru" ? "Летопись Победы в Карабахе — Агдам, Ханкенди и Шуша" : "Qarabağ Zəfər Salnaməsi — Ağdam, Xankəndi və Şuşa",
+      desc: l === "en" ? "Visits of college faculty and students to liberated territories, historical video chronicle and memories" : l === "ru" ? "Поездки преподавателей и студентов колледжа на освобождённые территории, исторический видеоролик и воспоминания" : "Kollec müəllim və tələbə heyətinin işğaldan azad edilmiş torpaqlara səfərləri, tarixi videoçarx və xatirələr",
       tokens: "qarabag zefer agdam xankendi susa sefer salname karabakh victory sehidler qelebe",
       action: () => {
         const sec = document.getElementById("qarabag");
@@ -28730,6 +28734,7 @@ function initTeacherCertificatesModule() {
     const statusLabel = l === "en" ? "Registry Status:" : l === "ru" ? "Статус в реестре:" : "Reyestr Statusu:";
     const verifiedText = l === "en" ? "Officially Verified by BDRNK Methodical Council" : l === "ru" ? "Официально подтверждено Методическим Советом BDRNK" : "BDRNK Metodik Şurası Tərəfindən Təsdiqlənmişdir";
     const closeBtnText = l === "en" ? "Close" : l === "ru" ? "Закрыть" : "Pəncərəni Bağla";
+    const specDescLabel = l === "en" ? "Specialization Description & Competencies:" : l === "ru" ? "Описание специализации и компетенции:" : "İxtisaslaşma Təsviri və Kompetensiyalar:";
 
     modalBody.innerHTML = `
       <div style="padding: 10px 0;">
@@ -28770,7 +28775,7 @@ function initTeacherCertificatesModule() {
         </div>
 
         <div style="margin-bottom:20px;">
-          <h4 style="font-size:0.9rem; font-weight:700; color:var(--text); margin:0 0 6px;">İxtisaslaşma Təsviri və Kompetensiyalar:</h4>
+          <h4 style="font-size:0.9rem; font-weight:700; color:var(--text); margin:0 0 6px;">${specDescLabel}</h4>
           <p style="font-size:0.88rem; color:var(--text-dim); line-height:1.6; margin:0;">${desc}</p>
         </div>
 

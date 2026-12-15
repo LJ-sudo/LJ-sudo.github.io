@@ -64,11 +64,14 @@
     graduates: "about",
 
     admission: "admission",
+    "admission-results": "admission",
+    "admission-calculator": "admission",
     "admission-overview": "admission",
     "admission-roadmap": "admission",
     "admission-docs": "admission",
     "admission-majors": "admission",
     "admission-faq": "admission",
+    "admission-archive": "admission",
 
     structure: "structure",
     director: "director",
@@ -117,6 +120,7 @@
     "student-competitions-section": "students",
 
     "teacher-certificates": "certificates",
+    "certificates": "students",
     "cert-grid": "students",
 
     news: "news",
