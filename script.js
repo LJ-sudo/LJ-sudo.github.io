@@ -1366,13 +1366,14 @@ const i18n = {
     labor_conf_c3_d: "Tələbələrimizin nəzəri biliklərini istehsalat sahələrində birbaşa tətbiq etməsi üçün zəmin yaradılması.",
     labor_conf_c4_t: "Məzun Karyera Nəticələri",
     labor_conf_c4_d: "Məzunların məşğulluq reytinqinin artırılması və aparıcı dövlət və özəl qurumlarda işlə təminatı.",
-    t_cert_stat1_lbl: "Beynəlxalq Sertifikat",
+    t_cert_stat1_lbl: "Rəsmi Sertifikat",
     t_cert_stat2_lbl: "Qlobal Təhsil Şurası",
     t_cert_stat3_lbl: "Beynəlxalq Təhsil Standartı",
     t_cert_stat4_lbl: "Fərqlənmə Dərəcəsi",
     t_cert_filter_all: "Hamısı",
     t_cert_filter_ieqc: "Beynəlxalq IEQC",
-    t_cert_search_ph: "Müəllim adı (Könül, Vüsalə, Ziba, Səidə, Aytən, Xumar) və ya fənn axtar...",
+    t_cert_filter_milli: "Milli / Rəqəmsal",
+    t_cert_search_ph: "Müəllim adı (Bikəxanım, Fəxriyyə, Səidə, Ziba, Aytən, Könül, Vüsalə, Xumar) və ya fənn axtar...",
     t_cert_search_aria: "Sertifikat axtar",
     t_cert_clear_aria: "Təmizlə",
     t_cert_meta_info_txt: "sertifikat göstərilir",
@@ -2993,13 +2994,14 @@ const i18n = {
     labor_conf_c3_d: "Empowering our students to directly apply theoretical foundations in hands-on production environments.",
     labor_conf_c4_t: "Graduate Career Outcomes",
     labor_conf_c4_d: "Boosting graduate employability rates and securing job placements in foremost public and private institutions.",
-    t_cert_stat1_lbl: "International Certificate",
+    t_cert_stat1_lbl: "Official Certificates",
     t_cert_stat2_lbl: "Global Education Council",
     t_cert_stat3_lbl: "International Educational Standard",
     t_cert_stat4_lbl: "Distinction Grade",
     t_cert_filter_all: "All",
     t_cert_filter_ieqc: "International IEQC",
-    t_cert_search_ph: "Search teacher name (Konul, Vusala, Ziba, Saida, Ayten, Khumar) or subject...",
+    t_cert_filter_milli: "National / Digital",
+    t_cert_search_ph: "Search teacher name (Bikakhanim, Fakhriyya, Saida, Ziba, Ayten, Konul, Vusala, Khumar) or subject...",
     t_cert_search_aria: "Search certificates",
     t_cert_clear_aria: "Clear",
     t_cert_meta_info_txt: "certificates shown",
@@ -4619,13 +4621,14 @@ const i18n = {
     labor_conf_c3_d: "Создание условий для непосредственного применения студентами теоретических знаний на производственных площадках.",
     labor_conf_c4_t: "Карьерные результаты выпускников",
     labor_conf_c4_d: "Повышение уровня трудоустройства выпускников и обеспечение занятости в ведущих государственных и частных структурах.",
-    t_cert_stat1_lbl: "Международный сертификат",
+    t_cert_stat1_lbl: "Официальных сертификатов",
     t_cert_stat2_lbl: "Глобальный совет по образованию",
     t_cert_stat3_lbl: "Международный стандарт образования",
     t_cert_stat4_lbl: "Степень отличия",
     t_cert_filter_all: "Все",
     t_cert_filter_ieqc: "Международный IEQC",
-    t_cert_search_ph: "Поиск по имени преподавателя (Кёнуль, Вюсаля, Зиба, Саида, Айтен, Хумар) или предмету...",
+    t_cert_filter_milli: "Национальные / Цифровые",
+    t_cert_search_ph: "Поиск по имени преподавателя (Бикеханым, Фахрия, Саида, Зиба, Айтен, Кёнуль, Вюсаля, Хумар) или предмету...",
     t_cert_search_aria: "Поиск сертификатов",
     t_cert_clear_aria: "Очистить",
     t_cert_meta_info_txt: "сертификатов показано",
@@ -27790,7 +27793,7 @@ function initGlobalSearchModule() {
     if (typeof teacherCertificatesData !== "undefined" && Array.isArray(teacherCertificatesData)) {
       teacherCertificatesData.forEach(cert => {
         const title = cert["title_" + l] || cert.title_az || "";
-        const teacher = cert.teacher || "";
+        const teacher = cert["teacher_" + l] || cert.teacher || "";
         const org = cert["issuer_" + l] || cert.issuer_az || "";
         const cat = cert.category || "";
         catalog.push({
@@ -27801,7 +27804,7 @@ function initGlobalSearchModule() {
           badge: l === "en" ? "Honored Faculty" : l === "ru" ? "Почетный Сотрудник" : "Fəxri Əməkdaş",
           title: teacher + " — " + title,
           desc: org + " (" + (cert.year || "2024") + ") · " + (cert["badge_" + l] || cert.badge_az || ""),
-          tokens: [teacher, title, org, cat, cert.dept || "", "fexri emekdas", "fəxri əməkdaş", "fexri", "emekdaslarimiz", "muellim", "müəllim", "sertifikat", "beynelxalq", "beynəlxalq", "beynelxalq sertifikatlar", "pdf", "ixtisasartirma", "arti", "nazirlik", "pedaqoji"].join(" ").toLowerCase(),
+          tokens: [teacher, cert.teacher || "", cert.teacher_en || "", cert.teacher_ru || "", title, org, cat, cert.dept || "", cert.dept_en || "", cert.dept_ru || "", "fexri emekdas", "fəxri əməkdaş", "fexri", "emekdaslarimiz", "muellim", "müəllim", "sertifikat", "beynelxalq", "beynəlxalq", "beynelxalq sertifikatlar", "reqemsal ufuqler", "milli", "pdf", "ixtisasartirma", "arti", "nazirlik", "pedaqoji"].join(" ").toLowerCase(),
           action: () => {
             const sec = document.getElementById("teacher-certificates");
             sec?.scrollIntoView({ behavior: "smooth" });
@@ -28143,6 +28146,68 @@ if (document.readyState === "loading") {
 
 /* ═══════════════ TEACHER CERTIFICATES & HONORED FACULTY DATA & MODULE ═══════════════ */
 const teacherCertificatesData = [
+  {
+    id: "tcert-bikexanim-01",
+    teacher: "Bikəxanım Yüzbaşyeva",
+    teacher_en: "Bikakhanim Yuzbashyeva",
+    teacher_ru: "Бикеханым Юзбашыева",
+    dept: "Ümumtəhsil",
+    dept_en: "General Education",
+    dept_ru: "Общее образование",
+    category: "milli",
+    badge_az: "RİNN & İRİA · Rəqəmsal Üfüqlər (Qızıl)",
+    badge_en: "MDDT & IDDA · Digital Horizons (Gold)",
+    badge_ru: "МЦРТ и АИЦР · Цифровые горизонты (Золото)",
+    badgeClass: "badge-gold",
+    icon: "🏅",
+    year: "2026",
+    title_az: '"Rəqəmsal Üfüqlər" Milli Rəqəmsal Savadlılıq Təlim Proqramı — "Təməl" Səviyyəsi (Qızıl)',
+    title_en: '"Digital Horizons" National Digital Literacy Training Program — Foundation Level (Gold)',
+    title_ru: 'Национальная программа цифровой грамотности «Цифровые горизонты» — Базовый уровень (Золото)',
+    issuer_az: "Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi & İnnovasiya və Rəqəmsal İnkişaf Agentliyi (Fərid Osmanov)",
+    issuer_en: "Ministry of Digital Development and Transport of Azerbaijan & Innovation and Digital Development Agency (Farid Osmanov)",
+    issuer_ru: "Министерство цифрового развития и транспорта Азербайджана и Агентство инноваций и цифрового развития (Фарид Османов)",
+    regNo: "DHFG001665",
+    hours: "17 Dekabr 2026 · Təməl Səviyyə (Qızıl)",
+    hours_en: "17 December 2026 · Foundation Level (Gold)",
+    hours_ru: "17 декабря 2026 · Базовый уровень (Золото)",
+    desc_az: "Ümumtəhsil fənləri müəllimi Bikəxanım Yüzbaşyevanın İnnovasiya və Rəqəmsal İnkişaf Agentliyinin (İRİA) təşkilatçılığı ilə həyata keçirilən 'Rəqəmsal Üfüqlər' Milli Rəqəmsal Savadlılıq Təlim Proqramının 'Təməl' səviyyəsini Qızıl nişanla uğurla tamamlamasına görə təqdim olunmuş rəsmi sertifikat.",
+    desc_en: "Official Gold-level certificate awarded to General Education Teacher Bikakhanim Yuzbashyeva for successfully completing the Foundation Level of the 'Digital Horizons' National Digital Literacy Training Program organized by the Innovation and Digital Development Agency (IDDA).",
+    desc_ru: "Официальный золотой сертификат, вручённый преподавателю общеобразовательных дисциплин Бикеханым Юзбашыевой за успешное завершение базового уровня Национальной программы цифровой грамотности «Цифровые горизонты», организованной Агентством инноваций и цифрового развития (IDDA).",
+    imageUrl: "bikexanim_reqemsal_ufuqler_2026.jpg",
+    docUrl: "bikexanim_reqemsal_ufuqler_2026.jpg"
+  },
+  {
+    id: "tcert-fexriyye-01",
+    teacher: "Fəxriyyə Vəliyeva",
+    teacher_en: "Fakhriyya Valiyeva",
+    teacher_ru: "Фахрия Велиева",
+    dept: "FBK-01 İnformatika və Kompüter Sistemləri",
+    dept_en: "FBK-01 Informatics and Computer Systems",
+    dept_ru: "ПЦК-01 Информатика и компьютерные системы",
+    category: "milli",
+    badge_az: "RİNN & İRİA · Rəqəmsal Üfüqlər (Qızıl)",
+    badge_en: "MDDT & IDDA · Digital Horizons (Gold)",
+    badge_ru: "МЦРТ и АИЦР · Цифровые горизонты (Золото)",
+    badgeClass: "badge-gold",
+    icon: "🏅",
+    year: "2026",
+    title_az: '"Rəqəmsal Üfüqlər" Milli Rəqəmsal Savadlılıq Təlim Proqramı — "Təməl" Səviyyəsi (Qızıl)',
+    title_en: '"Digital Horizons" National Digital Literacy Training Program — Foundation Level (Gold)',
+    title_ru: 'Национальная программа цифровой грамотности «Цифровые горизонты» — Базовый уровень (Золото)',
+    issuer_az: "Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi & İnnovasiya və Rəqəmsal İnkişaf Agentliyi (Fərid Osmanov)",
+    issuer_en: "Ministry of Digital Development and Transport of Azerbaijan & Innovation and Digital Development Agency (Farid Osmanov)",
+    issuer_ru: "Министерство цифрового развития и транспорта Азербайджана и Агентство инноваций и цифрового развития (Фарид Османов)",
+    regNo: "DHFB008860",
+    hours: "17 Dekabr 2026 · Təməl Səviyyə (Qızıl)",
+    hours_en: "17 December 2026 · Foundation Level (Gold)",
+    hours_ru: "17 декабря 2026 · Базовый уровень (Золото)",
+    desc_az: "İnformatika və kompüter sistemləri müəllimi Fəxriyyə Vəliyevanın İnnovasiya və Rəqəmsal İnkişaf Agentliyinin (İRİA) təşkilatçılığı ilə həyata keçirilən 'Rəqəmsal Üfüqlər' Milli Rəqəmsal Savadlılıq Təlim Proqramının 'Təməl' səviyyəsini Qızıl nişanla uğurla tamamlamasına görə təqdim olunmuş rəsmi sertifikat.",
+    desc_en: "Official Gold-level certificate awarded to Informatics and Computer Systems Teacher Fakhriyya Valiyeva for successfully completing the Foundation Level of the 'Digital Horizons' National Digital Literacy Training Program organized by the Innovation and Digital Development Agency (IDDA).",
+    desc_ru: "Официальный золотой сертификат, вручённый преподавателю информатики и компьютерных систем Фахрие Велиевой за успешное завершение базового уровня Национальной программы цифровой грамотности «Цифровые горизонты», организованной Агентством инноваций и цифрового развития (IDDA).",
+    imageUrl: "fexriyye_reqemsal_ufuqler_2026.jpg",
+    docUrl: "fexriyye_reqemsal_ufuqler_2026.jpg"
+  },
   {
     id: "tcert-saida-05",
     teacher: "Səidə Quliyeva",
@@ -28610,6 +28675,87 @@ function initTeacherCertificatesModule() {
 
   let currentCategory = "all";
   let searchQuery = "";
+  let activeModalCertId = null;
+
+  const teacherNameMap = {
+    "Aytən Namazova": { en: "Aytan Namazova", ru: "Айтен Намазова" },
+    "Könül Mahmudova": { en: "Konul Mahmudova", ru: "Кёнуль Махмудова" },
+    "Səidə Quliyeva": { en: "Saida Guliyeva", ru: "Саида Гулиева" },
+    "Vüsalə Kərimova": { en: "Vusala Karimova", ru: "Вюсаля Керимова" },
+    "Xumar Cəmilova": { en: "Khumar Jamilova", ru: "Хумар Джамилова" },
+    "Ziba Səfərova": { en: "Ziba Safarova", ru: "Зиба Сафарова" },
+    "Bikəxanım Yüzbaşyeva": { en: "Bikakhanim Yuzbashyeva", ru: "Бикеханым Юзбашыева" },
+    "Fəxriyyə Vəliyeva": { en: "Fakhriyya Valiyeva", ru: "Фахрия Велиева" }
+  };
+
+  const deptNameMap = {
+    "FBK-05 Ümumtexniki və Nəqliyyat": { en: "FBK-05 General Engineering & Transport", ru: "ПЦК-05 Общетехнические дисциплины и транспорт" },
+    "FBK-06 Azərbaycan Dili və Ədəbiyyatı": { en: "FBK-06 Azerbaijani Language & Literature", ru: "ПЦК-06 Азербайджанский язык и литература" },
+    "FBK-07 Tarix və Humanitar Fənlər": { en: "FBK-07 History & Humanities", ru: "ПЦК-07 История и гуманитарные дисциплины" },
+    "FBK-01 İnformatika və Kompüter Sistemləri": { en: "FBK-01 Informatics & Computer Systems", ru: "ПЦК-01 Информатика и компьютерные системы" },
+    "Ümumtəhsil": { en: "General Education", ru: "Общее образование" }
+  };
+
+  const hoursMap = {
+    "06 Sentyabr 2026 · Müasir Təhsil Texnologiyaları və Süni İntellekt": {
+      en: "06 September 2026 · Modern Educational Technologies & AI",
+      ru: "06 сентября 2026 · Современные образовательные технологии и ИИ"
+    },
+    "09 Avqust 2026 · Liderlik və Peşəkar İnkişaf Proqramı": {
+      en: "09 August 2026 · Leadership & Professional Development Program",
+      ru: "09 августа 2026 · Программа лидерства и профессионального развития"
+    },
+    "10.12.2026 · Master-Klas": {
+      en: "10.12.2026 · Master Class",
+      ru: "10.12.2026 · Мастер-класс"
+    },
+    "11-12 İyul 2026 · Müasir Tədris Metodları və Emosional İntellekt Təlimi": {
+      en: "11-12 July 2026 · Modern Classroom Practices & Emotional Intelligence",
+      ru: "11-12 июля 2026 · Современные методы обучения и эмоциональный интеллект"
+    },
+    "21 Sentyabr 2026 · Onlayn Kurs & İxtisasartırma Təlimi": {
+      en: "21 September 2026 · Online Course & Professional Training",
+      ru: "21 сентября 2026 · Онлайн-курс и повышение квалификации"
+    },
+    "21.11.2026 – 10.12.2026 · 10 Saat": {
+      en: "21.11.2026 – 10.12.2026 · 10 Hours",
+      ru: "21.11.2026 – 10.12.2026 · 10 часов"
+    },
+    "4 Modules Professional Program": {
+      az: "4 Modullu Peşəkar Proqram",
+      ru: "Профессиональная программа (4 модуля)"
+    },
+    "Accreditation with Distinction": {
+      az: "Fərqlənmə ilə Akkreditasiya",
+      ru: "Аккредитация с отличием"
+    },
+    "IRU Academy Train the Trainer (EU 1071/2009)": {
+      az: "IRU Academy Təlimçilərin Təlimi (EU 1071/2009)",
+      ru: "IRU Academy Подготовка тренеров (EU 1071/2009)"
+    },
+    "International Conference": {
+      az: "Beynəlxalq Konfrans",
+      ru: "Международная конференция"
+    }
+  };
+
+  function localizeTeacher(cert, l) {
+    if (cert["teacher_" + l]) return cert["teacher_" + l];
+    const entry = teacherNameMap[cert.teacher];
+    return (entry && entry[l]) || cert.teacher || "";
+  }
+
+  function localizeDept(cert, l) {
+    if (cert["dept_" + l]) return cert["dept_" + l];
+    const entry = deptNameMap[cert.dept];
+    return (entry && entry[l]) || cert.dept || "";
+  }
+
+  function localizeHours(cert, l) {
+    if (cert["hours_" + l]) return cert["hours_" + l];
+    const entry = hoursMap[cert.hours];
+    return (entry && entry[l]) || cert.hours || "";
+  }
 
   function getLang() {
     return (typeof currentLang !== "undefined" && currentLang) ? currentLang : "az";
@@ -28624,14 +28770,15 @@ function initTeacherCertificatesModule() {
       if (!matchCat) return false;
       if (!q) return true;
 
-      const title = (cert["title_" + l] || cert.title_az || "").toLowerCase();
-      const teacher = (cert.teacher || "").toLowerCase();
-      const dept = (cert.dept || "").toLowerCase();
-      const issuer = (cert["issuer_" + l] || cert.issuer_az || "").toLowerCase();
-      const reg = (cert.regNo || "").toLowerCase();
-      const year = (cert.year || "").toLowerCase();
+      const haystack = [
+        cert.title_az, cert.title_en, cert.title_ru,
+        cert.teacher, localizeTeacher(cert, "en"), localizeTeacher(cert, "ru"),
+        cert.dept, localizeDept(cert, "en"), localizeDept(cert, "ru"),
+        cert.issuer_az, cert.issuer_en, cert.issuer_ru,
+        cert.regNo, cert.year
+      ].filter(Boolean).join(" ").toLowerCase();
 
-      return title.includes(q) || teacher.includes(q) || dept.includes(q) || issuer.includes(q) || reg.includes(q) || year.includes(q);
+      return haystack.includes(q);
     });
 
     if (countEl) {
@@ -28655,8 +28802,10 @@ function initTeacherCertificatesModule() {
       const badge = cert["badge_" + l] || cert.badge_az || "";
       const issuer = cert["issuer_" + l] || cert.issuer_az || "";
       const desc = cert["desc_" + l] || cert.desc_az || "";
+      const teacherName = localizeTeacher(cert, l);
+      const deptName = localizeDept(cert, l);
+      const hoursText = localizeHours(cert, l);
       const viewText = l === "en" ? "View Details" : l === "ru" ? "Подробнее" : "Ətraflı Baxış";
-      const docText = l === "en" ? "PDF" : l === "ru" ? "PDF" : "PDF Sənəd";
 
       return `
         <div class="t-cert-card" data-cert-id="${cert.id}">
@@ -28682,13 +28831,13 @@ function initTeacherCertificatesModule() {
             <div class="t-cert-icon-box">${cert.icon || "🎖️"}</div>
             <div class="t-cert-title-wrap">
               <h3 class="t-cert-card-title">${title}</h3>
-              <span class="t-cert-teacher-tag">👨‍🏫 ${cert.teacher} · ${cert.dept}</span>
+              <span class="t-cert-teacher-tag">👨‍🏫 ${teacherName} · ${deptName}</span>
             </div>
           </div>
           <p class="t-cert-desc">${desc}</p>
           <div class="t-cert-info-strip">
             <div class="t-cert-org-row">🏛️ ${issuer}</div>
-            <div class="t-cert-reg-row">№ ${cert.regNo} · ${cert.hours}</div>
+            <div class="t-cert-reg-row">№ ${cert.regNo} · ${hoursText}</div>
           </div>
           <div class="t-cert-actions">
             <button type="button" class="t-cert-btn-view" data-view-id="${cert.id}" style="width:100%; justify-content:center;">
@@ -28716,11 +28865,15 @@ function initTeacherCertificatesModule() {
     const cert = teacherCertificatesData.find(c => c.id === certId);
     if (!cert || !modal || !modalBody) return;
 
+    activeModalCertId = certId;
     const l = getLang();
     const title = cert["title_" + l] || cert.title_az || "";
     const badge = cert["badge_" + l] || cert.badge_az || "";
     const issuer = cert["issuer_" + l] || cert.issuer_az || "";
     const desc = cert["desc_" + l] || cert.desc_az || "";
+    const teacherName = localizeTeacher(cert, l);
+    const deptName = localizeDept(cert, l);
+    const hoursText = localizeHours(cert, l);
 
     if (modalTitle) {
       modalTitle.textContent = l === "en" ? "Certificate Verification & Details" : l === "ru" ? "Верификация и Данные Сертификата" : "Sertifikatın Təsdiqi və Məlumatı";
@@ -28757,8 +28910,8 @@ function initTeacherCertificatesModule() {
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:14px; margin-bottom:20px; background:var(--bg-alt); padding:16px; border-radius:12px; border:1px solid var(--border);">
           <div>
             <div style="font-size:0.75rem; color:var(--text-dim); text-transform:uppercase; font-weight:700; margin-bottom:3px;">${teacherLabel}</div>
-            <div style="font-size:0.95rem; font-weight:800; color:var(--text);">👨‍🏫 ${cert.teacher}</div>
-            <div style="font-size:0.8rem; color:var(--gold); font-weight:600;">${cert.dept}</div>
+            <div style="font-size:0.95rem; font-weight:800; color:var(--text);">👨‍🏫 ${teacherName}</div>
+            <div style="font-size:0.8rem; color:var(--gold); font-weight:600;">${deptName}</div>
           </div>
           <div>
             <div style="font-size:0.75rem; color:var(--text-dim); text-transform:uppercase; font-weight:700; margin-bottom:3px;">${issuerLabel}</div>
@@ -28770,7 +28923,7 @@ function initTeacherCertificatesModule() {
           </div>
           <div>
             <div style="font-size:0.75rem; color:var(--text-dim); text-transform:uppercase; font-weight:700; margin-bottom:3px;">${durationLabel} & ${yearLabel}</div>
-            <div style="font-size:0.9rem; font-weight:700; color:var(--text);">⏱️ ${cert.hours} · 📅 ${cert.year}</div>
+            <div style="font-size:0.9rem; font-weight:700; color:var(--text);">⏱️ ${hoursText} · 📅 ${cert.year}</div>
           </div>
         </div>
 
@@ -28802,6 +28955,7 @@ function initTeacherCertificatesModule() {
 
   function closeTeacherCertModal() {
     if (!modal) return;
+    activeModalCertId = null;
     modal.classList.remove("active");
     modal.setAttribute("aria-hidden", "true");
     document.documentElement.classList.remove("scroll-locked");
@@ -28870,6 +29024,9 @@ function initTeacherCertificatesModule() {
   document.addEventListener("languageChanged", () => {
     updateChipCounts();
     renderCertificates();
+    if (activeModalCertId && modal && modal.classList.contains("active")) {
+      openTeacherCertModal(activeModalCertId);
+    }
   });
 
   // Initial render
