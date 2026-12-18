@@ -206,6 +206,9 @@
 
   function resolveAliasConfig(rawTabId) {
     if (!rawTabId) return { tab: "about" };
+    if (VALID_TABS.includes(rawTabId)) {
+      return { tab: rawTabId };
+    }
     if (rawTabId.startsWith("campus-floor-")) {
       return { tab: "about", anchor: "campus-navigator", floor: rawTabId.replace("campus-floor-", "") };
     }
