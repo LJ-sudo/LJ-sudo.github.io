@@ -5835,6 +5835,29 @@ const openLessonsData = [
 
 const newsData = [
   {
+    "id": 131,
+    "official_id": "muasir_tehsilin_yeni_ufuqleri_suni_intellekt_2026",
+    "title_az": "Müasir təhsilin yeni üfüqləri: Süni intellektin imkanları!",
+    "title_en": "New Horizons of Modern Education: The Possibilities of Artificial Intelligence!",
+    "title_ru": "Новые горизонты современного образования: возможности искусственного интеллекта!",
+    "desc_az": "Müəllimlərimizin peşəkar inkişafına yönəlmiş təlimlər çərçivəsində süni intellekt texnologiyalarının tədris prosesində tətbiqi və yaradıcı, interaktiv təqdimatların hazırlanması üzrə faydalı təcrübələr əldə olunur...",
+    "desc_en": "As part of professional development trainings for our faculty, teachers are gaining practical experience in applying artificial intelligence technologies to the educational process and creating creative, interactive presentations...",
+    "desc_ru": "В рамках тренингов по профессиональному развитию преподавателей нашего колледжа осваиваются практические навыки применения технологий искусственного интеллекта в учебном процессе и создания креативных интерактивных презентаций...",
+    "full_az": "MÜASİR TƏHSİLİN YENİ ÜFÜQLƏRİ: SÜNİ İNTELLEKTİN İMKANLARI!\n\nMüəllimlərimizin peşəkar inkişafına yönəlmiş təlimlər çərçivəsində süni intellekt texnologiyalarının tədris prosesində tətbiqi istiqamətində maraqlı və faydalı təcrübələr əldə olunur.\n\nTəlim zamanı müəllimlərimiz süni intellekt alətlərindən istifadə etməklə daha kreativ, vizual baxımdan cəlbedici və məzmunlu təqdimatlar hazırlamağın yeni üsullarını öyrənirlər.\n\nƏldə olunan bilik və bacarıqların tədris prosesinə tətbiqi dərslərin daha maraqlı, interaktiv və innovativ təşkilinə, tələbələrin öyrənməyə marağının artırılmasına geniş imkanlar yaradır.\n\nİnanırıq ki, rəqəmsal texnologiyalardan səmərəli istifadə edən, daim öyrənən və yeniliklərə açıq olan müəllim müasir təhsilin inkişafında mühüm rol oynayır!\n\nGələcəyin təhsili bu günün yeniliklərindən başlayır!\n\n#Süniİntellekt #RəqəmsalTəhsil #MüasirTədris #İnnovasiya #Müəllimİnkişafı #BakıDövlətRabitəVəNəqliyyatKolleci",
+    "full_en": "NEW HORIZONS OF MODERN EDUCATION: THE POSSIBILITIES OF ARTIFICIAL INTELLIGENCE!\n\nAs part of trainings aimed at the professional development of our teachers, engaging and practical experience is being gained in applying artificial intelligence technologies in the teaching process.\n\nDuring the training, our teachers learn new ways to prepare more creative, visually compelling, and content-rich presentations using artificial intelligence tools.\n\nApplying the acquired knowledge and skills to the educational process creates broad opportunities to make lessons more engaging, interactive, and innovative, increasing students' interest in learning.\n\nWe believe that a teacher who effectively uses digital technologies, continuously learns, and remains open to innovation plays an essential role in the development of modern education!\n\nThe education of the future begins with today's innovations!\n\n#ArtificialIntelligence #DigitalEducation #ModernTeaching #Innovation #TeacherDevelopment #BakuStateCommunicationsAndTransportCollege",
+    "full_ru": "НОВЫЕ ГОРИЗОНТЫ СОВРЕМЕННОГО ОБРАЗОВАНИЯ: ВОЗМОЖНОСТИ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА!\n\nВ рамках тренингов, направленных на профессиональное развитие наших преподавателей, приобретается интересный и полезный опыт применения технологий искусственного интеллекта в учебном процессе.\n\nВ ходе тренинга наши преподаватели осваивают новые способы подготовки более креативных, визуально привлекательных и содержательных презентаций с использованием инструментов искусственного интеллекта.\n\nПрименение полученных знаний и навыков в учебном процессе открывает широкие возможности для более интересной, интерактивной и инновационной организации занятий, повышая интерес студентов к обучению.\n\nМы уверены, что преподаватель, эффективно использующий цифровые технологии, постоянно обучающийся и открытый к новшествам, играет важную роль в развитии современного образования!\n\nОбразование будущего начинается с сегодняшних инноваций!\n\n#ИскусственныйИнтеллект #ЦифровоеОбразование #СовременноеОбучение #Инновации #РазвитиеПреподавателей #БГКСТ",
+    "date": "17 Dekabr 2026",
+    "date_az": "17 Dekabr 2026",
+    "date_en": "17 December 2026",
+    "date_ru": "17 Декабря 2026",
+    "image": "suni_intellekt_yeni_ufuqler_2026_poster.jpg",
+    "fb_reel_embed": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F28731555596519257&show_text=0",
+    "url": "https://www.facebook.com/share/r/1DTBPa24Yw/",
+    "tag_az": "Təhsil / Süni İntellekt",
+    "tag_en": "Education / Artificial Intelligence",
+    "tag_ru": "Образование / Искусственный интеллект"
+  },
+  {
     "id": 130,
     "official_id": "rahile_ismayilova_alpagut_birincilik_2026",
     "title_az": "🏆 Növbəti qürurverici uğurumuz: Rahilə İsmayılova Alpaqut Dünya Çempionatında birincilik qazandı!",
