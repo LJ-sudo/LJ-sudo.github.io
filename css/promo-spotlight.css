@@ -240,6 +240,21 @@ html.dark-mode .tp-card {
   filter: brightness(0.9);
 }
 
+.tp-poster-btn--contain {
+  background: radial-gradient(circle at center, #18365e 0%, #0d2140 68%, #08152b 100%);
+}
+
+.tp-poster-img--contain {
+  object-fit: contain;
+  object-position: center;
+  padding: 8px 0;
+}
+
+.tp-poster-btn--contain .tp-stage-scrim {
+  background:
+    linear-gradient(180deg, rgba(4, 13, 28, 0.28) 0%, rgba(4, 13, 28, 0.04) 45%, rgba(4, 13, 28, 0.72) 100%);
+}
+
 .tp-stage-scrim {
   position: absolute;
   inset: 0;

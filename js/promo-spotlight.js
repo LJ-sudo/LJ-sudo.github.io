@@ -77,7 +77,8 @@
           date_en: "15 December 2026",
           date_ru: "15 Декабря 2026",
           type: "fb_reel",
-          poster: "ingilis_dili_odenissiz_telim_gunel_2026_poster.jpg",
+          poster: "ingilis_dili_qapaq_2026.jpg",
+          posterFit: "contain",
           embedUrl: "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1159266713570467&show_text=0",
           externalUrl: "https://www.facebook.com/share/v/1CpxJhummE/",
         },
@@ -90,7 +91,8 @@
           date_en: "10 December 2026",
           date_ru: "10 Декабря 2026",
           type: "fb_reel",
-          poster: "ingilis_dili_kursu_gunel_2026_poster.jpg",
+          poster: "ingilis_dili_qapaq_2026.jpg",
+          posterFit: "contain",
           embedUrl: "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1144072661588190&show_text=0",
           externalUrl: "https://www.facebook.com/share/r/1AL2a2CwcH/?mibextid=wwXIfr",
         },
@@ -223,8 +225,8 @@
           : `<iframe src="${escapeHtml(ep.embedUrl)}&autoplay=true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen title="${escapeHtml(prog["title_" + l])}"></iframe>`}
       `
       : `
-        <button type="button" class="tp-poster-btn" data-action="play" aria-label="${escapeHtml(prog["title_" + l])}">
-          <img src="${escapeHtml(ep.poster)}" alt="${escapeHtml(prog["title_" + l])}" class="tp-poster-img" loading="lazy" />
+        <button type="button" class="tp-poster-btn ${ep.posterFit === "contain" ? "tp-poster-btn--contain" : ""}" data-action="play" aria-label="${escapeHtml(prog["title_" + l])}">
+          <img src="${escapeHtml(ep.poster)}" alt="${escapeHtml(prog["title_" + l])}" class="tp-poster-img ${ep.posterFit === "contain" ? "tp-poster-img--contain" : ""}" loading="lazy" />
           <span class="tp-stage-scrim" aria-hidden="true"></span>
           <span class="tp-stage-top">
             <span class="tp-ribbon">${escapeHtml(prog["ribbon_" + l])}</span>
