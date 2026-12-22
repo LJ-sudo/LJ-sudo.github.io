@@ -87,6 +87,7 @@
     if (typeof window.__bdrnkRefreshNews === "function") {
       window.__bdrnkRefreshNews();
     }
+    document.dispatchEvent(new CustomEvent("bdrnk:cms-updated"));
   }
 
   function mergeCmsLibrary(rows) {
@@ -127,6 +128,7 @@
     if (typeof window.__bdrnkRefreshLibrary === "function") {
       window.__bdrnkRefreshLibrary();
     }
+    document.dispatchEvent(new CustomEvent("bdrnk:cms-updated"));
   }
 
   function extractYoutubeId(url) {

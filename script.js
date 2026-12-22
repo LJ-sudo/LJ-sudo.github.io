@@ -28780,6 +28780,7 @@ const teacherCertificatesData = [
 ];
 
 function initTeacherCertificatesModule() {
+  window.__bdrnkTeacherCerts = teacherCertificatesData;
   const grid = document.getElementById("teacher-certs-grid");
   if (!grid) return;
 
