@@ -42,6 +42,11 @@
       meta_student: "Fəxri Tələbə",
       meta_cert_suffix: "+ Təltif",
       cert_card_badge: "PEDAQOJİ HEYƏT",
+      lbl_guide: "Yeni Bələdçi",
+      meta_guide: "24/7 Kömək",
+      cat_guide: "Saytda Yenilik",
+      guide_badge: "✨ SAYTDA YENİLİK",
+      cta_guide: "💬 Bələdçini indi sına →",
       aria_strip: "BDRNK 24 saatlıq avtomatik yenilənən statuslar",
       aria_pause: "Dayandır",
       aria_play: "Davam et",
@@ -78,6 +83,11 @@
       meta_student: "Student Pride",
       meta_cert_suffix: "+ Awards",
       cert_card_badge: "FACULTY HONORS",
+      lbl_guide: "New Guide",
+      meta_guide: "24/7 Help",
+      cat_guide: "New Feature",
+      guide_badge: "✨ NEW ON SITE",
+      cta_guide: "💬 Try Guide now →",
       aria_strip: "BDRNK 24-hour auto-updating stories",
       aria_pause: "Pause",
       aria_play: "Play",
@@ -114,6 +124,11 @@
       meta_student: "Студенты",
       meta_cert_suffix: "+ Наград",
       cert_card_badge: "ПЕДАГОГИ",
+      lbl_guide: "Новый гид",
+      meta_guide: "Помощь 24/7",
+      cat_guide: "Новинка сайта",
+      guide_badge: "✨ НОВИНКА САЙТА",
+      cta_guide: "💬 Попробовать сейчас →",
       aria_strip: "Автоматически обновляемые статусы БГКСТ каждые 24 часа",
       aria_pause: "Пауза",
       aria_play: "Продолжить",
@@ -250,7 +265,43 @@
     const certsArr = Array.isArray(window.__bdrnkTeacherCerts) ? window.__bdrnkTeacherCerts : [];
     const libArr = Array.isArray(window.__bdrnkLibraryData) ? window.__bdrnkLibraryData : [];
 
-    // 1. Latest News #1 (always freshest item, marked NEW)
+    // 1. Lead Spotlight Story: New BDRNK Official Guide Assistant (always first, marked NEW)
+    stories.push({
+      uid: "bdrnk-guide-launch-2026",
+      label: ui.lbl_guide,
+      meta: ui.meta_guide,
+      icon: "🤖",
+      category: ui.cat_guide,
+      date: ui.new_badge,
+      title:
+        lang === "en"
+          ? "Meet the New BDRNK Official Guide!"
+          : lang === "ru"
+          ? "Встречайте нового Официального гида БГКСТ!"
+          : "Saytda Yeni Bələdçi İstifadəyə Verildi!",
+      desc:
+        lang === "en"
+          ? "Find a new «Guide» button right beside Search! Ask about 2026/2027 tuition fees, majors, admission documents, PDF textbooks, or trainings — unanswered questions go straight to our team in 1 click."
+          : lang === "ru"
+          ? "Рядом с кнопкой «Поиск» появился «Помощник»! Спрашивайте об оплате 2026/2027, специальностях, документах, PDF-учебниках и тренингах — а редкие вопросы отправляйте напрямую нам."
+          : "Axtar düyməsinin yanında artıq «Bələdçi» aktivdir! 2026/2027 təhsil haqları, ixtisaslar, qəbul sənədləri, PDF dərsliklər və təlimlər barədə anında cavab alın — cavabı olmayan sualları isə 1 kliklə bizə yönləndirin!",
+      pill: ui.guide_badge,
+      image: "",
+      bookIcon: "🤖",
+      bookBadge: ui.guide_badge,
+      fit: "book",
+      isNew: true,
+      ctaLabel: ui.cta_guide,
+      action: () => {
+        if (window.bdrnkAssistant && typeof window.bdrnkAssistant.open === "function") {
+          window.bdrnkAssistant.open();
+        } else {
+          document.getElementById("nav-assistant-btn")?.click();
+        }
+      },
+    });
+
+    // 2. Latest News #1 (always freshest item)
     if (newsArr[0]) {
       const n = newsArr[0];
       stories.push({
@@ -265,38 +316,11 @@
         pill: pickLoc(n, "tag", lang) || ui.cat_news,
         image: n.image || "",
         fit: "cover",
-        isNew: true,
-        ctaLabel: ui.cta_news,
-        action: () => {
-          if (typeof window.openNewsReader === "function") {
-            window.openNewsReader(0);
-          } else if (typeof window.switchWorkspaceTab === "function") {
-            window.switchWorkspaceTab("news", { scrollToTop: true, updateUrl: true });
-          }
-        },
-      });
-    }
-
-    // 2. Latest News #2
-    if (newsArr[1]) {
-      const n = newsArr[1];
-      stories.push({
-        uid: `news-${n.official_id || n.id || 1}`,
-        label: ui.lbl_news2,
-        meta: pickLoc(n, "date", lang) || ui.daily_tag,
-        icon: "📢",
-        category: ui.cat_news,
-        date: pickLoc(n, "date", lang),
-        title: stripText(pickLoc(n, "title", lang)),
-        desc: stripText(pickLoc(n, "desc", lang) || pickLoc(n, "full", lang)),
-        pill: pickLoc(n, "tag", lang) || ui.cat_news,
-        image: n.image || "",
-        fit: "cover",
         isNew: false,
         ctaLabel: ui.cta_news,
         action: () => {
           if (typeof window.openNewsReader === "function") {
-            window.openNewsReader(1);
+            window.openNewsReader(0);
           } else if (typeof window.switchWorkspaceTab === "function") {
             window.switchWorkspaceTab("news", { scrollToTop: true, updateUrl: true });
           }
@@ -441,10 +465,10 @@
       });
     }
 
-    // 7. Archive News Highlight of the Day (rotates every 24h)
-    if (newsArr.length > 3) {
-      const poolSize = Math.min(24, newsArr.length - 2);
-      const actualIdx = 2 + (daySeed % poolSize);
+    // 7. Archive News Highlight of the Day (rotates every 24h across news[1..24])
+    if (newsArr.length > 2) {
+      const poolSize = Math.min(24, newsArr.length - 1);
+      const actualIdx = 1 + (daySeed % poolSize);
       const n = newsArr[actualIdx];
       stories.push({
         uid: `archive-${n.official_id || n.id || actualIdx}-${daySeed}`,
