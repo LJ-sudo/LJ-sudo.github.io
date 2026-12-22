@@ -47,6 +47,11 @@
       cat_guide: "Saytda Yenilik",
       guide_badge: "✨ SAYTDA YENİLİK",
       cta_guide: "💬 Bələdçini indi sına →",
+      lbl_shelf: "Mənim Rəfim",
+      meta_shelf: "PDF Əlfəcin",
+      cat_shelf: "Kitabxana Yeniliyi",
+      shelf_badge: "⭐ YENİ FUNKSİYA",
+      cta_shelf: "⭐ Mənim Rəfimə keç →",
       aria_strip: "BDRNK 24 saatlıq avtomatik yenilənən statuslar",
       aria_pause: "Dayandır",
       aria_play: "Davam et",
@@ -88,6 +93,11 @@
       cat_guide: "New Feature",
       guide_badge: "✨ NEW ON SITE",
       cta_guide: "💬 Try Guide now →",
+      lbl_shelf: "My Shelf",
+      meta_shelf: "PDF Bookmarks",
+      cat_shelf: "Library Update",
+      shelf_badge: "⭐ NEW FEATURE",
+      cta_shelf: "⭐ Open My Shelf →",
       aria_strip: "BDRNK 24-hour auto-updating stories",
       aria_pause: "Pause",
       aria_play: "Play",
@@ -129,6 +139,11 @@
       cat_guide: "Новинка сайта",
       guide_badge: "✨ НОВИНКА САЙТА",
       cta_guide: "💬 Попробовать сейчас →",
+      lbl_shelf: "Моя полка",
+      meta_shelf: "PDF Полка",
+      cat_shelf: "Новинка библиотеки",
+      shelf_badge: "⭐ НОВАЯ ФУНКЦИЯ",
+      cta_shelf: "⭐ Открыть мою полку →",
       aria_strip: "Автоматически обновляемые статусы БГКСТ каждые 24 часа",
       aria_pause: "Пауза",
       aria_play: "Продолжить",
@@ -265,7 +280,46 @@
     const certsArr = Array.isArray(window.__bdrnkTeacherCerts) ? window.__bdrnkTeacherCerts : [];
     const libArr = Array.isArray(window.__bdrnkLibraryData) ? window.__bdrnkLibraryData : [];
 
-    // 1. Lead Spotlight Story: New BDRNK Official Guide Assistant (always first, marked NEW)
+    // 1. Lead Spotlight Story: New Personal PDF Shelf ("Mənim Rəfim") inside Electronic Library
+    stories.push({
+      uid: "bdrnk-shelf-launch-2026",
+      label: ui.lbl_shelf,
+      meta: ui.meta_shelf,
+      icon: "⭐",
+      category: ui.cat_shelf,
+      date: ui.new_badge,
+      title:
+        lang === "en"
+          ? "New Personal PDF Shelf — «My Shelf» is Live!"
+          : lang === "ru"
+          ? "Личная полка PDF — «Моя полка» уже в библиотеке!"
+          : "Elektron Kitabxanada «Mənim Rəfim» İstifadəyə Verildi!",
+      desc:
+        lang === "en"
+          ? "Star any lecture or textbook inside the Electronic Library to save it to your personal shelf. «Recently Opened» also keeps your last 6 PDFs right at your fingertips — no sign-in needed."
+          : lang === "ru"
+          ? "Отмечайте звёздочкой лекции и учебники в Электронной библиотеке, чтобы сохранять их на личной полке. Раздел «Недавно открытые» также хранит 6 последних PDF без входа в аккаунт."
+          : "Elektron Kitabxanada bəyəndiyiniz mühazirə və dərslikləri ulduz (★) işarəsi ilə «Mənim Rəfim»ə əlavə edin. «Son oxunanlar» bölməsi isə son açdığınız 6 PDF-i avtomatik yadda saxlayır — qeydiyyatsız və anında!",
+      pill: ui.shelf_badge,
+      image: "",
+      bookIcon: "⭐",
+      bookBadge: ui.shelf_badge,
+      fit: "book",
+      isNew: true,
+      ctaLabel: ui.cta_shelf,
+      action: () => {
+        if (typeof window.switchWorkspaceTab === "function") {
+          window.switchWorkspaceTab("library", { scrollToTop: true, updateUrl: true });
+        }
+        setTimeout(() => {
+          if (typeof window.__bdrnkSetLibraryView === "function") {
+            window.__bdrnkSetLibraryView("shelf");
+          }
+        }, 120);
+      },
+    });
+
+    // 2. Spotlight Story: BDRNK Official Guide Assistant
     stories.push({
       uid: "bdrnk-guide-launch-2026",
       label: ui.lbl_guide,
@@ -290,7 +344,7 @@
       bookIcon: "🤖",
       bookBadge: ui.guide_badge,
       fit: "book",
-      isNew: true,
+      isNew: false,
       ctaLabel: ui.cta_guide,
       action: () => {
         if (window.bdrnkAssistant && typeof window.bdrnkAssistant.open === "function") {

@@ -65,6 +65,7 @@
     <link rel="stylesheet" href="css/bdrnk-stories.css?v=20261222_2018" />
     <link rel="stylesheet" href="css/winter-chimes.css?v=20261222_2018" />
     <link rel="stylesheet" href="css/bdrnk-assistant.css?v=20261222_2100" />
+    <link rel="stylesheet" href="css/bdrnk-shelf.css?v=20261222_2150" />
     <script>
         (function () {
             try {
@@ -5307,6 +5308,12 @@
                                     Kitablar</span>
                                 <span class="lib-switch-badge" data-i18n="lib_badge_80_books">52 Kitab</span>
                             </button>
+                            <button type="button" class="lib-switch-btn" id="lib-switch-shelf-btn" data-view="shelf"
+                                role="tab" aria-selected="false">
+                                <span class="lib-switch-icon">⭐</span>
+                                <span class="lib-switch-text" data-i18n="lib_switch_shelf">Mənim Rəfim</span>
+                                <span class="lib-switch-badge lib-badge-gold" id="lib-shelf-count-badge">0</span>
+                            </button>
                             <button type="button" class="lib-switch-btn" data-workspace-tab="science"
                                 data-focus-anchor="science-textbooks-section" role="tab" aria-selected="false"
                                 title="Elmi və metodiki fəaliyyət · Dərslik Reyestrinə keç">
@@ -5512,6 +5519,9 @@
                                 <!-- Books rendered by JS -->
                             </div>
                         </div>
+
+                        <!-- Tab Pane 3: ⭐ Mənim Rəfim (Şəxsi PDF Əlfəcinləri & Son Oxunanlar) -->
+                        <div class="lib-shelf-pane" id="library-shelf-pane" style="display: none;"></div>
                     </div>
                 </div>
             </section>
@@ -6744,19 +6754,6 @@
                             <div class="teacher-stat-icon">🏛️</div>
                             <div class="teacher-stat-data">
                                 <span class="teacher-stat-num">IEQC Council</span>
-                                <span class="teacher-stat-label" data-i18n="t_cert_stat2_lbl">Qlobal Təhsil
-                                    Şurası</span>
-                            </div>
-                        </div>
-                        <div
-                            class="teacher-stat-card p-5 rounded-2xl bg-white/85 dark:bg-[#112038]/85 border border-slate-900/[0.08] dark:border-white/[0.08] shadow-sm flex items-center gap-3.5">
-                            <div class="teacher-stat-icon">🌐</div>
-                            <div class="teacher-stat-data">
-                                <span class="teacher-stat-num">ISO 21001</span>
-                                <span class="teacher-stat-label" data-i18n="t_cert_stat3_lbl">Beynəlxalq Təhsil
-                                    Standartı</span>
-                            </div>
-                        </div>
                                 <span data-i18n="t_cert_filter_ieqc">Beynəlxalq IEQC</span>
                                 <span class="t-cert-chip-count">18</span>
                             </button>
@@ -8563,15 +8560,16 @@
         </div>
     </div>
 
-    <script src="script.js?v=20261222_2100" defer></script>
+    <script src="script.js?v=20261222_2140" defer></script>
     <script src="ui-tabs.js?v=20261218_1735" defer></script>
     <script src="js/cms-live-sync.js?v=20261222_2000" defer></script>
     <script src="js/portal-architecture.js?v=20261114_02" defer></script>
     <script src="js/winter-snow.js?v=20261205_2018" defer></script>
     <script src="js/promo-spotlight.js?v=20261221_1700" defer></script>
-    <script src="js/bdrnk-stories.js?v=20261222_2120" defer></script>
+    <script src="js/bdrnk-stories.js?v=20261222_2155" defer></script>
     <script src="js/winter-chimes.js?v=20261222_2018" defer></script>
     <script src="js/bdrnk-assistant.js?v=20261222_2110" defer></script>
+    <script src="js/bdrnk-shelf.js?v=20261222_2150" defer></script>
 </body>
 
 </html>
