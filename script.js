@@ -28948,6 +28948,14 @@ function initTeacherCertificatesModule() {
     return (typeof currentLang !== "undefined" && currentLang) ? currentLang : "az";
   }
 
+  function escAttr(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/"/g, "&quot;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+  }
+
   function renderCertificates() {
     const l = getLang();
     const q = searchQuery.trim().toLowerCase();
@@ -29006,8 +29014,8 @@ function initTeacherCertificatesModule() {
           </div>
 
           ${cert.imageUrl ? `
-            <div class="t-cert-media-preview" data-view-id="${cert.id}" style="cursor:pointer;" title="${viewText}">
-              <img src="${cert.imageUrl}" alt="${title}" loading="lazy" class="t-cert-img" />
+            <div class="t-cert-media-preview" data-view-id="${cert.id}" style="cursor:pointer;" title="${escAttr(viewText)}">
+              <img src="${escAttr(cert.imageUrl)}" alt="${escAttr(title)}" loading="lazy" class="t-cert-img" />
               <div class="t-cert-img-overlay">
                 <span class="t-cert-zoom-btn">🔍 ${l === "en" ? "Zoom Photo" : l === "ru" ? "Увеличить" : "Böyüt"}</span>
               </div>
@@ -29090,7 +29098,7 @@ function initTeacherCertificatesModule() {
 
         ${cert.imageUrl ? `
           <div style="margin-bottom:18px; border-radius:12px; overflow:hidden; border:1px solid var(--border); max-height:420px; display:flex; align-items:center; justify-content:center; background:#000;">
-            <img src="${cert.imageUrl}" alt="${title}" style="max-width:100%; max-height:420px; object-fit:contain;" />
+            <img src="${escAttr(cert.imageUrl)}" alt="${escAttr(title)}" style="max-width:100%; max-height:420px; object-fit:contain;" />
           </div>
         ` : ""}
 

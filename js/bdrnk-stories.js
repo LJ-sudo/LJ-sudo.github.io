@@ -304,6 +304,25 @@
       image: "",
       bookIcon: "⭐",
       bookBadge: ui.shelf_badge,
+      cardTheme: "shelf",
+      cardMetric:
+        lang === "en"
+          ? "Personal PDF Shelf"
+          : lang === "ru"
+          ? "Личная полка PDF"
+          : "Şəxsi PDF Rəfi",
+      cardSub:
+        lang === "en"
+          ? "No sign-in · Saved locally"
+          : lang === "ru"
+          ? "Без входа · В браузере"
+          : "Qeydiyyatsız · Brauzerdə saxlanır",
+      cardChips:
+        lang === "en"
+          ? ["★ Star to save", "🕒 Last 6 PDFs", "📚 Lectures & Books"]
+          : lang === "ru"
+          ? ["★ В избранное", "🕒 6 недавних", "📚 Лекции и книги"]
+          : ["★ Ulduzla saxla", "🕒 Son 6 PDF", "📚 Mühazirə & Dərslik"],
       fit: "book",
       isNew: true,
       ctaLabel: ui.cta_shelf,
@@ -343,6 +362,20 @@
       image: "",
       bookIcon: "🤖",
       bookBadge: ui.guide_badge,
+      cardTheme: "guide",
+      cardMetric: "24/7",
+      cardSub:
+        lang === "en"
+          ? "Live Official Portal Data"
+          : lang === "ru"
+          ? "Живая база сайта"
+          : "Canlı Rəsmi Sayt Bazası",
+      cardChips:
+        lang === "en"
+          ? ["💰 2026/2027 Fees", "📄 Admission Docs", "📩 1-click forward"]
+          : lang === "ru"
+          ? ["💰 Оплата 2026/2027", "📄 Документы", "📩 Запрос в 1 клик"]
+          : ["💰 2026/2027 Haqlar", "📄 Qəbul & Sənədlər", "📩 1 klik müraciət"],
       fit: "book",
       isNew: false,
       ctaLabel: ui.cta_guide,
@@ -434,6 +467,20 @@
         image: "",
         bookIcon: "🎖️",
         bookBadge: ui.cert_card_badge,
+        cardTheme: "certs",
+        cardMetric: `${totalCerts}+`,
+        cardSub:
+          lang === "en"
+            ? "Verified Official Honors"
+            : lang === "ru"
+            ? "Официальные награды"
+            : "Təsdiqlənmiş Rəsmi Təltiflər",
+        cardChips:
+          lang === "en"
+            ? ["Digital Horizons", "IEQC Council", "Coursera · IRU"]
+            : lang === "ru"
+            ? ["Цифровые горизонты", "IEQC Council", "Coursera · IRU"]
+            : ["Rəqəmsal Üfüqlər", "IEQC Council", "Coursera · IRU"],
         fit: "book",
         isNew: false,
         ctaLabel: ui.cta_cert,
@@ -506,6 +553,21 @@
         pill: ui.pdf_badge,
         image: "",
         bookIcon: b.icon || "📘",
+        cardTheme: "book",
+        cardMetric: "PDF",
+        cardSub:
+          bookAuthor ||
+          (lang === "en"
+            ? "Digital Reading Room"
+            : lang === "ru"
+            ? "Читальный зал"
+            : "Onlayn Oxu Zalı"),
+        cardChips:
+          lang === "en"
+            ? ["📖 Reading Room", "⚡ Instant PDF", "⭐ Save to Shelf"]
+            : lang === "ru"
+            ? ["📖 Читальный зал", "⚡ Быстрый PDF", "⭐ На мою полку"]
+            : ["📖 Oxu Zalı", "⚡ Sürətli PDF", "⭐ Rəfə əlavə et"],
         fit: "book",
         isNew: false,
         ctaLabel: ui.cta_book,
@@ -716,11 +778,17 @@
     // Media layer
     const mediaLayer = modalEl.querySelector("#bs-media-layer");
     if (s.fit === "book" || !s.image) {
+      const theme = s.cardTheme || "book";
+      const chipsHtml = Array.isArray(s.cardChips) && s.cardChips.length
+        ? `<div class="bs-media-card-chips">${s.cardChips.map((c) => `<span class="bs-media-card-chip">${escapeHtml(c)}</span>`).join("")}</div>`
+        : "";
       mediaLayer.innerHTML = `
-        <div class="bs-media-book-card">
+        <div class="bs-media-book-card is-theme-${escapeHtml(theme)}">
+          <div class="bs-media-book-glow" aria-hidden="true"></div>
           <div class="bs-media-book-icon">${escapeHtml(s.bookIcon || s.icon || "📘")}</div>
-          <span class="bs-media-book-tag">${escapeHtml(s.bookBadge || ui.pdf_badge)}</span>
-          <div class="bs-media-book-title">${escapeHtml(s.title)}</div>
+          ${s.cardMetric ? `<div class="bs-media-book-metric">${escapeHtml(s.cardMetric)}</div>` : ""}
+          ${s.cardSub ? `<div class="bs-media-book-sub">${escapeHtml(s.cardSub)}</div>` : ""}
+          ${chipsHtml}
         </div>
       `;
     } else {
@@ -863,7 +931,7 @@
                     <span class="bs-ring-wrap">
                       ${s.isNew ? `<span class="bs-new-tag">${escapeHtml(ui.new_badge)}</span>` : ""}
                       <span class="bs-ring${isSeen ? " is-seen" : ""}" aria-hidden="true"></span>
-                      <span class="bs-avatar-inner">${imgHtml}</span>
+                      <span class="bs-avatar-inner"${!s.image && s.cardTheme ? ` data-card-theme="${escapeHtml(s.cardTheme)}"` : ""}>${imgHtml}</span>
                       <span class="bs-cat-badge" aria-hidden="true">${escapeHtml(s.icon)}</span>
                     </span>
                     <span class="bs-label">${escapeHtml(s.label)}</span>
