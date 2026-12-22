@@ -11789,6 +11789,16 @@ function initLibraryModule() {
     const author = book[`author_${currentLang}`] || book.author_az;
     const catLabel = getCategoryDisplayName(book.category);
     const cleanUrl = (book.url || "#").normalize("NFC");
+    if (window.bdrnkPdfShelf && typeof window.bdrnkPdfShelf.recordRecent === "function") {
+      window.bdrnkPdfShelf.recordRecent({
+        key: book.__shelfKey || cleanUrl,
+        kind: book.__kind === "lectures" ? "lectures" : "books",
+        title: title,
+        author: author || "",
+        icon: book.icon || "📘",
+        url: cleanUrl,
+      });
+    }
     const isPdf = /\.pdf($|#)/i.test(cleanUrl);
     const [baseUrl, hashPart] = cleanUrl.split("#");
     const encodedBase = encodeURI(baseUrl);
@@ -11951,6 +11961,12 @@ function initLibraryModule() {
       const card = document.createElement("div");
       card.className = "book-card reveal visible";
 
+      const shelfKey = `book:${book.id || book.url || title}`;
+      const isStarred = Boolean(window.bdrnkPdfShelf && window.bdrnkPdfShelf.isStarred(shelfKey));
+      const starTitle = isStarred
+        ? (currentLang === "en" ? "Remove from My Shelf" : currentLang === "ru" ? "Убрать с полки" : "Rəfdən çıxar")
+        : (currentLang === "en" ? "Add to My Shelf" : currentLang === "ru" ? "Добавить на мою полку" : "Mənim Rəfimə əlavə et");
+
       card.innerHTML = `
         <div class="book-card-inner">
           <div class="book-cover">
@@ -11965,19 +11981,34 @@ function initLibraryModule() {
             <div class="book-info">
               <h4 class="book-title">${title}</h4>
               <span class="book-author">${author}</span>
-              <div class="book-actions">
-                <button type="button" class="book-btn book-btn-preview" style="width:100%; justify-content:center;">
+              <div class="book-actions" style="display:flex; gap:8px; align-items:center;">
+                <button type="button" class="book-btn book-btn-preview" style="flex:1; justify-content:center;">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
                   <span>${readingRoomBtnText}</span>
                 </button>
+                <button type="button" class="bshelf-star-btn${isStarred ? " is-starred" : ""}" data-shelf-key="${shelfKey}" aria-pressed="${isStarred ? "true" : "false"}" title="${starTitle}" aria-label="${starTitle}">${isStarred ? "⭐" : "☆"}</button>
               </div>
             </div>
           </div>
         </div>
       `;
 
+      card.querySelector(".bshelf-star-btn")?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (window.bdrnkPdfShelf && typeof window.bdrnkPdfShelf.toggle === "function") {
+          window.bdrnkPdfShelf.toggle({
+            key: shelfKey,
+            kind: "books",
+            title,
+            author,
+            icon: book.icon || "📘",
+            url: book.url || "",
+          });
+        }
+      });
+
       card.querySelector(".book-cover")?.addEventListener("click", (e) => {
-        if (e.target.closest(".book-btn-ext")) return;
+        if (e.target.closest(".book-btn-ext") || e.target.closest(".bshelf-star-btn")) return;
         openBookReader(book);
       });
 
@@ -12970,16 +13001,34 @@ function initLibraryModule() {
               <span class="lib-lec-volume">📄 ${lec.volume}</span>
             </div>
 
-            <div class="lib-lec-actions">
-              <button type="button" class="lib-lec-btn-read" data-open-lec="${lec.id}" style="width:100%; justify-content:center;">
+            <div class="lib-lec-actions" style="display:flex; gap:8px; align-items:center;">
+              <button type="button" class="lib-lec-btn-read" data-open-lec="${lec.id}" style="flex:1; justify-content:center;">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
                 <span>${openRoomBtnText}</span>
               </button>
+              <button type="button" class="bshelf-star-btn${window.bdrnkPdfShelf && window.bdrnkPdfShelf.isStarred(`lec:${lec.id}`) ? " is-starred" : ""}" data-shelf-key="lec:${lec.id}" data-shelf-lec="${lec.id}" aria-pressed="${window.bdrnkPdfShelf && window.bdrnkPdfShelf.isStarred(`lec:${lec.id}`) ? "true" : "false"}" title="${currentLang === "en" ? "Save to My Shelf" : currentLang === "ru" ? "Добавить на мою полку" : "Mənim Rəfimə əlavə et"}" aria-label="${currentLang === "en" ? "Save to My Shelf" : currentLang === "ru" ? "Добавить на мою полку" : "Mənim Rəfimə əlavə et"}">${window.bdrnkPdfShelf && window.bdrnkPdfShelf.isStarred(`lec:${lec.id}`) ? "⭐" : "☆"}</button>
             </div>
           </article>
         `;
       })
       .join("");
+
+    libLecturesGrid.querySelectorAll("[data-shelf-lec]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const id = btn.getAttribute("data-shelf-lec");
+        const lec = fbkLecturesArchive.find((x) => x.id === id);
+        if (!lec || !window.bdrnkPdfShelf) return;
+        window.bdrnkPdfShelf.toggle({
+          key: `lec:${lec.id}`,
+          kind: "lectures",
+          title: lec.title_az,
+          author: lec.fieldName_az || "Akademik Mühazirələr Fondu",
+          icon: lec.icon || "🎓",
+          url: lec.url || "",
+        });
+      });
+    });
 
     libLecturesGrid.querySelectorAll("[data-open-lec]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -12987,6 +13036,8 @@ function initLibraryModule() {
         const lec = fbkLecturesArchive.find((x) => x.id === id);
         if (!lec) return;
         openBookReader({
+          __shelfKey: `lec:${lec.id}`,
+          __kind: "lectures",
           title_az: lec.title_az,
           author_az: lec.fieldName_az || "Akademik Mühazirələr Fondu",
           category: lec.subject_az,
@@ -12997,28 +13048,42 @@ function initLibraryModule() {
     });
   }
 
+  const libShelfPane = document.getElementById("library-shelf-pane");
+
   function setMasterView(viewMode) {
-    const mode = viewMode === "books" ? "books" : "lectures";
+    const mode = viewMode === "books" ? "books" : viewMode === "shelf" ? "shelf" : "lectures";
     if (libMasterSwitcher) {
       libMasterSwitcher.querySelectorAll(".lib-switch-btn").forEach((btn) => {
-        const isMatch = btn.getAttribute("data-view") === mode;
+        const v = btn.getAttribute("data-view");
+        if (!v) return;
+        const isMatch = v === mode;
         btn.classList.toggle("active", isMatch);
         btn.setAttribute("aria-selected", isMatch ? "true" : "false");
       });
     }
 
     if (libLecturesSection) {
-      libLecturesSection.style.display = mode === "books" ? "none" : "";
+      libLecturesSection.style.display = mode === "lectures" ? "" : "none";
     }
     if (libBooksPane) {
       libBooksPane.style.display = mode === "books" ? "" : "none";
     }
+    if (libShelfPane) {
+      libShelfPane.style.display = mode === "shelf" ? "" : "none";
+      if (mode === "shelf" && window.bdrnkPdfShelf && typeof window.bdrnkPdfShelf.renderPane === "function") {
+        window.bdrnkPdfShelf.renderPane();
+      }
+    }
   }
+
+  window.__bdrnkSetLibraryView = setMasterView;
 
   libMasterSwitcher?.addEventListener("click", (e) => {
     const btn = e.target.closest(".lib-switch-btn");
     if (!btn) return;
-    setMasterView(btn.getAttribute("data-view") || "lectures");
+    const view = btn.getAttribute("data-view");
+    if (!view) return;
+    setMasterView(view);
   });
 
   libLecFbkBar?.addEventListener("click", (e) => {

@@ -1,0 +1,515 @@
+/* ══════════════════════════════════════════════════════════════
+   BDRNK Personal PDF Shelf (⭐ Mənim Rəfim) & Recent Reading Strip
+   Integrates seamlessly as the 3rd master tab inside #panel-library.
+   Palette: Official Navy #0A2240 · State Gold #B8934A / #E4C472
+   Adaptive Light / Dark Mode
+   ══════════════════════════════════════════════════════════════ */
+
+/* Star bookmark toggle button beside "Oxu Zalı" on books & lectures */
+.bshelf-star-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 10px;
+  border: 1px solid rgba(10, 34, 64, 0.16);
+  background: rgba(255, 255, 255, 0.92);
+  color: #475569;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.18s cubic-bezier(0.22, 1.3, 0.36, 1), border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bshelf-star-btn:hover {
+  transform: scale(1.08);
+  border-color: #b8934a;
+  background: rgba(184, 147, 74, 0.12);
+}
+
+.bshelf-star-btn:focus-visible {
+  outline: 2px solid #b8934a;
+  outline-offset: 2px;
+}
+
+.bshelf-star-btn.is-starred {
+  border-color: #d8b25c;
+  background: linear-gradient(135deg, rgba(228, 196, 114, 0.26), rgba(184, 147, 74, 0.18));
+  color: #b45309;
+  box-shadow: 0 3px 12px rgba(184, 147, 74, 0.28);
+}
+
+:root[data-theme="dark"] .bshelf-star-btn,
+html.dark-mode .bshelf-star-btn,
+body.dark-mode .bshelf-star-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(228, 196, 114, 0.28);
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .bshelf-star-btn.is-starred,
+html.dark-mode .bshelf-star-btn.is-starred,
+body.dark-mode .bshelf-star-btn.is-starred {
+  background: linear-gradient(135deg, rgba(228, 196, 114, 0.28), rgba(200, 164, 93, 0.2));
+  border-color: #e4c472;
+  color: #fbe6aa;
+  box-shadow: 0 4px 14px rgba(228, 196, 114, 0.22);
+}
+
+/* Single-line sleek pill badges inside library switcher */
+.lib-switch-badge {
+  white-space: nowrap;
+}
+
+/* On dark book covers ensure crisp contrast */
+.book-cover .bshelf-star-btn {
+  background: rgba(7, 25, 48, 0.56);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #f8fafc;
+}
+
+.book-cover .bshelf-star-btn:hover {
+  border-color: #fbe6aa;
+  background: rgba(228, 196, 114, 0.26);
+}
+
+.book-cover .bshelf-star-btn.is-starred {
+  border-color: #fbe6aa;
+  background: rgba(228, 196, 114, 0.34);
+  color: #fde68a;
+}
+
+/* ═══════════════ MY SHELF TAB PANE ═══════════════ */
+.lib-shelf-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bshelf-top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(10, 34, 64, 0.08);
+  box-shadow: 0 6px 22px rgba(10, 34, 64, 0.05);
+}
+
+:root[data-theme="dark"] .bshelf-top-bar,
+html.dark-mode .bshelf-top-bar,
+body.dark-mode .bshelf-top-bar {
+  background: rgba(17, 32, 56, 0.88);
+  border-color: rgba(228, 196, 114, 0.18);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.bshelf-head-info h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: #0a2240;
+}
+
+:root[data-theme="dark"] .bshelf-head-info h4,
+html.dark-mode .bshelf-head-info h4,
+body.dark-mode .bshelf-head-info h4 {
+  color: #f8fafc;
+}
+
+.bshelf-head-info p {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  color: #64748b;
+}
+
+:root[data-theme="dark"] .bshelf-head-info p,
+html.dark-mode .bshelf-head-info p,
+body.dark-mode .bshelf-head-info p {
+  color: #94a3b8;
+}
+
+.bshelf-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.bshelf-filter-btn {
+  padding: 6px 13px;
+  border-radius: 9999px;
+  border: 1px solid rgba(10, 34, 64, 0.14);
+  background: #f8fafc;
+  color: #1e3a5f;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.bshelf-filter-btn:hover {
+  border-color: #b8934a;
+}
+
+.bshelf-filter-btn.active {
+  background: #0a2240;
+  color: #fbe6aa;
+  border-color: #0a2240;
+}
+
+:root[data-theme="dark"] .bshelf-filter-btn,
+html.dark-mode .bshelf-filter-btn,
+body.dark-mode .bshelf-filter-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .bshelf-filter-btn.active,
+html.dark-mode .bshelf-filter-btn.active,
+body.dark-mode .bshelf-filter-btn.active {
+  background: linear-gradient(135deg, #c8a45d, #ecd086);
+  border-color: #c8a45d;
+  color: #071930;
+}
+
+.bshelf-clear-btn {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  border: 1px solid rgba(185, 28, 28, 0.25);
+  background: rgba(185, 28, 28, 0.06);
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.bshelf-clear-btn:hover {
+  background: rgba(185, 28, 28, 0.14);
+}
+
+:root[data-theme="dark"] .bshelf-clear-btn,
+html.dark-mode .bshelf-clear-btn,
+body.dark-mode .bshelf-clear-btn {
+  border-color: rgba(248, 113, 113, 0.35);
+  background: rgba(248, 113, 113, 0.12);
+  color: #fca5a5;
+}
+
+/* Saved items grid */
+.bshelf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.bshelf-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid rgba(184, 147, 74, 0.38);
+  box-shadow: 0 6px 20px rgba(10, 34, 64, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.bshelf-card:hover {
+  transform: translateY(-2px);
+  border-color: #b8934a;
+  box-shadow: 0 12px 26px rgba(10, 34, 64, 0.12);
+}
+
+:root[data-theme="dark"] .bshelf-card,
+html.dark-mode .bshelf-card,
+body.dark-mode .bshelf-card {
+  background: #112038;
+  border-color: rgba(228, 196, 114, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.bshelf-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.bshelf-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(10, 34, 64, 0.08), rgba(184, 147, 74, 0.14));
+  border: 1px solid rgba(184, 147, 74, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+:root[data-theme="dark"] .bshelf-card-icon,
+html.dark-mode .bshelf-card-icon,
+body.dark-mode .bshelf-card-icon {
+  background: rgba(228, 196, 114, 0.14);
+}
+
+.bshelf-card-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.bshelf-kind-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  background: rgba(10, 34, 64, 0.07);
+  color: #0a2240;
+  margin-bottom: 5px;
+}
+
+:root[data-theme="dark"] .bshelf-kind-pill,
+html.dark-mode .bshelf-kind-pill,
+body.dark-mode .bshelf-kind-pill {
+  background: rgba(228, 196, 114, 0.16);
+  color: #fbe6aa;
+}
+
+.bshelf-card-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: #0a2240;
+}
+
+:root[data-theme="dark"] .bshelf-card-title,
+html.dark-mode .bshelf-card-title,
+body.dark-mode .bshelf-card-title {
+  color: #f8fafc;
+}
+
+.bshelf-card-author {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.35;
+}
+
+:root[data-theme="dark"] .bshelf-card-author,
+html.dark-mode .bshelf-card-author,
+body.dark-mode .bshelf-card-author {
+  color: #94a3b8;
+}
+
+.bshelf-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bshelf-read-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0a2240, #163a66);
+  color: #fbe6aa;
+  border: 1px solid rgba(184, 147, 74, 0.45);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bshelf-read-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(10, 34, 64, 0.22);
+}
+
+/* Empty State */
+.bshelf-empty {
+  padding: 44px 20px;
+  border-radius: 22px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px dashed rgba(184, 147, 74, 0.48);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+:root[data-theme="dark"] .bshelf-empty,
+html.dark-mode .bshelf-empty,
+body.dark-mode .bshelf-empty {
+  background: rgba(17, 32, 56, 0.72);
+  border-color: rgba(228, 196, 114, 0.34);
+}
+
+.bshelf-empty-icon {
+  font-size: 38px;
+  line-height: 1;
+}
+
+.bshelf-empty h4 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  color: #0a2240;
+}
+
+:root[data-theme="dark"] .bshelf-empty h4,
+html.dark-mode .bshelf-empty h4,
+body.dark-mode .bshelf-empty h4 {
+  color: #f8fafc;
+}
+
+.bshelf-empty p {
+  margin: 0;
+  max-width: 460px;
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+:root[data-theme="dark"] .bshelf-empty p,
+html.dark-mode .bshelf-empty p,
+body.dark-mode .bshelf-empty p {
+  color: #cbd5e1;
+}
+
+.bshelf-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Recent Reading History Box */
+.bshelf-recent-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid rgba(10, 34, 64, 0.1);
+}
+
+:root[data-theme="dark"] .bshelf-recent-box,
+html.dark-mode .bshelf-recent-box,
+body.dark-mode .bshelf-recent-box {
+  background: rgba(12, 24, 44, 0.88);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.bshelf-recent-label {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #8a6823;
+  white-space: nowrap;
+}
+
+:root[data-theme="dark"] .bshelf-recent-label,
+html.dark-mode .bshelf-recent-label,
+body.dark-mode .bshelf-recent-label {
+  color: #fbe6aa;
+}
+
+.bshelf-recent-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.bshelf-recent-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 1px solid rgba(184, 147, 74, 0.36);
+  color: #0a2240;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  max-width: 240px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+
+.bshelf-recent-pill:hover {
+  background: rgba(184, 147, 74, 0.16);
+  border-color: #b8934a;
+}
+
+:root[data-theme="dark"] .bshelf-recent-pill,
+html.dark-mode .bshelf-recent-pill,
+body.dark-mode .bshelf-recent-pill {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f1f5f9;
+  border-color: rgba(228, 196, 114, 0.3);
+}
+
+.bshelf-recent-empty {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Floating Toast */
+.bshelf-toast {
+  position: fixed;
+  bottom: 58px;
+  left: 50%;
+  transform: translateX(-50%) translateY(12px);
+  z-index: 99980;
+  padding: 10px 18px;
+  border-radius: 9999px;
+  background: #0a2240;
+  color: #fbe6aa;
+  border: 1px solid rgba(228, 196, 114, 0.6);
+  font-size: 12.5px;
+  font-weight: 700;
+  box-shadow: 0 12px 32px rgba(7, 25, 48, 0.38);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  white-space: nowrap;
+}
+
+.bshelf-toast.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bshelf-star-btn,
+  .bshelf-card,
+  .bshelf-toast {
+    transition: none !important;
+  }
+}
