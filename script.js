@@ -9800,6 +9800,7 @@ const faqData = [
 ];
 
 function initFAQModule() {
+  window.__bdrnkFaqData = faqData;
   const faqAccordion = document.getElementById("faq-accordion");
   if (!faqAccordion) return;
 
@@ -10054,6 +10055,7 @@ function renderCategoriesCount() {
 }
 
 function initStructureModule() {
+  window.__bdrnkStaffData = staffData;
   window.renderStructureTree = () => { try { renderTree(); } catch (e) { } };
   window.renderStructureCommissions = () => { try { renderCommissionsGrid(); } catch (e) { } };
   const modal = document.getElementById("modal");
