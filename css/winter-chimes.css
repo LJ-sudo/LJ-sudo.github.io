@@ -1,0 +1,149 @@
+/* ══════════════════════════════════════════════════════════════
+   BDRNK Interactive Crystal Chime Ornaments (Büllur Zənglər)
+   Minimal champagne-gold & frosted-ice pendants delicately hung
+   from the outer left/right edges of #site-header.
+   Automatically toggles with html.winter-decor-off (❄️ Qar button).
+   ══════════════════════════════════════════════════════════════ */
+
+.bdrnk-chimes-layer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 44;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+html.winter-decor-off .bdrnk-chimes-layer {
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none !important;
+}
+
+html.winter-decor-off .bdrnk-chime-btn {
+  pointer-events: none !important;
+}
+
+.bdrnk-chime-btn {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  padding: 0 3px 4px;
+  cursor: pointer;
+  pointer-events: auto;
+  transform-origin: top center;
+  will-change: transform;
+  filter: drop-shadow(0 5px 10px rgba(10, 34, 64, 0.22));
+  transition: filter 0.22s ease;
+}
+
+.bdrnk-chime-btn:hover {
+  filter: drop-shadow(0 7px 16px rgba(228, 196, 114, 0.55));
+}
+
+.bdrnk-chime-btn:focus-visible {
+  outline: 2px solid #e4c472;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.bdrnk-chime-cap {
+  width: 6px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, #9e7b36, #fbe6aa, #9e7b36);
+}
+
+.bdrnk-chime-cord {
+  width: 1.5px;
+  background: linear-gradient(180deg, rgba(228, 196, 114, 0.92), rgba(186, 230, 253, 0.65));
+}
+
+.bdrnk-chime-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -1px;
+}
+
+/* Outer left & right positions — clear of central nav/hero */
+.bdrnk-chime-btn[data-slot="l0"] { left: 16px; }
+.bdrnk-chime-btn[data-slot="l1"] { left: 50px; }
+.bdrnk-chime-btn[data-slot="l2"] { left: 84px; }
+.bdrnk-chime-btn[data-slot="r0"] { right: 16px; }
+.bdrnk-chime-btn[data-slot="r1"] { right: 50px; }
+.bdrnk-chime-btn[data-slot="r2"] { right: 84px; }
+
+/* Stardust spark particles spawned on click */
+.bdrnk-chime-spark {
+  position: fixed;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  pointer-events: none;
+  z-index: 99980;
+  animation: bdrnk-spark-burst 0.72s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+@keyframes bdrnk-spark-burst {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 24px))) scale(0.2);
+  }
+}
+
+/* Tablet: keep 1 delicate ornament per outer corner to clear hero pill cleanly */
+@media (max-width: 1180px) {
+  .bdrnk-chime-btn[data-slot="l2"],
+  .bdrnk-chime-btn[data-slot="r2"],
+  .bdrnk-chime-btn[data-slot="l1"],
+  .bdrnk-chime-btn[data-slot="r1"] {
+    display: none;
+  }
+}
+
+/* Mobile: keep 1 tiny subtle ornament per corner */
+@media (max-width: 767px) {
+  .bdrnk-chime-btn[data-slot="l1"],
+  .bdrnk-chime-btn[data-slot="r1"] {
+    display: none;
+  }
+  .bdrnk-chime-btn[data-slot="l0"] {
+    left: 10px;
+  }
+  .bdrnk-chime-btn[data-slot="r0"] {
+    right: 10px;
+  }
+  .bdrnk-chime-cord {
+    max-height: 20px;
+  }
+  .bdrnk-chime-head svg {
+    width: 19px;
+    height: 19px;
+  }
+  .bdrnk-chime-bauble {
+    width: 16px !important;
+    height: 16px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bdrnk-chimes-layer,
+  .bdrnk-chime-spark {
+    transition: none !important;
+    animation: none !important;
+  }
+}
