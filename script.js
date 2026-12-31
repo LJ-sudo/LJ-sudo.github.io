@@ -48,7 +48,7 @@ const i18n = {
     science_title: "Elmi və metodiki fəaliyyət",
     science_desc: "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin pedaqoji heyətinin nüfuzlu xarici indeksli jurnallarda və yerli nəşrlərdə dərc olunmuş məqalə, tezis, dərslik və metodiki tədbirləri.",
     science_ceremony_tag: "Rəsmi Təqdimat və Qəbul",
-    science_ceremony_kicker: "BDRNK Pedaqoji Heyəti · 2026",
+    science_ceremony_kicker: "BDRNK Pedaqoji Heyəti · 2027",
     science_ceremony_heading: "Kollec rəhbərliyi və müəllim heyətinin nailiyyətləri",
     science_ceremony_p: "Direktor Səbuhi Qurbanovun təşəbbüsü ilə pedaqoji heyətin xarici arenada təmsil olunması, impakt faktorlu və Index Copernicus, ERIH PLUS indeksli nəşrlərdə dərc olunan araşdırmaları yüksək qiymətləndirilmişdir.",
     science_stat_authors: "Tədqiqatçı Müəllim",
@@ -58,9 +58,9 @@ const i18n = {
     science_tab_all: "Bütün Nəşrlər (25)",
     dept_neqliyyat: "Nəqliyyat və rabitə",
     science_tab_textbooks: "📚 Dərslik və Dərs Vəsaitləri (13)",
-    science_tb_kicker: "🏛️ RƏSMİ QEYDİYYAT REYESTRİ · 2022 – 2026",
+    science_tb_kicker: "🏛️ RƏSMİ QEYDİYYAT REYESTRİ · 2022 – 2027",
     science_tb_title: "Kollec Əməkdaşlarının Nəşr Olunan Dərslik və Dərs Vəsaitləri",
-    science_tb_desc: "Azərbaycan Respublikası Elm və Təhsil Nazirliyinin müvafiq qrifləri ilə təsdiq olunmuş və Bakı Dövlət Rabitə və Nəqliyyat Kolleci əməkdaşları tərəfindən 2022–2026-cı illərdə nəşr edilmiş rəsmi dərsliklər və tədris vəsaitlərinin tam dövlət reyestri.",
+    science_tb_desc: "Azərbaycan Respublikası Elm və Təhsil Nazirliyinin müvafiq qrifləri ilə təsdiq olunmuş və Bakı Dövlət Rabitə və Nəqliyyat Kolleci əməkdaşları tərəfindən 2022–2027-ci illərdə nəşr edilmiş rəsmi dərsliklər və tədris vəsaitlərinin tam dövlət reyestri.",
     science_tb_view_cards: "Kartlar",
     science_tb_view_table: "Rəsmi Cədvəl",
     science_tb_filter_derslik: "Qrifli Dərsliklər",
@@ -243,7 +243,7 @@ const i18n = {
     da_closing_quote: "Birgə məqsədimiz keyfiyyətli təhsil, peşəkar kadr hazırlığı və ölkəmizin gələcəyinə layiqli töhfə verməkdir!",
     da_regards: "Hörmətlə,",
     da_sig_role: "Azərbaycan Texniki Universitetinin nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecinin direktoru",
-    da_sig_meta: "Bakı, Azərbaycan · 2026",
+    da_sig_meta: "Bakı, Azərbaycan · 2027",
     tuition_year_badge: "💳 2026/2027 TƏDRİS İLİ · RƏSMİ TARİF",
     tuition_section_title: "İxtisasların İllik Təhsil Haqları (2026/2027)",
     tuition_section_desc: "Azərbaycan Texniki Universiteti nəzdində Bakı Dövlət Rabitə və Nəqliyyat Kollecində 2026/2027-ci tədris ili üzrə əyani təhsil formasında ödənişli əsaslarla təhsil haqqı məbləğləri.",
@@ -633,7 +633,7 @@ const i18n = {
     cf_chip_visit: "🏛️ Qəbula yazılmaq",
     cf_guarantee_text: "Müraciətiniz rəsmi qeydiyyata alınır və 1–3 iş günü ərzində e-poçt və ya telefon vasitəsilə cavablandırılır.",
     footer_copyright:
-      "© 2026 BDRNK - Müəllif hüquqları qorunur. Designed by Ləman Əskərova",
+      "© 2027 BDRNK - Müəllif hüquqları qorunur. Designed by Ləman Əskərova",
     footer_kicker: "Rəsmi Təhsil Portalı",
     footer_rights: "Bütün müəllif hüquqları qorunur",
     footer_author_label: "Designed by",
@@ -891,7 +891,7 @@ const i18n = {
     bio_aw_grant_type: "İNNOVASİYALAR ÜZRƏ QRANT",
     bio_aw_grant_title: "III Qrant Müsabiqəsinin Qalibi",
     bio_aw_grant_desc: "Azərbaycan Respublikası Təhsil Nazirliyinin «Təhsildə inkişaf və innovasiyalar üzrə III qrant müsabiqəsi»nin qalibi olmuşdur.",
-    bio_reflections_subtitle: "2026-cı il · Bakı Dövlət Rabitə və Nəqliyyat Kolleci",
+    bio_reflections_subtitle: "2027-ci il · Bakı Dövlət Rabitə və Nəqliyyat Kolleci",
     cert_placeholder_place: "II YER",
     cert_placeholder_title: "Sənədin Başlığı",
     nav_college: "Kollecimiz",
@@ -1292,7 +1292,7 @@ const i18n = {
     sub_cert_t: "🎖️ Beynəlxalq sertifikatlar (Fəxri əməkdaşlar)",
     sub_cert_award: "🏆 Mükafatlar və diplomlar (24 Sənəd)",
     sub_cert_pdf: "📥 PDF Arxiv",
-    sub_news_list: "📰 Rəsmi xəbərlər və elanlar (129)",
+    sub_news_list: "📰 Rəsmi xəbərlər və elanlar (130)",
     sub_news_gal: "📸 Tədbirlər · Foto & Video Qalereya",
     sub_cnt_form: "📩 Elektron müraciət",
     sub_cnt_map: "📞 Əlaqə və xəritə",
@@ -1612,7 +1612,7 @@ const i18n = {
     intl_mx_r3_f: "Birgə elmi konfranslar, İT və olimpiada",
     intl_mx_r3_n: "İllik beynəlxalq forumlar və birgə sertifikatlar",
     intl_mx_r4_p: "🌍 IEQC · IRU · TESL UK · FIRST",
-    intl_mx_r4_d: "2025–2026 (Davamlı)",
+    intl_mx_r4_d: "2025–2027 (Davamlı)",
     intl_mx_r4_f: "Beynəlxalq akkreditasiya və elmi nəşrlər",
     intl_mx_r4_n: "10 beynəlxalq sertifikat, 18+ xarici indeksli məqalə",
     eserv_kicker: "⚡ RƏQƏMSAL XİDMƏTLƏR PORTALI",
@@ -1637,8 +1637,8 @@ const i18n = {
     eserv_go_lib: "Kitabxananı aç →",
     eserv_open_cab: "Kabineti aç →",
     eserv_track_title: "🔎 Göndərilmiş Müraciətin Statusunu İzlə",
-    eserv_track_hint: "Forma göndərildikdə verilən BDRNK-2026-... kodunu daxil edin",
-    eserv_track_ph: "BDRNK-2026-XXXXX",
+    eserv_track_hint: "Forma göndərildikdə verilən BDRNK-2027-... kodunu daxil edin",
+    eserv_track_ph: "BDRNK-2027-XXXXX",
     eserv_track_btn: "Statusu Yoxla",
     cf_role_teacher: "Müəllim",
     ecab_kicker: "🔐 BDRNK VAHİD RƏQƏMSAL KABİNET",
@@ -1692,7 +1692,7 @@ const i18n = {
     science_title: "Scientific & Methodical Activities",
     science_desc: "Indexed international & domestic papers, textbooks, conferences, seminars, and methodical activities of our college faculty.",
     science_ceremony_tag: "Official Ceremony & Reception",
-    science_ceremony_kicker: "BDRNK Teaching Staff · 2026",
+    science_ceremony_kicker: "BDRNK Teaching Staff · 2027",
     science_ceremony_heading: "Achievements of College Leadership & Teaching Staff",
     science_ceremony_p: "On the initiative of Director Sabuhi Gurbanov, the representation of our teaching staff in the international arena and their research published in impact factor, Index Copernicus, and ERIH PLUS indexed journals was commended.",
     science_stat_authors: "Researchers",
@@ -1702,9 +1702,9 @@ const i18n = {
     science_tab_all: "All Publications (25)",
     dept_neqliyyat: "Transport & Communications",
     science_tab_textbooks: "📚 Textbooks & Study Guides (13)",
-    science_tb_kicker: "🏛️ OFFICIAL REGISTRY · 2022 – 2026",
+    science_tb_kicker: "🏛️ OFFICIAL REGISTRY · 2022 – 2027",
     science_tb_title: "Textbooks and Study Guides Published by College Faculty",
-    science_tb_desc: "Official state register of textbooks and study guides approved by the Ministry of Science and Education of the Republic of Azerbaijan and published by the faculty of Baku State College of Communications and Transport (2022–2026).",
+    science_tb_desc: "Official state register of textbooks and study guides approved by the Ministry of Science and Education of the Republic of Azerbaijan and published by the faculty of Baku State College of Communications and Transport (2022–2027).",
     science_tb_view_cards: "Cards",
     science_tb_view_table: "Official Table",
     science_tb_filter_derslik: "Approved Textbooks",
@@ -1887,7 +1887,7 @@ const i18n = {
     da_closing_quote: "Our shared goal is quality education, professional workforce training, and making a worthy contribution to the future of our country!",
     da_regards: "Respectfully,",
     da_sig_role: "Director of Baku State College of Communications and Transport under Azerbaijan Technical University",
-    da_sig_meta: "Baku, Azerbaijan · 2026",
+    da_sig_meta: "Baku, Azerbaijan · 2027",
     tuition_year_badge: "💳 2026/2027 ACADEMIC YEAR · OFFICIAL TUITION",
     tuition_section_title: "Annual Tuition Fees by Major (2026/2027)",
     tuition_section_desc: "Official annual tuition fee schedule for fee-paying full-time programs at Baku State College of Communications and Transport under AzTU for the 2026/2027 academic year.",
@@ -2271,7 +2271,7 @@ const i18n = {
     cf_chip_visit: "🏛️ Book an appointment",
     cf_guarantee_text: "Your inquiry is officially registered and answered within 1–3 business days via email or phone.",
     footer_copyright:
-      "© 2026 BDRNK - All rights reserved. Designed by Ləman Əskərova",
+      "© 2027 BDRNK - All rights reserved. Designed by Ləman Əskərova",
     footer_kicker: "Official Education Portal",
     footer_rights: "All rights reserved",
     footer_author_label: "Designed by",
@@ -2529,7 +2529,7 @@ const i18n = {
     bio_aw_grant_type: "INNOVATION GRANT",
     bio_aw_grant_title: "Winner of the III Grant Competition",
     bio_aw_grant_desc: "Winner of the III Grant Competition for Development and Innovations in Education organized by the Ministry of Education.",
-    bio_reflections_subtitle: "2026 · Baku State Communications and Transport College",
+    bio_reflections_subtitle: "2027 · Baku State Communications and Transport College",
     cert_placeholder_place: "2nd PLACE",
     cert_placeholder_title: "Document Title",
     nav_college: "Our College",
@@ -2929,7 +2929,7 @@ const i18n = {
     sub_cert_t: "🎖️ International Certificates (Honored Staff)",
     sub_cert_award: "🏆 Awards & Diplomas (24 Documents)",
     sub_cert_pdf: "📥 PDF Archive",
-    sub_news_list: "📰 Official News & Announcements (129)",
+    sub_news_list: "📰 Official News & Announcements (130)",
     sub_news_gal: "📸 Events · Photo & Video Gallery",
     sub_cnt_form: "📩 Online Application",
     sub_cnt_map: "📞 Contact & Map",
@@ -3249,7 +3249,7 @@ const i18n = {
     intl_mx_r3_f: "Joint scientific conferences, IT & student olympiads",
     intl_mx_r3_n: "Annual international forums and joint certificates",
     intl_mx_r4_p: "🌍 IEQC · IRU · TESL UK · FIRST",
-    intl_mx_r4_d: "2025–2026 (Ongoing)",
+    intl_mx_r4_d: "2025–2027 (Ongoing)",
     intl_mx_r4_f: "International accreditation & scholarly publishing",
     intl_mx_r4_n: "10 international certificates, 18+ foreign indexed papers",
     eserv_kicker: "⚡ DIGITAL E-SERVICES CENTER",
@@ -3274,8 +3274,8 @@ const i18n = {
     eserv_go_lib: "Open Library →",
     eserv_open_cab: "Open Cabinet →",
     eserv_track_title: "🔎 Track Submitted Request Status",
-    eserv_track_hint: "Enter the BDRNK-2026-... code issued upon submission",
-    eserv_track_ph: "BDRNK-2026-XXXXX",
+    eserv_track_hint: "Enter the BDRNK-2027-... code issued upon submission",
+    eserv_track_ph: "BDRNK-2027-XXXXX",
     eserv_track_btn: "Check Status",
     cf_role_teacher: "Faculty",
     ecab_kicker: "🔐 BDRNK UNIFIED DIGITAL CABINET",
@@ -3324,7 +3324,7 @@ const i18n = {
     science_title: "Научная и методическая деятельность",
     science_desc: "Статьи и тезисы преподавательского состава Бакинского государственного колледжа связи и транспорта при Азербайджанском техническом университете, опубликованные в авторитетных индексируемых и отечественных журналах.",
     science_ceremony_tag: "Официальная Презентация",
-    science_ceremony_kicker: "Педагогический состав БГКСТ · 2026",
+    science_ceremony_kicker: "Педагогический состав БГКСТ · 2027",
     science_ceremony_heading: "Достижения руководства и преподавательского состава",
     science_ceremony_p: "По инициативе директора Сабухи Гурбанова было высоко оценено представление педагогического состава на международной арене и публикация исследований в изданиях с импакт-фактором, Index Copernicus и ERIH PLUS.",
     science_stat_authors: "Преподавателей",
@@ -3334,9 +3334,9 @@ const i18n = {
     science_tab_all: "Все публикации (25)",
     dept_neqliyyat: "Транспорт и связь",
     science_tab_textbooks: "📚 Учебники и Учебные Пособия (13)",
-    science_tb_kicker: "🏛️ ОФИЦИАЛЬНЫЙ РЕЕСТР · 2022 – 2026",
+    science_tb_kicker: "🏛️ ОФИЦИАЛЬНЫЙ РЕЕСТР · 2022 – 2027",
     science_tb_title: "Учебники и учебные пособия, изданные сотрудниками колледжа",
-    science_tb_desc: "Официальный государственный реестр учебников и учебных пособий, утвержденных соответствующими грифами Министерства науки и образования Азербайджанской Республики и изданных сотрудниками Бакинского государственного колледжа связи и транспорта (2022–2026).",
+    science_tb_desc: "Официальный государственный реестр учебников и учебных пособий, утвержденных соответствующими грифами Министерства науки и образования Азербайджанской Республики и изданных сотрудниками Бакинского государственного колледжа связи и транспорта (2022–2027).",
     science_tb_view_cards: "Карточки",
     science_tb_view_table: "Официальная Таблица",
     science_tb_filter_derslik: "Учебники с грифом",
@@ -3519,7 +3519,7 @@ const i18n = {
     da_closing_quote: "Наша общая цель — качественное образование, профессиональная подготовка кадров и достойный вклад в будущее нашей страны!",
     da_regards: "С уважением,",
     da_sig_role: "Директор Бакинского государственного колледжа связи и транспорта при АзТУ",
-    da_sig_meta: "Баку, Азербайджан · 2026",
+    da_sig_meta: "Баку, Азербайджан · 2027",
     tuition_year_badge: "💳 2026/2027 УЧЕБНЫЙ ГОД · ОФИЦИАЛЬНЫЕ ТАРИФЫ",
     tuition_section_title: "Годовая стоимость обучения по специальностям (2026/2027)",
     tuition_section_desc: "Размеры годовой платы за обучение на платной основе по очной форме в Бакинском государственном колледже связи и транспорта при АзТУ на 2026/2027 учебный год.",
@@ -3907,7 +3907,7 @@ const i18n = {
     cf_chip_visit: "🏛️ Запись на прием",
     cf_guarantee_text: "Ваше обращение официально регистрируется и рассматривается в течение 1–3 рабочих дней по эл. почте или телефону.",
     footer_copyright:
-      "© 2026 BDRNK - Все права защищены. Designed by Ləman Əskərova",
+      "© 2027 BDRNK - Все права защищены. Designed by Ləman Əskərova",
     footer_kicker: "Официальный образовательный портал",
     footer_rights: "Все права защищены",
     footer_author_label: "Designed by",
@@ -4165,7 +4165,7 @@ const i18n = {
     bio_aw_grant_type: "ГРАНТ НА ИННОВАЦИИ",
     bio_aw_grant_title: "Победитель III Грантового Конкурса",
     bio_aw_grant_desc: "Победитель «III грантового конкурса по развитию и инновациям в образовании» Министерства образования Азербайджанской Республики.",
-    bio_reflections_subtitle: "2026 год · Бакинский Государственный Колледж Связи и Транспорта",
+    bio_reflections_subtitle: "2027 год · Бакинский Государственный Колледж Связи и Транспорта",
     cert_placeholder_place: "II МЕСТО",
     cert_placeholder_title: "Заголовок документа",
     nav_college: "Наш Колледж",
@@ -4565,7 +4565,7 @@ const i18n = {
     sub_cert_t: "🎖️ Международные сертификаты (Почетные педагоги)",
     sub_cert_award: "🏆 Награды и дипломы (24 документа)",
     sub_cert_pdf: "📥 PDF Архив",
-    sub_news_list: "📰 Официальные новости и объявления (129)",
+    sub_news_list: "📰 Официальные новости и объявления (130)",
     sub_news_gal: "📸 Мероприятия · Фото и Видео галерея",
     sub_cnt_form: "📩 Электронное обращение",
     sub_cnt_map: "📞 Контакты и карта",
@@ -4885,7 +4885,7 @@ const i18n = {
     intl_mx_r3_f: "Совместные научные конференции, ИТ и олимпиады",
     intl_mx_r3_n: "Ежегодные международные форумы и сертификаты",
     intl_mx_r4_p: "🌍 IEQC · IRU · TESL UK · FIRST",
-    intl_mx_r4_d: "2025–2026 (Постоянно)",
+    intl_mx_r4_d: "2025–2027 (Постоянно)",
     intl_mx_r4_f: "Международная аккредитация и научные публикации",
     intl_mx_r4_n: "10 международных сертификатов, 18+ зарубежных статей",
     eserv_kicker: "⚡ ЦЕНТР ЭЛЕКТРОННЫХ УСЛУГ",
@@ -4910,8 +4910,8 @@ const i18n = {
     eserv_go_lib: "Открыть библиотеку →",
     eserv_open_cab: "Открыть кабинет →",
     eserv_track_title: "🔎 Проверить статус отправленного обращения",
-    eserv_track_hint: "Введите код вида BDRNK-2026-..., выданный после отправки формы",
-    eserv_track_ph: "BDRNK-2026-XXXXX",
+    eserv_track_hint: "Введите код вида BDRNK-2027-..., выданный после отправки формы",
+    eserv_track_ph: "BDRNK-2027-XXXXX",
     eserv_track_btn: "Проверить статус",
     cf_role_teacher: "Преподаватель",
     ecab_kicker: "🔐 ЕДИНЫЙ ЦИФРОВОЙ КАБИНЕТ БГКСТ",
@@ -5861,6 +5861,28 @@ const openLessonsData = [
 ];
 
 const newsData = [
+  {
+    "id": 137,
+    "official_id": "ramile_pashayeva_unec_scopus_q2_2026",
+    "title_az": "🎓 Elmi uğurumuz – qürurumuz: Ramilə Paşayevanın məqaləsi Scopus Q2 jurnalında dərc olunub!",
+    "title_en": "🎓 Our Scientific Pride: Ramila Pashayeva's Article Published in a Scopus Q2 Journal!",
+    "title_ru": "🎓 Наш научный успех: статья Рамили Пашаевой опубликована в журнале Scopus Q2!",
+    "desc_az": "BDRNK-nin fizika müəllimi Ramilə Paşayevanın həmmüəllifi olduğu elmi məqalə Scopus Q2 kvartilli «UNEC Journal of Engineering and Applied Sciences» (6(2), 2026, səh. 230–238) jurnalında dərc olunub...",
+    "desc_en": "A scientific article co-authored by BDRNK physics teacher Ramila Pashayeva has been published in the Scopus Q2-indexed «UNEC Journal of Engineering and Applied Sciences» (6(2), 2026, pp. 230–238)...",
+    "desc_ru": "Научная статья, соавтором которой является преподаватель физики БГКСТ Рамила Пашаева, опубликована в журнале «UNEC Journal of Engineering and Applied Sciences» (6(2), 2026, стр. 230–238), индексируемом в Scopus (Q2)...",
+    "full_az": "🎓 ELMİ UĞURUMUZ – QÜRURUMUZ!\n\nBakı Dövlət Rabitə və Nəqliyyat Kollecinin fizika müəllimi Ramilə Paşayevanın həmmüəllifi olduğu elmi məqalənin Azərbaycan Dövlət İqtisad Universitetinin (UNEC) nəşri olan UNEC Journal of Engineering and Applied Sciences jurnalında dərc olunması kollektivimiz üçün əlamətdar və qürurverici hadisədir.\n\n“Concentration-driven spin selectivity and magnetic phase competition in co-substituted InSb nanosheets” adlı elmi məqalə jurnalın 2026-cı il, 6-cı cildinin 2-ci nömrəsində, 230–238-ci səhifələrdə dərc olunmuşdur.\n\nMəqalənin Scopus beynəlxalq elmi bazasında indekslənən Q2 kvartilli jurnalda nəşr olunması müəllimimizin elmi fəaliyyətinin, tədqiqatçılıq potensialının və peşəkar inkişafının mühüm göstəricisidir.\n\nQeyd edək ki, Scopus Q2 kvartili jurnalın müvafiq elm sahəsi üzrə beynəlxalq elmi nəşrlər arasında yüksək mövqeyə malik olduğunu göstərir. Bu nailiyyət müəllimimizin elmi fəaliyyətinin beynəlxalq səviyyədə tanınması baxımından xüsusi əhəmiyyət daşıyır.\n\nMəqalənin müəllifləri:\nV.I. Eminova, R.R. Pashayeva, I.G. Afandiyeva, I.S. Ramazanova, K.K. Azizova, N. Ismailova, A.A. Rajabli və F. Mikailzade.\n\nElmi nəşrin biblioqrafik məlumatları:\nUNEC Journal of Engineering and Applied Sciences, 6(2), 2026, səh. 230–238.\nDOI: https://doi.org/10.61640/ujeas.2026.1215\n\nBu münasibətlə Ramilə müəlliməni ürəkdən təbrik edir, ona elmi yaradıcılığında, pedaqoji fəaliyyətində yeni-yeni uğurlar, nailiyyətlər və daha böyük elmi zirvələr arzulayırıq.\n\nİnanırıq ki, bu nailiyyət yeni elmi tədqiqatlara, beynəlxalq nəşrlərə və daha böyük uğurlara yol açacaqdır.\n\nElmdə qazanılan hər bir uğur təhsil müəssisəsinin nüfuzuna, kollektivin peşəkarlığına və gələcək inkişafına verilən dəyərli töhfədir!",
+    "full_en": "🎓 OUR SCIENTIFIC ACHIEVEMENT – OUR PRIDE!\n\nThe publication of a scientific article co-authored by Ramila Pashayeva, physics teacher at Baku State Communications and Transport College, in the UNEC Journal of Engineering and Applied Sciences (published by Azerbaijan State University of Economics – UNEC) is a remarkable and proud milestone for our entire community.\n\nThe article titled “Concentration-driven spin selectivity and magnetic phase competition in co-substituted InSb nanosheets” was published in Volume 6, Issue 2 (2026), pages 230–238.\n\nBeing published in a Scopus Q2-indexed international journal is a significant indicator of our teacher's research activity, scholarly potential, and professional growth.\n\nNotably, the Scopus Q2 quartile reflects the journal's strong standing among international scientific publications in its field. This achievement carries special importance for the international recognition of our faculty's research.\n\nAuthors of the article:\nV.I. Eminova, R.R. Pashayeva, I.G. Afandiyeva, I.S. Ramazanova, K.K. Azizova, N. Ismailova, A.A. Rajabli, and F. Mikailzade.\n\nBibliographic details:\nUNEC Journal of Engineering and Applied Sciences, 6(2), 2026, pp. 230–238.\nDOI: https://doi.org/10.61640/ujeas.2026.1215\n\nWe warmly congratulate Ms. Ramila on this occasion and wish her continued success, new achievements, and even greater scientific heights in her research and teaching career.\n\nWe believe this milestone will pave the way for new research projects, international publications, and greater accomplishments.\n\nEvery success achieved in science is a valuable contribution to the reputation of the educational institution, the professionalism of its faculty, and its future development!",
+    "full_ru": "🎓 НАШ НАУЧНЫЙ УСПЕХ – НАША ГОРДОСТЬ!\n\nПубликация научной статьи, соавтором которой является преподаватель физики Бакинского государственного колледжа связи и транспорта Рамила Пашаева, в журнале UNEC Journal of Engineering and Applied Sciences (издание Азербайджанского государственного экономического университета – UNEC) — знаменательное и гордое событие для нашего коллектива.\n\nСтатья под названием «Concentration-driven spin selectivity and magnetic phase competition in co-substituted InSb nanosheets» опубликована в 6-м томе, 2-м номере за 2026 год, на страницах 230–238.\n\nПубликация в журнале квартиля Q2 международной научной базы Scopus является важным показателем научной активности, исследовательского потенциала и профессионального роста нашего преподавателя.\n\nОтметим, что квартиль Scopus Q2 подтверждает высокий авторитет журнала среди международных научных изданий в соответствующей области науки. Это достижение имеет особое значение для международного признания научной деятельности нашего педагога.\n\nАвторы статьи:\nV.I. Eminova, R.R. Pashayeva, I.G. Afandiyeva, I.S. Ramazanova, K.K. Azizova, N. Ismailova, A.A. Rajabli и F. Mikailzade.\n\nБиблиографические данные:\nUNEC Journal of Engineering and Applied Sciences, 6(2), 2026, стр. 230–238.\nDOI: https://doi.org/10.61640/ujeas.2026.1215\n\nОт всей души поздравляем Рамилю муаллиму, желаем ей новых успехов, достижений и ещё больших научных вершин в исследовательской и педагогической деятельности.\n\nУверены, что этот успех откроет дорогу новым научным исследованиям, международным публикациям и ещё более значимым победам.\n\nКаждый успех в науке — ценный вклад в авторитет учебного заведения, профессионализм коллектива и его дальнейшее развитие!",
+    "date": "29 Dekabr 2026",
+    "date_az": "29 Dekabr 2026",
+    "date_en": "29 December 2026",
+    "date_ru": "29 Декабря 2026",
+    "image": "ramile_pashayeva_unec_scopus_q2_2026.jpg",
+    "url": "https://www.facebook.com/share/p/1EbXMZtBer/",
+    "tag_az": "Elm / Scopus Q2",
+    "tag_en": "Science / Scopus Q2",
+    "tag_ru": "Наука / Scopus Q2"
+  },
   {
     "id": 135,
     "official_id": "canva_ai_telim_4_2026",
@@ -14029,7 +14051,7 @@ function initForm() {
         submitBtn.disabled = false;
         submitBtn.textContent = gT("cf_send") || origBtnText;
       }
-      const code = trackingId || lastTrackingId || ("BDRNK-2026-" + String(Math.floor(10000 + Math.random() * 90000)));
+      const code = trackingId || lastTrackingId || (`BDRNK-${new Date().getFullYear()}-` + String(Math.floor(10000 + Math.random() * 90000)));
       const trackNote = currentLang === "en"
         ? `Tracking ID: ${code}`
         : currentLang === "ru"
@@ -14043,7 +14065,7 @@ function initForm() {
     };
 
     const generateTrackingId = () => {
-      const code = "BDRNK-2026-" + String(Date.now()).slice(-5);
+      const code = `BDRNK-${new Date().getFullYear()}-` + String(Date.now()).slice(-5);
       lastTrackingId = code;
       saveRequestRecord({
         id: code,
@@ -14277,15 +14299,15 @@ function initForm() {
           ? stInfo.label
           : (currentLang === "en" ? found.status_en : currentLang === "ru" ? found.status_ru : found.status_az);
         trackerResult.innerHTML = `<strong>${escapeTrackHtml(found.id)}</strong> · ${escapeTrackHtml(found.dept)} · <em>${escapeTrackHtml(found.date)}</em> — <span style="color:${stInfo.color};font-weight:700;">● ${escapeTrackHtml(statusTxt)}</span>${renderReplyHtml(found.admin_reply, found.replied_at)}`;
-      } else if (/^BDRNK-2026-\d{4,6}$/.test(q)) {
+      } else if (/^BDRNK-(2026|2027)-\d{4,6}$/.test(q)) {
         const st = currentLang === "en" ? "Registered in central archive · Standard 1–3 business days processing"
           : currentLang === "ru" ? "Зарегистрировано в архиве · Срок рассмотрения 1–3 рабочих дня"
           : "Müraciət mərkəzi reyestrdədir · Cavablandırma müddəti 1–3 iş günüdür";
         trackerResult.innerHTML = `<strong>${escapeTrackHtml(q)}</strong> — <span style="color:#b8934a;font-weight:700;">● ${escapeTrackHtml(st)}</span>`;
       } else {
-        const err = currentLang === "en" ? "Code not found. Format: BDRNK-2026-XXXXX"
-          : currentLang === "ru" ? "Код не найден. Формат: BDRNK-2026-XXXXX"
-          : "Bu kod üzrə qeyd tapılmadı. Nümunə format: BDRNK-2026-XXXXX";
+        const err = currentLang === "en" ? "Code not found. Format: BDRNK-2027-XXXXX"
+          : currentLang === "ru" ? "Код не найден. Формат: BDRNK-2027-XXXXX"
+          : "Bu kod üzrə qeyd tapılmadı. Nümunə format: BDRNK-2027-XXXXX";
         trackerResult.textContent = err;
       }
     });
