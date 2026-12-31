@@ -450,7 +450,7 @@
         meta: `${totalCerts}${ui.meta_cert_suffix}`,
         icon: "🎖️",
         category: ui.cat_cert,
-        date: "2026",
+        date: String(new Date().getFullYear()),
         title:
           lang === "en"
             ? "International & National Faculty Certifications"
